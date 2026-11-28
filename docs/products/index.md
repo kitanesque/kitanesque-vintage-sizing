@@ -6,12 +6,11 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 # Pieces in stock at Kitanesque
 
-383 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 27 November 2026.
+386 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 28 November 2026.
 
-## Jeans (96)
+## Jeans (99)
 
 - [9th&Main womens low-mid rise 9” flare jeans petite W27 L28 UK 8-10 dark stitch](9thmain-womens-low-mid-rise-9-flare-jeans-petite-w27-l28-uk-8-10-dark-stitch.md) - UK10 · £19.50
-- [ASOS Womens High Rise 11.5” Wide Leg Flare Black Jeans W26 L28.5 UK 8 Baggy Y2K](asos-womens-high-rise-11-5-wide-leg-flare-black-jeans-w26-l28-5-uk-8-baggy-y2k.md) - UK8 · £19.50
 - [ASOS Womens High Rise 11.5” Wide Leg Jeans W26 30 UK 8 Tan Brown Baggy denim](asos-womens-high-rise-11-5-wide-leg-jeans-w26-30-uk-8-tan-brown-baggy-denim.md) - UK8 · £19.50
 - [Aeropostale Womens Bootcut low 7” rise blue jeans W30 L32.5 UK 8 embellished y2k](aeropostale-womens-bootcut-low-7-rise-blue-jeans-w30-l32-5-uk-8-embellished-y2k.md) - UK8 · £27
 - [American Eagle Womens Y2K embellished low rise 7” bootcut jeans UK 10 W31 L32](american-eagle-womens-y2k-embellished-low-rise-7-bootcut-jeans-uk-10-w31-l32.md) - UK10 · £31.50
@@ -27,6 +26,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Bandolino Womens Y2K Mid 10”Rise Bootcut Jeans W34 L31.5 UK 14 Embroidered](bandolino-womens-y2k-mid-10rise-bootcut-jeans-w34-l31-5-uk-14-embroidered.md) - UK14 · £21.50
 - [Bebe Womens Ultra Low 7” Rise Flare Jeans W27 L32 UK8 Logo Pocket Stitch Bootcut](bebe-womens-ultra-low-7-rise-flare-jeans-w27-l32-uk8-logo-pocket-stitch-bootcut.md) - UK8 · £34
 - [Bianca Womens indigo high 11” rise embroidered floral capri jeans W27L25 UK 8-10](bianca-womens-indigo-high-11-rise-embroidered-floral-capri-jeans-w27l25-uk-8-10.md) - UK10 · £34
+- [Boogie Jeans Vintage 80s High 12”Rise Tapered Mom W24 L25.5 UK 4-6 Black Stonewash Ankle Zip](boogie-jeans-vintage-80s-high-12rise-tapered-mom-w24-l25-5-uk-4-6-black-stonewash-ankle-zip.md) - UK4 · £18.50
 - [Brody Womens y2k Mid Rise 9.5” Bootcut Flare Blue Jeans W32 L29 UK 12-14 Stitch](brody-womens-y2k-mid-rise-9-5-bootcut-flare-blue-jeans-w32-l29-uk-12-14-stitch.md) - UK12 · £19.50
 - [C&A Womens Bootcut Flare Mid-High 10”rise blue jeans W33L31 UK 12-14 embroidered](ca-womens-bootcut-flare-mid-high-10rise-blue-jeans-w33l31-uk-12-14-embroidered.md) - UK12 · £21.50
 - [Calvin Klein womens mid rise 9.5” W32 L30 flare dark jeans UK 12 embellished y2k](calvin-klein-womens-mid-rise-9-5-w32-l30-flare-dark-jeans-uk-12-embellished-y2k.md) - UK12 · £37.50
@@ -38,6 +38,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Cos Womens Jeans Y2K Mid 9.5”Rise Flare UK14 W34 L28 Petite Embroidered Floral](cos-womens-jeans-y2k-mid-9-5rise-flare-uk14-w34-l28-petite-embroidered-floral.md) - UK14 · £16
 - [Cowgirl Womens embroidered floral bootcut jeans W28 L29.5 low rise 8” UK 8 y2k](cowgirl-womens-embroidered-floral-bootcut-jeans-w28-l29-5-low-rise-8-uk-8-y2k.md) - UK8 · £22.50
 - [Cruel Girl womens low rise 9” bootcut side slit flare jeans Tall W35L34 UK 14-16](cruel-girl-womens-low-rise-9-bootcut-side-slit-flare-jeans-tall-w35l34-uk-14-16.md) - UK14 · £37.50
+- [Diesel Cherock Y2K Low 7”Rise Skinny Jeans W29 L33 UK 8 Wrap Denim Belt Stretch Distressed](diesel-cherock-y2k-low-7rise-skinny-jeans-w29-l33-uk-8-wrap-denim-belt-stretch-distressed.md) - UK8 · £37.50
 - [Diesel Custom Wide Baggy Leg Jeans W29L31 UK 10 High 11”Rise Lace Up Leopard Zip](diesel-custom-wide-baggy-leg-jeans-w29l31-uk-10-high-11rise-lace-up-leopard-zip.md) - UK10 · £115
 - [Earl Jeans Womens Low 9” Rise W31 L31 UK10 Embellished Chunky Rhinestone Bootcut](earl-jeans-womens-low-9-rise-w31-l31-uk10-embellished-chunky-rhinestone-bootcut.md) - UK10 · £24
 - [Express Womens Bootcut Jeans low 7.5”rise blue W35 L29 UK12-14 embroidered swirl](express-womens-bootcut-jeans-low-7-5rise-blue-w35-l29-uk12-14-embroidered-swirl.md) - UK12 · £18
@@ -45,6 +46,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Garage Womens Y2K Ultra Low 6.5”Rise Flare Petite Jeans UK 8 W31 L30 Embroidered](garage-womens-y2k-ultra-low-6-5rise-flare-petite-jeans-uk-8-w31-l30-embroidered.md) - UK8 · £34
 - [Glo Flare mid 9.5”rise charcoal jeans W34 L28.5 Petite UK 12-14 embroidered firefly rhinestone](glo-flare-mid-9-5rise-charcoal-jeans-w34-l28-5-petite-uk-12-14-embroidered-firefly-rhinestone.md) - UK12 · £29.50
 - [Hydraulic womens low rise 9” flare jeans UK 14-16 petite W37 L30 Y2K acid blue](hydraulic-womens-low-rise-9-flare-jeans-uk-14-16-petite-w37-l30-y2k-acid-blue.md) - UK14 · £25
+- [John Galliano Y2K Low 7”Rise Straight Jeans W27 L29.5 UK 8 Chunky Studded Zip Leather Embroidered](john-galliano-y2k-low-7rise-straight-jeans-w27-l29-5-uk-8-chunky-studded-zip-leather-embroidered.md) - UK8 · £86
 - [Jordache Womens Mid Rise 9” Bootcut Flare Jeans W32/36 L31.5 UK14-16 Flap Pocket](jordache-womens-mid-rise-9-bootcut-flare-jeans-w32-36-l31-5-uk14-16-flap-pocket.md) - UK14 · £27
 - [Kookai Womens embellished low rise 7.5” flare jeans blue 36/UK 8 W29 L33 Y2K](kookai-womens-embellished-low-rise-7-5-flare-jeans-blue-36-uk-8-w29-l33-y2k.md) - UK8 · £38.50
 - [Kut from the Kloth Womens Y2K Mid 10”Rise Bootcut Jeans W36 L33.5 UK 16-18](kut-from-the-kloth-womens-y2k-mid-10rise-bootcut-jeans-w36-l33-5-uk-16-18.md) - UK16 · £24
@@ -63,6 +65,8 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Miss Me Y2K Womens low rise 7”embellished embroidered bootcut jeans W26L32.5 UK8](miss-me-y2k-womens-low-rise-7embellished-embroidered-bootcut-jeans-w26l32-5-uk8.md) - UK8 · £45
 - [Miss Sixty Womens Petite Low Rise 8.5” Off-White Bootcut Jeans W28 L27.5 UK 8](miss-sixty-womens-petite-low-rise-8-5-off-white-bootcut-jeans-w28-l27-5-uk-8.md) - UK8 · £36
 - [Miss Sixty Y2K Extra Low Rise 7” Flare Jeans Petite W26 L29 UK 6/8 Contrast Stitch Stretch Denim](miss-sixty-y2k-extra-low-rise-7-flare-jeans-petite-w26-l29-uk-6-8-contrast-stitch-stretch-denim.md) - UK6 · £34
+- [Miss Sixty Y2K Low 7”Rise Flare Jeans W28 L30 UK 8 Button Fly Light Wash Patch Pocket 2000s Denim](miss-sixty-y2k-low-7rise-flare-jeans-w28-l30-uk-8-button-fly-light-wash-patch-pocket-2000s-denim.md) - UK8 · £37.50
+- [Miss Sixty Y2K Ultra Low 6.5”Rise Skinny Biker Jeans W26 L31.5 UK 6-8 Quilted Zip Moto Dark Wash](miss-sixty-y2k-ultra-low-6-5rise-skinny-biker-jeans-w26-l31-5-uk-6-8-quilted-zip-moto-dark-wash.md) - UK6 · £40.50
 - [Miss Sixty Y2K Ultra Low 7”Rise Flared Jeans W30 L32 UK 10 Made in Italy Faded Blue Stretch](miss-sixty-y2k-ultra-low-7rise-flared-jeans-w30-l32-uk-10-made-in-italy-faded-blue-stretch.md) - UK10 · £37.50
 - [Moschino Women Embroidery Sashiko Patch Low Rise 7.5” W29L31 UK 10 Bootcut Jeans](moschino-women-embroidery-sashiko-patch-low-rise-7-5-w29l31-uk-10-bootcut-jeans.md) - UK10 · £145
 - [NCE Nucleo Y2K Mid 10.5”Rise Bootcut Jeans W36 L32 UK 16-18 Embroidered Rhinestone Flare Denim](nce-nucleo-y2k-mid-10-5rise-bootcut-jeans-w36-l32-uk-16-18-embroidered-rhinestone-flare-denim.md) - UK16 · £18
@@ -105,7 +109,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Womens y2k Flare mid 9”rise blue jeans W27 L29 Petite UK 8 embroidered flap 00s](womens-y2k-flare-mid-9rise-blue-jeans-w27-l29-petite-uk-8-embroidered-flap-00s.md) - UK8 · £13.50
 - [Wrangler Aura bootcut flared mid 10”rise blue jeans W35 L29 UK14-16 embroidered flap pocket y2k](wrangler-aura-womens-bootcut-mid-10rise-blue-jeans-w35-l29-uk-16-embroidered.md) - UK14 · £21.50
 - [Wrangler Q-Baby Womens Bootcut Mid Rise 9.5”Jeans Blue W32 L34 UK 10-12 y2k](wrangler-q-baby-womens-bootcut-mid-rise-9-5jeans-blue-w32-l34-uk-10-12-y2k.md) - UK10 · £31.50
-- [Wrangler Womens Y2K Low 7”Rise Bootcut Jeans W28 L32 UK 8 Embroidered W Western](wrangler-womens-y2k-low-7rise-bootcut-jeans-w28-l32-uk-8-embroidered-w-western.md) - UK8 · £18
 
 ## Dresses (33)
 
@@ -177,7 +180,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Tulchan 90s Womens 100% new wool red embroidered chunky boxy knit jumper UK 8-10](tulchan-90s-womens-100-new-wool-red-embroidered-chunky-boxy-knit-jumper-uk-8-10.md) - UK10 · £58.50
 - [Whistles 100% Cashmere Funnel Neck Jumper L UK 14-16 Ivory Oversized Split Cuff Knit Luxury Sweater](whistles-100-cashmere-funnel-neck-jumper-l-uk-14-16-ivory-oversized-split-cuff-knit-luxury-sweater.md) - UK14 · £58.50
 
-## Sweatshirts (28)
+## Sweatshirts (27)
 
 - [Bo+Tee womens red embroidered heart cropped oversized sweatshirt UK 10–12 boxy](botee-womens-red-embroidered-heart-cropped-oversized-sweatshirt-uk-10-12-boxy.md) - UK10 · £15
 - [Calvin Klein & Andy Warhol Portrait Pinup Print Sweatshirt White Pink XS UK 6-8-10 Pop-Art Y2k](calvin-klein-x-andy-warhol-portrait-print-sweatshirt-white-pink-xs-pop-art-y2k.md) - UK6 · £27
@@ -187,7 +190,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Fruit of the Loom Vintage 1998 Jingle Bell Run Crewneck Sweatshirt XL Grey Christmas 90s](fruit-of-the-loom-vintage-1998-jingle-bell-run-crewneck-sweatshirt-xl-grey-christmas-90s.md) - XL · £21.50
 - [Fruit of the Loom Womens 90s Christmas Sweatshirt L Cowboy Snowman Horse Cream](fruit-of-the-loom-womens-90s-christmas-sweatshirt-l-cowboy-snowman-horse-cream.md) - L · £23
 - [Ghostbusters Christmas Jumper S UK 8-10 Black Orange Ugly Sweatshirt Retro 80s Ghost Movie](ghostbusters-christmas-jumper-s-uk-8-10-black-orange-ugly-sweatshirt-retro-80s-ghost-movie.md) - UK10 · £10.50
-- [Gildan Christmas Jumper Sweatshirt Unisex M UK 12-14 Green Reindeer Sunglasses Ugly Xmas Crewneck](gildan-christmas-jumper-sweatshirt-unisex-m-uk-12-14-green-reindeer-sunglasses-ugly-xmas-crewneck.md) - UK12 · £15
 - [Gildan Christmas UK 14-16 Black Moose Fair Isle Ugly Christmas Sweatshirt Unisex Crewneck](gildan-christmas-uk-14-16-black-moose-fair-isle-ugly-christmas-sweatshirt-unisex-crewneck.md) - UK14 · £15
 - [Gildan Touchdown Jesus Clemson Tigers Oversized Christmas Sweatshirt XL Purple Orange Football](gildan-touchdown-jesus-clemson-tigers-oversized-christmas-sweatshirt-xl-purple-orange-football.md) - XL · £19.50
 - [Hasting & Smith Vintage Embroidered Sweatshirt 2X UK 22 Bridge Autumn Grannycore](hasting-smith-vintage-embroidered-sweatshirt-2x-uk-22-bridge-autumn-grannycore.md) - UK22 · £18
@@ -378,6 +380,22 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Sutton Studio Womens Gold Leather Trousers W31 L31 UK 14 High 11.5”Rise Straight](sutton-studio-womens-gold-leather-trousers-w31-l31-uk-14-high-11-5rise-straight.md) - UK14 · £41
 - [Vintage AllSaints Pure 100% Virgin Wool Low Rise 8.5” Wide Leg Crinkled Trousers W29 L27.5 UK8-10](allsaints-womens-100wool-low-rise-8-5-wide-leg-crinkled-trousers-w29l27-5-uk10.md) - UK10 · £72
 
+## Accessories (13)
+
+- [Art Print Scarf Floral Still Life Oil Painting Mustard Purple Red Fringed Oversized Shawl Wrap](art-print-scarf-floral-still-life-oil-painting-mustard-purple-red-fringed-oversized-shawl-wrap.md) - £13.50
+- [Balmain Paris mens 90s vintage 100% silk geometric patterned tie black grey](balmain-paris-mens-90s-vintage-100-silk-geometric-patterned-tie-black-grey.md) - £16
+- [Chunky Leopard Print Scarf Brown Grey Fluffy Brushed Knit Fringed Oversized Winter Animal Print](chunky-leopard-print-scarf-brown-grey-fluffy-brushed-knit-fringed-oversized-winter-animal-print.md) - £10.50
+- [DKNY Vintage Y2K Monogram Logo Pink Brown Pure 100% Silk Scarf Made in Italy Headscarf](dkny-vintage-y2k-monogram-logo-pink-brown-pure-100-silk-scarf-made-in-italy-headscarf.md) - £16
+- [Echt Lammfell Lambskin Shearling Gloves Size S Dark Brown Suede Fur Cuff Winter Vintage](echt-lammfell-lambskin-shearling-gloves-size-s-dark-brown-suede-fur-cuff-winter-vintage.md) - S · £21.50
+- [Happy Paws Dog Santa Cape Size M 27 cm Christmas Dog Costume Hooded Red Pug](happy-paws-dog-santa-cape-size-m-27-cm-christmas-dog-costume-hooded-red-pug-2.md) - M · £7
+- [Land Rover 100% Scottish Cashmere Scarf Blue Navy Check Fringed Unisex Wrap](land-rover-100-scottish-cashmere-scarf-blue-navy-check-fringed-unisex-wrap.md) - £31.50
+- [Odeon 100% Pure Cashmere Striped Scarf Fringed Multicolour Knit Unisex Neutral Winter Vintage](odeon-100-pure-cashmere-striped-scarf-fringed-multicolour-knit-unisex-neutral-winter-vintage.md) - £31.50
+- [Ostinelli Seta Italian Reversible Jacquard Scarf Shawl Wool Wrap Navy Burgundy Geometric Fringed](ostinelli-seta-italian-reversible-jacquard-scarf-shawl-wool-wrap-navy-burgundy-geometric-fringed.md) - £31.50
+- [Vintage 90s Brown Women’s Lambskin Leather Gloves Size 8 Soft Grain Minimalist](vintage-90s-brown-womens-lambskin-leather-gloves-size-8-soft-grain-minimalist.md) - 8 · £19.50
+- [Vintage Scottish Pure 100% cashmere tartan fringe scarf blue plaid unisex luxury](vintage-scottish-pure-100-cashmere-tartan-fringe-scarf-blue-plaid-unisex-luxury.md) - £45
+- [Vintage Wool Blend Fair Isle Bucket Hat Cream Knit Winter Nordic Y2K Unisex](vintage-wool-blend-fair-isle-bucket-hat-cream-knit-winter-nordic-y2k-unisex.md) - £16
+- [Vintage black genuine leather gloves UK 8-10 classic fitted wrist buckle flare slit gloves](vintage-womens-black-genuine-leather-gloves-s-fitted-wrist-buckle-flare-slit.md) - UK10 · £21.50
+
 ## Blazers (13)
 
 - [Austin Reed Vintage Mens Pure Wool Checked Blazer 42R/L 90s Tartan Plaid Jacket](austin-reed-vintage-mens-pure-wool-checked-blazer-42r-l-90s-tartan-plaid-jacket.md) - £40.50
@@ -393,21 +411,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Scoop Womens Camel Wool Double Breasted Blazer UK 8 Fitted Jacket Minimalist Y2K](scoop-womens-camel-wool-double-breasted-blazer-uk-8-fitted-jacket-minimalist-y2k.md) - UK8 · £27
 - [Ventiuno Mens Italian Vintage Brown Leather Jacket 3XL Oversized Button Blazer](ventiuno-mens-italian-vintage-brown-leather-jacket-3xl-oversized-button-blazer.md) - XXXL · £40.50
 - [Votre Nom Vintage Wool Button Blazer UK 12-14 Grey Check Leather Collar Tailored Fitted Jacket](votre-nom-womens-grey-prince-of-wales-wool-fitted-button-blazer-uk-10-12.md) - UK10 · £22.50
-
-## Accessories (12)
-
-- [Art Print Scarf Floral Still Life Oil Painting Mustard Purple Red Fringed Oversized Shawl Wrap](art-print-scarf-floral-still-life-oil-painting-mustard-purple-red-fringed-oversized-shawl-wrap.md) - £13.50
-- [Balmain Paris mens 90s vintage 100% silk geometric patterned tie black grey](balmain-paris-mens-90s-vintage-100-silk-geometric-patterned-tie-black-grey.md) - £16
-- [Chunky Leopard Print Scarf Brown Grey Fluffy Brushed Knit Fringed Oversized Winter Animal Print](chunky-leopard-print-scarf-brown-grey-fluffy-brushed-knit-fringed-oversized-winter-animal-print.md) - £10.50
-- [DKNY Vintage Y2K Monogram Logo Pink Brown Pure 100% Silk Scarf Made in Italy Headscarf](dkny-vintage-y2k-monogram-logo-pink-brown-pure-100-silk-scarf-made-in-italy-headscarf.md) - £16
-- [Echt Lammfell Lambskin Shearling Gloves Size S Dark Brown Suede Fur Cuff Winter Vintage](echt-lammfell-lambskin-shearling-gloves-size-s-dark-brown-suede-fur-cuff-winter-vintage.md) - S · £21.50
-- [Happy Paws Dog Santa Cape Size M 27 cm Christmas Dog Costume Hooded Red Pug](happy-paws-dog-santa-cape-size-m-27-cm-christmas-dog-costume-hooded-red-pug-2.md) - M · £7
-- [Land Rover 100% Scottish Cashmere Scarf Blue Navy Check Fringed Unisex Wrap](land-rover-100-scottish-cashmere-scarf-blue-navy-check-fringed-unisex-wrap.md) - £31.50
-- [Odeon 100% Pure Cashmere Striped Scarf Fringed Multicolour Knit Unisex Neutral Winter Vintage](odeon-100-pure-cashmere-striped-scarf-fringed-multicolour-knit-unisex-neutral-winter-vintage.md) - £31.50
-- [Vintage 90s Brown Women’s Lambskin Leather Gloves Size 8 Soft Grain Minimalist](vintage-90s-brown-womens-lambskin-leather-gloves-size-8-soft-grain-minimalist.md) - 8 · £19.50
-- [Vintage Scottish Pure 100% cashmere tartan fringe scarf blue plaid unisex luxury](vintage-scottish-pure-100-cashmere-tartan-fringe-scarf-blue-plaid-unisex-luxury.md) - £45
-- [Vintage Wool Blend Fair Isle Bucket Hat Cream Knit Winter Nordic Y2K Unisex](vintage-wool-blend-fair-isle-bucket-hat-cream-knit-winter-nordic-y2k-unisex.md) - £16
-- [Vintage black genuine leather gloves UK 8-10 classic fitted wrist buckle flare slit gloves](vintage-womens-black-genuine-leather-gloves-s-fitted-wrist-buckle-flare-slit.md) - UK10 · £21.50
 
 ## Bags (11)
 
