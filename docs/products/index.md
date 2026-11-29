@@ -6,7 +6,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 # Pieces in stock at Kitanesque
 
-386 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 28 November 2026.
+391 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 29 November 2026.
 
 ## Jeans (99)
 
@@ -146,8 +146,9 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Zapa Paris teal ribbed maxi dress square neck minimalist bodycon Y2K 00s sheer summer](zapa-paris-teal-ribbed-maxi-dress-square-neck-minimalist-bodycon-y2k-00s-sheer-s.md) - S · £26.50
 - [Zara rust orange asymmetric zip one shoulder midi dress UK 8-10 grunge fitted](zara-rust-orange-asymmetric-zip-one-shoulder-midi-dress-uk-8-10-grunge-fitted.md) - UK10 · £18.50
 
-## Jumpers (31)
+## Jumpers (30)
 
+- [Abercrombie & Fitch Vintage 90s Cable Knit Cricket Jumper L Yellow Cotton V Neck Tennis Sweater](abercrombie-fitch-vintage-90s-cable-knit-cricket-jumper-l-yellow-cotton-v-neck-tennis-sweater.md) - L · £48.50
 - [Absolut 100% Cashmere Womens blush pink embroidered rainbow fitted jumper UK 4-6-8](absolut-100-cashmere-womens-blush-pink-embroidered-rainbow-fitted-jumper-uk-6-8.md) - UK4 · £67.50
 - [Barrie Scotland Womens 100% New Wool Hot Pink V-Neck Jumper UK 8-10 Luxury Knit](barrie-scotland-womens-100-new-wool-hot-pink-v-neck-jumper-uk-8-10-luxury-knit.md) - UK10 · £67.50
 - [Billionaire mens red lion embroidered crewneck wool blend jumper oversized 3XL](billionaire-mens-red-lion-embroidered-crewneck-wool-blend-jumper-oversized-3xl.md) - XXXL · £31.50
@@ -158,12 +159,9 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Destiny Vintage Christmas Jumper L-XL Gingerbread Man Knit Cream Crewneck Sweater](destiny-vintage-christmas-jumper-l-xl-gingerbread-man-knit-cream-crewneck-sweater.md) - L · £18.50
 - [Duffy Womens Blue Grey 100% cashmere deep V-neck oversized longline jumper UK12](duffy-womens-blue-grey-100-cashmere-deep-v-neck-oversized-longline-jumper-uk12.md) - UK12 · £63
 - [Dunnes Stores Blue Merino Wool Blend V-Neck Jumper UK 8–10 Quiet Luxury](dunnes-stores-blue-merino-wool-blend-v-neck-jumper-uk-8-10-quiet-luxury.md) - UK8 · £15
-- [F&F The Grinch Christmas Jumper Men's M Navy Fair Isle Dr Seuss Knit](ff-the-grinch-christmas-jumper-mens-m-navy-fair-isle-dr-seuss-knit.md) - M · £9
 - [F&F mens 100% lambswool jumper XXL purple chunky crew neck Woolmark knit](ff-mens-100-lambswool-jumper-xxl-purple-chunky-crew-neck-woolmark-knit.md) - XXL · £22.50
 - [F&F womens 100% Cashmere V Neck Jumper UK 12-14 Blue Puff Sleeve Knit Sweater](ff-womens-100-cashmere-v-neck-jumper-uk-12-14-blue-puff-sleeve-knit-sweater-2.md) - UK12 · £25
-- [Hawick Cashmere of Scotland Navy V Neck Jumper UK 8/10 100% Pure Cashmere Made in Scotland](hawick-cashmere-of-scotland-navy-v-neck-jumper-uk-8-10-100-pure-cashmere-made-in-scotland.md) - UK10 · £31.50
 - [Heyton Womens Pure 100% Merino Wool Striped Crewneck Fitted Jumper UK 8–10](heyton-womens-pure-100-merino-wool-striped-crewneck-fitted-jumper-uk-8-10.md) - UK8 · £22.50
-- [J.Crew Collection Womens Italian 100% Cashmere Jumper S Navy Crew Neck UK 8-10](j-crew-collection-womens-italian-100-cashmere-jumper-s-navy-crew-neck-uk-8-10.md) - UK10 · £43
 - [John Lewis Womens 100% Cashmere Jumper UK 8-10 Pink Colour Stripe Crew Neck](john-lewis-womens-100-cashmere-jumper-uk-8-10-pink-colour-stripe-crew-neck.md) - UK10 · £34
 - [John Lewis Womens 100% Cashmere Lilac Pink V-Neck Jumper Sweater UK 8-10 Luxury](john-lewis-womens-100-cashmere-lilac-pink-v-neck-jumper-sweater-uk-8-10-luxury.md) - UK10 · £31.50
 - [Lord&Taylor Womens 100% cashmere Pink Cable Knit Fitted Crewneck Jumper UK 8-10](lordtaylor-womens-100-cashmere-pink-cable-knit-fitted-crewneck-jumper-uk-8-10.md) - UK10 · £40.50
@@ -178,6 +176,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Star Wars Darth Vader Christmas Jumper S/M I'm Your Father Red Knit Sweater](star-wars-darth-vader-christmas-jumper-s-m-im-your-father-red-knit-sweater.md) - M · £16
 - [Tahari Womens Pure 100% Cashmere Jumper Grey UK 12 Stitch Oversized Sweater](tahari-womens-pure-100-cashmere-jumper-grey-uk-12-stitch-oversized-sweater.md) - UK12 · £43
 - [Tulchan 90s Womens 100% new wool red embroidered chunky boxy knit jumper UK 8-10](tulchan-90s-womens-100-new-wool-red-embroidered-chunky-boxy-knit-jumper-uk-8-10.md) - UK10 · £58.50
+- [Tulchan Navy Polka Dot Knit Tunic Jumper UK 16 Scoop Neck Oversized 3/4 Sleeve Bobble Spot Cotton](tulchan-navy-polka-dot-knit-tunic-jumper-uk-16-scoop-neck-oversized-3-4-sleeve-bobble-spot-cotton.md) - UK16 · £13.50
 - [Whistles 100% Cashmere Funnel Neck Jumper L UK 14-16 Ivory Oversized Split Cuff Knit Luxury Sweater](whistles-100-cashmere-funnel-neck-jumper-l-uk-14-16-ivory-oversized-split-cuff-knit-luxury-sweater.md) - UK14 · £58.50
 
 ## Sweatshirts (27)
@@ -309,7 +308,27 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Vintage Wallis Womens Floral Full Midi Pleated Skirt UK8/S W26 100% Viscose](vintage-wallis-womens-floral-full-midi-pleated-skirt-uk8-s-w26-100-viscose.md) - UK8 · £22.50
 - [Zoe Womens Low Rise Embellished Denim Mini Skirt UK 8-10 W30 Beaded Sequin Raw](zoe-womens-low-rise-embellished-denim-mini-skirt-uk-8-10-w30-beaded-sequin-raw.md) - UK10 · £18
 
-## Cardigans (15)
+## Coats (17)
+
+- [Allander House of Fraser Men’s brown suede shearling sheepskin coat M 90s afghan](allander-house-of-fraser-mens-brown-suede-shearling-sheepskin-coat-m-90s-afghan.md) - M · £49.50
+- [Aviator men's real sheepskin coat brown chunky suede leather jacket UK 12-14/M](aviator-mens-real-sheepskin-coat-brown-chunky-suede-leather-jacket-uk-12-14-m.md) - UK12 · £63
+- [Beth Terrell Womens Black Genuine Suede Leather Trench Long Coat Jacket UK14-16](beth-terrell-womens-black-genuine-suede-leather-trench-long-coat-jacket-uk14-16.md) - UK14 · £49.50
+- [Chantal Rosner Womens Y2K Penny Lane Afghan Fur Long Coat UK 12/14 Maxi Beige](chantal-rosner-womens-y2k-penny-lane-afghan-fur-long-coat-uk-12-14-maxi-beige.md) - UK12 · £67.50
+- [EAST Womens Brown 100% Linen Draped Waterfall Long Jacket Coat UK 12-14](east-womens-brown-100-linen-draped-waterfall-long-jacket-coat-uk-12-14.md) - UK12 · £19.50
+- [Fabbri Vintage Toscana Shearling Coat Penny Lane Suede Sheepskin Oversized UK 12-16 Beige](fabbri-vintage-toscana-shearling-coat-penny-lane-suede-sheepskin-oversized-uk-12-16-beige.md) - UK12 · £198
+- [Illusion Vintage 90s Olive Green Genuine Leather Longline Fitted Blazer Coat UK 12-14](illusion-vintage-90s-olive-green-genuine-leather-longline-fitted-blazer-coat-uk-12-14.md) - UK12 · £49.50
+- [Jonathan Michael Vintage 80s Wool Swing Coat Black Velvet Braid Trim Double Breasted UK 16-18](jonathan-michael-vintage-80s-wool-swing-coat-black-velvet-braid-trim-double-breasted-uk-16-18.md) - UK16 · £43
+- [Kesta London womens wool cashmere oversized coat UK 16-18 raspberry red jacket](kesta-london-womens-wool-cashmere-oversized-coat-uk-16-18-raspberry-red-jacket.md) - UK16 · £34
+- [M.F.L. Womens Faux Shearling Afghan Coat UK 14-16 Penny Lane Long Whipstitch](m-f-l-womens-faux-shearling-afghan-coat-uk-14-16-penny-lane-long-whipstitch.md) - UK14 · £25
+- [Marithé+François Girbaud Womens black wool ruffle fitted coat UK 8-10 jacket](marithefrancois-girbaud-womens-black-wool-ruffle-fitted-coat-uk-8-10-jacket.md) - UK10 · £171
+- [New York & Company Mens Oversized Leather Glossy Black Belted Midi Trench Coat XL Jacket](new-york-company-mens-leather-glossy-black-belted-midi-trench-coat-xl-uk-16-18.md) - UK16 · £58.50
+- [Pink Jeans Womens button denim fitted trench coat belted long jacket UK 10-12](pink-jeans-womens-button-denim-fitted-trench-coat-belted-long-jacket-uk-10-12.md) - UK10 · £25
+- [Thomas Jeans Womens Blue Denim Belted Midi Button Trench Coat belt UK 10-12](thomas-jeans-womens-blue-denim-belted-midi-button-trench-coat-belt-uk-10-12.md) - UK10 · £25
+- [Vintage 70s Real Shearling Penny Lane Fit&Flare Coat UK 8 Brown Suede Long Curly Chunky Sheepskin](vintage-70s-real-shearling-penny-lane-fitflare-coat-uk-8-brown-suede-long-curly-chunky-sheepskin.md) - UK8 · £124
+- [Womens Brown Merino Wool Knit Fitted Coat Fur Penny Lane Afghan Cardigan UK 8-10](womens-brown-merino-wool-knit-fitted-coat-fur-penny-lane-afghan-cardigan-uk-8-10.md) - UK10 · £67.50
+- [Xanaka Womens Y2K grey faux fur shearling coat UK 8-10 fitted Penny Lane Afghan](xanaka-womens-y2k-grey-faux-fur-shearling-coat-uk-8-10-fitted-penny-lane-afghan.md) - UK10 · £31.50
+
+## Cardigans (16)
 
 - [Anna Pure 100% New Wool Floral Embroidered Fair Isle Button Cardigan UK10-12 Crewneck Knit](anna-pure-100-new-wool-floral-embroidered-fair-isle-button-cardigan-uk10-12-crewneck-knit.md) - UK10 · £40.50
 - [Autograph 100% Cashmere Crew Neck Cardigan UK 6-8 Camel Beige Fitted Button Up Minimalist](autograph-100-cashmere-crew-neck-cardigan-uk-6-8-camel-beige-fitted-button-up-minimalist.md) - UK6 · £21.50
@@ -322,28 +341,11 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Jaeger Pure 100% Cashmere Grey Draped Open Front Relaxed Shawl Collar Cardigan UK 10–12](jaeger-womens-100-cashmere-grey-ribbed-tie-front-open-front-cardigan-uk12-14-m.md) - UK10 · £45
 - [Jette Joop Womens Pink 100% cashmere embellished rhinestone cardigan UK 10-12](jette-joop-womens-pink-100-cashmere-embellished-rhinestone-cardigan-uk-10-12.md) - UK10 · £33
 - [Jumper 1234 Womens 100% Cashmere Cardigan UK 8 Green Custom Flower Stitch Boho](jumper-1234-womens-100-cashmere-cardigan-uk-8-green-custom-flower-stitch-boho.md) - UK8 · £90
+- [M&S Collection Navy Speckled Chunky Rib Knit Cardigan XS UK 6-8 V Neck Longline Pockets](ms-collection-navy-speckled-chunky-rib-knit-cardigan-xs-uk-6-8-v-neck-longline-pockets.md) - UK6 · £10.50
 - [Miss Foxy Vintage Red Floral Fair Isle Button Cardigan Folk Chunky Knit UK 8–10](miss-foxy-vintage-red-floral-fair-isle-button-cardigan-folk-chunky-knit-uk-8-10.md) - UK8 · £22.50
 - [Repeat Womens 100% Cashmere grey longline fitted button cardigan UK 8-10 v-neck](repeat-womens-100-cashmere-grey-longline-fitted-button-cardigan-uk-8-10-v-neck.md) - UK10 · £112.50
 - [Tianyuboge womens 100% Cashmere Baby Blue Button Fitted Crewneck Cardigan UK 6-8](tianyuboge-womens-100-cashmere-baby-blue-button-fitted-crewneck-cardigan-uk-6-8.md) - UK6 · £31.50
 - [Vintage Womens Pure 100% Cashmere Beige Velvet Button Cardigan UK10-12 Beaded](vintage-womens-pure-100-cashmere-beige-velvet-button-cardigan-uk10-12-beaded.md) - UK10 · £58.50
-
-## Coats (15)
-
-- [Allander House of Fraser Men’s brown suede shearling sheepskin coat M 90s afghan](allander-house-of-fraser-mens-brown-suede-shearling-sheepskin-coat-m-90s-afghan.md) - M · £49.50
-- [Aviator men's real sheepskin coat brown chunky suede leather jacket UK 12-14/M](aviator-mens-real-sheepskin-coat-brown-chunky-suede-leather-jacket-uk-12-14-m.md) - UK12 · £63
-- [Beth Terrell Womens Black Genuine Suede Leather Trench Long Coat Jacket UK14-16](beth-terrell-womens-black-genuine-suede-leather-trench-long-coat-jacket-uk14-16.md) - UK14 · £49.50
-- [Chantal Rosner Womens Y2K Penny Lane Afghan Fur Long Coat UK 12/14 Maxi Beige](chantal-rosner-womens-y2k-penny-lane-afghan-fur-long-coat-uk-12-14-maxi-beige.md) - UK12 · £67.50
-- [EAST Womens Brown 100% Linen Draped Waterfall Long Jacket Coat UK 12-14](east-womens-brown-100-linen-draped-waterfall-long-jacket-coat-uk-12-14.md) - UK12 · £19.50
-- [Illusion Vintage 90s Olive Green Genuine Leather Longline Fitted Blazer Coat UK 12-14](illusion-vintage-90s-olive-green-genuine-leather-longline-fitted-blazer-coat-uk-12-14.md) - UK12 · £49.50
-- [Jonathan Michael Vintage 80s Wool Swing Coat Black Velvet Braid Trim Double Breasted UK 16-18](jonathan-michael-vintage-80s-wool-swing-coat-black-velvet-braid-trim-double-breasted-uk-16-18.md) - UK16 · £43
-- [Kesta London womens wool cashmere oversized coat UK 16-18 raspberry red jacket](kesta-london-womens-wool-cashmere-oversized-coat-uk-16-18-raspberry-red-jacket.md) - UK16 · £34
-- [M.F.L. Womens Faux Shearling Afghan Coat UK 14-16 Penny Lane Long Whipstitch](m-f-l-womens-faux-shearling-afghan-coat-uk-14-16-penny-lane-long-whipstitch.md) - UK14 · £25
-- [Marithé+François Girbaud Womens black wool ruffle fitted coat UK 8-10 jacket](marithefrancois-girbaud-womens-black-wool-ruffle-fitted-coat-uk-8-10-jacket.md) - UK10 · £171
-- [New York & Company Mens Oversized Leather Glossy Black Belted Midi Trench Coat XL Jacket](new-york-company-mens-leather-glossy-black-belted-midi-trench-coat-xl-uk-16-18.md) - UK16 · £58.50
-- [Pink Jeans Womens button denim fitted trench coat belted long jacket UK 10-12](pink-jeans-womens-button-denim-fitted-trench-coat-belted-long-jacket-uk-10-12.md) - UK10 · £25
-- [Thomas Jeans Womens Blue Denim Belted Midi Button Trench Coat belt UK 10-12](thomas-jeans-womens-blue-denim-belted-midi-button-trench-coat-belt-uk-10-12.md) - UK10 · £25
-- [Womens Brown Merino Wool Knit Fitted Coat Fur Penny Lane Afghan Cardigan UK 8-10](womens-brown-merino-wool-knit-fitted-coat-fur-penny-lane-afghan-cardigan-uk-8-10.md) - UK10 · £67.50
-- [Xanaka Womens Y2K grey faux fur shearling coat UK 8-10 fitted Penny Lane Afghan](xanaka-womens-y2k-grey-faux-fur-shearling-coat-uk-8-10-fitted-penny-lane-afghan.md) - UK10 · £31.50
 
 ## Shirts & blouses (15)
 
@@ -362,23 +364,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Walt Disney Mickey’s Splashers J.G. Hook 90s mens blue yellow oversized shirt M](walt-disney-mickeys-splashers-j-c-hook-90s-mens-blue-yellow-oversized-shirt-m.md) - M · £22.50
 - [Womens Abstract Floral Sheer Button Shirt Blouse UK12-14 Cottagecore Boho Pink](womens-abstract-floral-sheer-button-shirt-blouse-uk12-14-cottagecore-boho-pink.md) - UK12 · £15
 - [Womens Botanical Floral Fitted Button Shirt Sleeveless Top Blouse Green UK 12-14](womens-botanical-floral-fitted-button-shirt-sleeveless-top-blouse-green-uk-12-14.md) - UK12 · £18.50
-
-## Trousers (14)
-
-- [Agenda Taupe Leather Trousers High 13”rise W41 L30.5 UK 20-22 Straight Bootcut Plus Size Vintage](agenda-taupe-leather-trousers-high-13rise-w41-l30-5-uk-20-22-straight-bootcut-plus-size-vintage.md) - UK20 · £21.50
-- [Danier Womens 90s High Rise W26L28 Black Genuine Leather Trousers UK 8 Tapered](danier-womens-90s-high-rise-w26l28-black-genuine-leather-trousers-uk-8-tapered.md) - UK8 · £44
-- [Devernois womens pure lambswool houndstooth wide leg trousers W28L35 UK8](devernois-womens-pure-lambswool-houndstooth-wide-leg-trousers-w28l35-uk8.md) - UK8 · £49.50
-- [Frontier Womens High 11.5”Rise Black Leather Trousers UK 6/8 W25 L32.5 Straight](frontier-womens-high-11-5rise-black-leather-trousers-uk-6-8-w25-l32-5-straight.md) - UK6 · £41
-- [Gardeur Pure 100% New Wool Check High Rise 11.5” W29L26 UK8-10 Plaid Tapered Straigh Leg](gardeur-pure-100-new-wool-check-high-rise-11-5-w29l26-uk8-10-plaid-tapered-straigh-leg.md) - UK10 · £31.50
-- [Hobbs Womens Silk Velvet Wide Leg High Rise 12”Trousers W35 L29.5 UK 12-14 Black](hobbs-womens-silk-velvet-wide-leg-high-rise-12trousers-w35-l29-5-uk-12-14-black.md) - UK12 · £30.50
-- [Jordan Womens Faux Leather Cargo Trousers W34 L30.5 UK 14-16 Black Purple Wide](jordan-womens-faux-leather-cargo-trousers-w34-l30-5-uk-14-16-black-purple-wide.md) - UK14 · £42
-- [Miss Sixty Womens Low 9”Rise Cargo Military Trousers W26L31.5 UK 8-10 Khaki Knit](miss-sixty-womens-low-9rise-cargo-military-trousers-w26l31-5-uk-8-10-khaki-knit.md) - UK10 · £67.50
-- [Newport News Womens High Rise Leather Trousers W28L26 Petite UK 10 Green Flare](newport-news-womens-high-rise-leather-trousers-w28l26-petite-uk-10-green-flare.md) - UK10 · £41
-- [Pinko Womens Cargo Low 9”Rise Trousers UK8-10 W29 L34 Tall Beige Wide Leg Barrel](pinko-womens-cargo-low-9rise-trousers-uk8-10-w29-l34-tall-beige-wide-leg-barrel.md) - UK10 · £58.50
-- [Sahara Vintage Real Leather Trousers Mid 10.5”Rise W31 L28.5 UK 12 Black Straight Leg Y2K Biker](sahara-vintage-real-leather-trousers-mid-10-5rise-w31-l28-5-uk-12-black-straight-leg-y2k-biker.md) - UK12 · £34
-- [Savida Blush Pink High Rise 12” Wide Leg Tailored Trousers UK 10 W30 L29 Soft girl Y2K](savida-blush-pink-high-rise-12-wide-leg-tailored-trousers-uk-10-w30-l29-soft-girl-y2k.md) - UK10 · £16
-- [Sutton Studio Womens Gold Leather Trousers W31 L31 UK 14 High 11.5”Rise Straight](sutton-studio-womens-gold-leather-trousers-w31-l31-uk-14-high-11-5rise-straight.md) - UK14 · £41
-- [Vintage AllSaints Pure 100% Virgin Wool Low Rise 8.5” Wide Leg Crinkled Trousers W29 L27.5 UK8-10](allsaints-womens-100wool-low-rise-8-5-wide-leg-crinkled-trousers-w29l27-5-uk10.md) - UK10 · £72
 
 ## Accessories (13)
 
@@ -412,7 +397,23 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Ventiuno Mens Italian Vintage Brown Leather Jacket 3XL Oversized Button Blazer](ventiuno-mens-italian-vintage-brown-leather-jacket-3xl-oversized-button-blazer.md) - XXXL · £40.50
 - [Votre Nom Vintage Wool Button Blazer UK 12-14 Grey Check Leather Collar Tailored Fitted Jacket](votre-nom-womens-grey-prince-of-wales-wool-fitted-button-blazer-uk-10-12.md) - UK10 · £22.50
 
-## Bags (11)
+## Trousers (13)
+
+- [Agenda Taupe Leather Trousers High 13”rise W41 L30.5 UK 20-22 Straight Bootcut Plus Size Vintage](agenda-taupe-leather-trousers-high-13rise-w41-l30-5-uk-20-22-straight-bootcut-plus-size-vintage.md) - UK20 · £21.50
+- [Danier Womens 90s High Rise W26L28 Black Genuine Leather Trousers UK 8 Tapered](danier-womens-90s-high-rise-w26l28-black-genuine-leather-trousers-uk-8-tapered.md) - UK8 · £44
+- [Devernois womens pure lambswool houndstooth wide leg trousers W28L35 UK8](devernois-womens-pure-lambswool-houndstooth-wide-leg-trousers-w28l35-uk8.md) - UK8 · £49.50
+- [Frontier Womens High 11.5”Rise Black Leather Trousers UK 6/8 W25 L32.5 Straight](frontier-womens-high-11-5rise-black-leather-trousers-uk-6-8-w25-l32-5-straight.md) - UK6 · £41
+- [Gardeur Pure 100% New Wool Check High Rise 11.5” W29L26 UK8-10 Plaid Tapered Straigh Leg](gardeur-pure-100-new-wool-check-high-rise-11-5-w29l26-uk8-10-plaid-tapered-straigh-leg.md) - UK10 · £31.50
+- [Hobbs Womens Silk Velvet Wide Leg High Rise 12”Trousers W35 L29.5 UK 12-14 Black](hobbs-womens-silk-velvet-wide-leg-high-rise-12trousers-w35-l29-5-uk-12-14-black.md) - UK12 · £30.50
+- [Jordan Womens Faux Leather Cargo Trousers W34 L30.5 UK 14-16 Black Purple Wide](jordan-womens-faux-leather-cargo-trousers-w34-l30-5-uk-14-16-black-purple-wide.md) - UK14 · £42
+- [Miss Sixty Womens Low 9”Rise Cargo Military Trousers W26L31.5 UK 8-10 Khaki Knit](miss-sixty-womens-low-9rise-cargo-military-trousers-w26l31-5-uk-8-10-khaki-knit.md) - UK10 · £67.50
+- [Newport News Womens High Rise Leather Trousers W28L26 Petite UK 10 Green Flare](newport-news-womens-high-rise-leather-trousers-w28l26-petite-uk-10-green-flare.md) - UK10 · £41
+- [Pinko Womens Cargo Low 9”Rise Trousers UK8-10 W29 L34 Tall Beige Wide Leg Barrel](pinko-womens-cargo-low-9rise-trousers-uk8-10-w29-l34-tall-beige-wide-leg-barrel.md) - UK10 · £58.50
+- [Sahara Vintage Real Leather Trousers Mid 10.5”Rise W31 L28.5 UK 12 Black Straight Leg Y2K Biker](sahara-vintage-real-leather-trousers-mid-10-5rise-w31-l28-5-uk-12-black-straight-leg-y2k-biker.md) - UK12 · £34
+- [Savida Blush Pink High Rise 12” Wide Leg Tailored Trousers UK 10 W30 L29 Soft girl Y2K](savida-blush-pink-high-rise-12-wide-leg-tailored-trousers-uk-10-w30-l29-soft-girl-y2k.md) - UK10 · £16
+- [Sutton Studio Womens Gold Leather Trousers W31 L31 UK 14 High 11.5”Rise Straight](sutton-studio-womens-gold-leather-trousers-w31-l31-uk-14-high-11-5rise-straight.md) - UK14 · £41
+
+## Bags (12)
 
 - [Alexander McQueen Flapper Novak Leather Shoulder large Handbag Black Gold 2008](alexander-mcqueen-flapper-novak-leather-shoulder-large-handbag-black-gold-2008.md) - £252
 - [Bolla Vintage Dark Brown Burgundy Leather Saddle Crossbody Messenger Bag Buckle](bolla-vintage-dark-brown-burgundy-leather-saddle-crossbody-messenger-bag-buckle.md) - £22.50
@@ -420,27 +421,31 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Coach Legacy Mini Hamptons Market Tote 9846 tan leather bag Satchel Bag Purse](coach-legacy-mini-hamptons-market-tote-9846-tan-leather-bag-satchel-bag-purse.md) - £72
 - [Coach Madison 17016 Ivory Leather Drawstring Shoulder Hobo Bag Slouchy Logo](coach-madison-17016-ivory-leather-drawstring-shoulder-hobo-bag-slouchy-logo.md) - £121.50
 - [Coach Metro Horse & Carriage Large Tote Bag Beige Crossgrain Leather Shopper](coach-metro-horse-carriage-large-tote-bag-beige-crossgrain-leather-shopper.md) - £67.50
+- [Coach Vintage 1998 Tribeca Shopper Tote J8E-9098 Brown Leather Shoulder Bag 90s Y2K](coach-vintage-1998-tribeca-shopper-tote-j8e-9098-brown-leather-shoulder-bag-90s-y2k.md) - £70
 - [Coach Vintage 2001 Canvas Chunky Buckle Leather Saddle Flap Messenger Crossbody Bag Cream](coach-vintage-2001-canvas-chunky-buckle-leather-saddle-flap-messenger-crossbody-bag-cream.md) - £94.50
 - [Custom Suede leather Utility Belt Festival Pocket Waist Bag Burning Man W27-31 UK8-10 Biker](custom-womens-suede-leather-utility-belt-festival-pocket-waist-bag-adjustable.md) - UK10 · £75
 - [Moyna vintage silver beaded evening clutch bag hand embellished occasion purse](moyna-vintage-silver-beaded-evening-clutch-bag-hand-embellished-occasion-purse.md) - £40.50
 - [Vintage 90s Furla Y2K Brown Pebbled Leather Slouchy Hobo Shoulder Bag O-Ring](vintage-90s-furla-y2k-brown-pebbled-leather-slouchy-hobo-shoulder-bag-o-ring.md) - £130.50
 - [Vivienne Westwood Jasmin Dusty Pink Pebble Leather Orb Handbag Shoulder Bag](vivienne-westwood-jasmin-dusty-pink-pebble-leather-orb-handbag-shoulder-bag.md) - £292.50
 
-## Waistcoats (7)
+## Boots & shoes (8)
+
+- [Black Leather Slouch Mid Calf Boots UK 6 Goodyear Welt Block Heel Western Biker Boho Grunge](black-leather-slouch-mid-calf-boots-uk-6-goodyear-welt-block-heel-western-biker-boho-grunge.md) - UK6 · £40.50
+- [Bronx Womens Shearling Suede Knee High Boots UK 5 Fold Down Buckle Heeled Biker](bronx-womens-shearling-suede-knee-high-boots-uk-5-fold-down-buckle-heeled-biker.md) - UK5 · £34
+- [Fly London Womens Brown Suede Slouch Knee High Boots EU40/UK7 Chunky Block Heel](fly-london-womens-brown-suede-slouch-knee-high-boots-eu40-uk7-chunky-block-heel.md) - UK7 · £67.50
+- [Hobbs Y2K Chunky Shearling Sheepskin Wrap Strap Boots EU 38 UK 5 Brown Leather Boho](hobbs-y2k-chunky-shearling-sheepskin-wrap-strap-boots-eu-38-uk-5-brown-leather-boho.md) - UK5 · £57.50
+- [Hush Puppies Black Leather Knee High Riding Boots UK 4 EU 37 Buckle Strap Biker Block Heel Zip](hush-puppies-black-leather-knee-high-riding-boots-uk-4-eu-37-buckle-strap-biker-block-heel-zip.md) - UK4 · £39.50
+- [Oswaldo Pericoli Y2K Black Slouch Soft Leather Knee High Biker Boots EU41/UK8 Buckle Block Heel](oswaldo-pericoli-y2k-black-slouch-soft-leather-knee-high-biker-boots-eu41-uk8-buckle-block-heel.md) - UK8 · £61
+- [Strategia Leather Over Knee High Biker Pull On Slouch Boots UK 6 Gold Military Patch Embroidered](strategia-leather-over-knee-high-biker-pull-on-slouch-boots-uk-6-gold-military-patch-embroidered.md) - UK6 · £135
+- [UST Black Soft Grain Leather Knee High Riding Boots EU 40.5 UK 7.5 Buckle Biker Block Heel](ust-black-soft-grain-leather-knee-high-riding-boots-eu-40-5-uk-7-5-buckle-biker-block-heel.md) - UK7 · £45
+
+## Waistcoats (8)
 
 - [Casucci Womens Ferrari Marlboro Custom Black Denim Biker Button Vest UK 8-10](casucci-womens-ferrari-marlboro-custom-black-denim-biker-button-vest-uk-8-10.md) - UK10 · £21
 - [Claire France Womens Vintage 90s Brown Suede Leather Waistcoat 1X UK 18 Gilet](claire-france-womens-vintage-90s-brown-suede-leather-waistcoat-1x-uk-18-gilet.md) - UK18 · £31.50
 - [G-Star RAW unisex Long Vest Knit Wool Coatigan Black M UK 10-12 zip cardigan](g-star-raw-unisex-long-vest-knit-wool-coatigan-black-m-uk-10-12-zip-cardigan.md) - UK10 · £27
 - [Glenbrae Mens Blue 100% fine merino wool golf sweater vest jumper L Golf Club](glenbrae-mens-blue-100-fine-merino-wool-golf-sweater-vest-jumper-l-golf-club.md) - L · £22.50
+- [Paul Smith Paul x Pink 100% Baby Alpaca Cropped Knit Waistcoat UK 8-10 Y2K Button Cardigan Vest](paul-smith-paul-x-pink-100-baby-alpaca-cropped-knit-waistcoat-uk-8-10-y2k-button-cardigan-vest.md) - UK10 · £25
 - [Pugs Gear Mens Vintage Patchwork Leather Biker Vest L-XL Black Waistcoat Eagle](pugs-gear-mens-vintage-patchwork-leather-biker-vest-l-xl-black-waistcoat-eagle-2.md) - L · £27
 - [Stephanie Andrews Vintage 90s Black Leather Fitted Waistcoat UK 12-14 Zip Front Biker Vest Y2K](stephanie-andrews-vintage-90s-black-leather-fitted-waistcoat-uk-12-14-zip-front-biker-vest-y2k.md) - UK12 · £16
 - [Sumwon Womens Faux Leather Waistcoat UK 10/12 Distressed Brown Zip Vest Grunge](sumwon-womens-faux-leather-waistcoat-uk-10-12-distressed-brown-zip-vest-grunge.md) - UK10 · £16
-
-## Boots & shoes (6)
-
-- [Black Leather Slouch Mid Calf Boots UK 6 Goodyear Welt Block Heel Western Biker Boho Grunge](black-leather-slouch-mid-calf-boots-uk-6-goodyear-welt-block-heel-western-biker-boho-grunge.md) - UK6 · £40.50
-- [Bronx Womens Shearling Suede Knee High Boots UK 5 Fold Down Buckle Heeled Biker](bronx-womens-shearling-suede-knee-high-boots-uk-5-fold-down-buckle-heeled-biker.md) - UK5 · £34
-- [Fly London Womens Brown Suede Slouch Knee High Boots EU40/UK7 Chunky Block Heel](fly-london-womens-brown-suede-slouch-knee-high-boots-eu40-uk7-chunky-block-heel.md) - UK7 · £67.50
-- [Oswaldo Pericoli Y2K Black Slouch Soft Leather Knee High Biker Boots EU41/UK8 Buckle Block Heel](oswaldo-pericoli-y2k-black-slouch-soft-leather-knee-high-biker-boots-eu41-uk8-buckle-block-heel.md) - UK8 · £61
-- [Strategia Leather Over Knee High Biker Pull On Slouch Boots UK 6 Gold Military Patch Embroidered](strategia-leather-over-knee-high-biker-pull-on-slouch-boots-uk-6-gold-military-patch-embroidered.md) - UK6 · £135
-- [UST Black Soft Grain Leather Knee High Riding Boots EU 40.5 UK 7.5 Buckle Biker Block Heel](ust-black-soft-grain-leather-knee-high-riding-boots-eu-40-5-uk-7-5-buckle-biker-block-heel.md) - UK7 · £45

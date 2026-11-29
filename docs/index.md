@@ -16,11 +16,18 @@ Text copies of the guides on [kitanesque.co.uk](https://kitanesque.co.uk/), a UK
 - [How to Date Vintage Clothing from Its Label](date-vintage-clothing-by-label.md): Dating vintage clothing from its labels, RN numbers and care symbols. Live page: [kitanesque.co.uk/date-vintage-clothing-by-label/](https://kitanesque.co.uk/date-vintage-clothing-by-label/)
 - [How to Wash Vintage Cashmere, Silk and Wool: What the Care Labels Say](how-to-wash-vintage-clothes-care-labels.md): What the care labels on our vintage pieces actually say. Live page: [kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/)
 - [What Makes Cashmere Expensive, and When the Cheap Stuff Is Fine](second-hand-cashmere-brands-prices.md): What makes cashmere expensive, and when the cheap kind is fine. Live page: [kitanesque.co.uk/second-hand-cashmere-brands-prices/](https://kitanesque.co.uk/second-hand-cashmere-brands-prices/)
+- [Do Vintage Clothes Run Small?](do-vintage-clothes-run-small.md): The size on the label against the size we listed after measuring, and the tape against the UK standard. Live page: [kitanesque.co.uk/do-vintage-clothes-run-small/](https://kitanesque.co.uk/do-vintage-clothes-run-small/)
+- [What Do L30, L32 and L34 Mean on Jeans? Inseam Measured](jeans-inseam-l30-l32-l34-measured.md): What L30, L32 and L34 mean: the inside leg measured on our jeans. Live page: [kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)
+- [Flare vs Bootcut vs Straight Jeans: What’s the Difference? The Hem Measured](flare-vs-bootcut-vs-straight-jeans-measured.md): Flare, bootcut and straight jeans: hem and thigh measured, cut by cut. Live page: [kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)
+- [EU 38 in UK Size? What Real Clothing Labels Say](eu-size-to-uk-what-real-labels-say.md): EU, US and other sizes printed next to the UK size on real labels. Live page: [kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/)
+- [How Long Is a Maxi Coat? Vintage Coat Lengths Measured](vintage-coat-lengths-measured.md): Coat and jacket lengths measured: cropped, hip, thigh, knee, calf and maxi in inches. Live page: [kitanesque.co.uk/vintage-coat-lengths-measured/](https://kitanesque.co.uk/vintage-coat-lengths-measured/)
+- [Can Women Wear Men’s Coats?](can-women-wear-mens-coats.md): Men's coats against women's: chest, shoulders, sleeve and length measured, with photos on our model. Live page: [kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)
+- [What Bust Is a UK 8, 10, 12 and 14?](what-bust-is-a-uk-8-10-12-14.md): The bust behind each UK size, and what our tops, dresses and coats at that size measure. Live page: [kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/](https://kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/)
 
 ## Pieces in stock
 
-[All 386 pieces in stock, with size, price and measurements](products/index.md), one page per piece.
+[All 391 pieces in stock, with size, price and measurements](products/index.md), one page per piece.
 
 The measurements are also published as open data (CSV, CC BY 4.0): [DOI 10.5281/zenodo.23452245](https://doi.org/10.5281/zenodo.23452245).
 
-Copies taken on 28 November 2026.
+Copies taken on 29 November 2026.
