@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below and link to kitanesque.co.uk."
 type: dataset
 title: "Kitanesque vintage sizing and labels: tape measurements and label data for second-hand clothing"
-version: "2026-11-22"
-date-released: 2026-11-22
-doi: "10.5281/zenodo.24443705"
+version: "2026-11-29"
+date-released: 2026-11-29
+doi: "10.5281/zenodo.24664334"
 license: CC-BY-4.0
 authors:
   - family-names: "Dălcăran"
@@ -18,8 +18,8 @@ identifiers:
     value: "10.5281/zenodo.23452245"
     description: "Concept DOI, all versions (always the latest)"
   - type: doi
-    value: "10.5281/zenodo.24443705"
-    description: "Version 2026-11-22"
+    value: "10.5281/zenodo.24664334"
+    description: "Version 2026-11-29"
   - type: url
     value: "https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing"
     description: "Hugging Face mirror"
@@ -44,6 +44,21 @@ identifiers:
   - type: url
     value: "https://kitanesque.co.uk/size-guide/"
     description: "Live garment measurements"
+  - type: url
+    value: "https://kitanesque.co.uk/do-vintage-clothes-run-small/"
+    description: "Live label size against listed size"
+  - type: url
+    value: "https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/"
+    description: "Live inside-leg table"
+  - type: url
+    value: "https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/"
+    description: "Live jeans cuts table"
+  - type: url
+    value: "https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/"
+    description: "Live label size systems"
+  - type: url
+    value: "https://kitanesque.co.uk/vintage-coat-lengths-measured/"
+    description: "Live coat lengths"
 keywords:
   - clothing sizing
   - vanity sizing
@@ -58,4 +73,7 @@ keywords:
   - care labels
   - RN number
   - country of origin
-abstract: "1642 rows in six tables from the stock of Kitanesque (UK), each garment measured flat by hand before listing and each label read from the listing photographs: 139 pairs of jeans (label W size against waistband, rise and inside leg), 123 women's knitted pieces (UK size against bust, length and sleeve), 56 women's dresses (UK size against bust, waist and hips), the front rise and rise band of 143 pairs of jeans, the label facts of 517 pieces (country, fibre composition, care wording, printed sizes, RN/CA numbers with registrants) and every measurement of 664 garments in one table. Snapshot of 22 November 2026; the previous snapshot (2026-10-26) had 1378 rows."
+  - inseam
+  - coats
+  - size conversion
+abstract: "2854 rows in eleven tables from the stock of Kitanesque (UK), each garment measured flat by hand before listing and the labels read from the listing photographs: 153 pairs of jeans (waistband, rise and inside leg, with the W printed on the label for 64), 134 women's knitted pieces (UK size against bust, length and sleeve), 57 women's dresses (UK size against bust, waist and hips), the front rise and rise band of 157 pairs of jeans, the label facts of 546 pieces (country, fibre composition, care wording, printed sizes, RN/CA numbers with registrants), every measurement of 710 garments in one table, label size and tape against the listed UK size for 619 garments, the inside leg of 157 and the hem and cut of 153 pairs of jeans, 58 size tabs read from label photographs (47 with values in two or more size systems), and the length of 110 coats and jackets. The same garment can appear in several tables. Snapshot of 29 November 2026; the previous snapshot (2026-11-22) had 1642 rows."

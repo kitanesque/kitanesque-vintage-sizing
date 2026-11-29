@@ -15,96 +15,122 @@ tags:
 - denim
 - jeans
 - low-rise
+- inseam
+- flare-jeans
 - knitwear
 - cashmere
 - dresses
+- coats
 - clothing-labels
 - care-labels
 - rn-number
 - country-of-origin
+- size-conversion
 - measurements
 - tabular
 - uk
 - open-data
 configs:
 - config_name: jeans
-  data_files: data/kitanesque-vintage-jeans-measurements-2026-11-22.csv
+  data_files: data/kitanesque-vintage-jeans-measurements-2026-11-29.csv
   default: true
 - config_name: knitwear
-  data_files: data/kitanesque-vintage-knitwear-measurements-2026-11-22.csv
+  data_files: data/kitanesque-vintage-knitwear-measurements-2026-11-29.csv
 - config_name: dress
-  data_files: data/kitanesque-vintage-dress-measurements-2026-11-22.csv
+  data_files: data/kitanesque-vintage-dress-measurements-2026-11-29.csv
 - config_name: rise
-  data_files: data/kitanesque-vintage-rise-measurements-2026-11-22.csv
+  data_files: data/kitanesque-vintage-rise-measurements-2026-11-29.csv
 - config_name: labels
-  data_files: data/kitanesque-vintage-labels-measurements-2026-11-22.csv
+  data_files: data/kitanesque-vintage-labels-measurements-2026-11-29.csv
 - config_name: garments
-  data_files: data/kitanesque-vintage-garments-measurements-2026-11-22.csv
+  data_files: data/kitanesque-vintage-garments-measurements-2026-11-29.csv
+- config_name: runs_small
+  data_files: data/kitanesque-vintage-runs-small-measurements-2026-11-29.csv
+- config_name: inseam
+  data_files: data/kitanesque-vintage-inseam-measurements-2026-11-29.csv
+- config_name: jeans_cuts
+  data_files: data/kitanesque-vintage-jeans-cuts-measurements-2026-11-29.csv
+- config_name: label_sizes
+  data_files: data/kitanesque-vintage-label-sizes-measurements-2026-11-29.csv
+- config_name: coat_lengths
+  data_files: data/kitanesque-vintage-coat-lengths-measurements-2026-11-29.csv
 ---
 
 # Kitanesque vintage sizing and labels: tape measurements and label data for second-hand clothing
 
-Six tables, 1642 rows, from the stock of Kitanesque, an independent online vintage shop in the UK. Every garment was measured by hand, laid flat, before it was listed for sale, and every label that could be read was photographed and read. The tables set what the label says (a W number, a UK size, a fibre, a country, an RN number) against what the tape measure and the public registers say.
+Eleven tables, 2854 rows, from the stock of Kitanesque, an independent online vintage shop in the UK. Every garment was measured by hand, laid flat, before it was listed for sale, and the labels in the listing photographs were read by OCR. The tables set what the label says (a W number, a UK size, an EU size, a fibre, a country, an RN number) against what the tape measure and the public registers say. The same garment can sit in several tables, so the row total counts table rows, not garments.
 
-This is the snapshot of 2026-11-22 (version 3). The previous snapshot, 2026-10-26, had 1378 rows; this one has 1642, with the pieces listed, measured and sold since then. The first version (2026-10-18) had two tables, jeans and knitwear; dresses, the front rise, the labels and the full garment table were added on 2026-10-26.
+This is the snapshot of 2026-11-29 (version 4). The previous snapshot, 2026-11-22, had 1642 rows; this one has 2854: 1212 rows more than the previous version (+115 in the six tables carried over, 1097 in the five new ones). Five tables are new in this version: label size against listed size (runs_small), inside leg (inseam), jeans cuts (jeans_cuts), label size systems (label_sizes) and coat lengths (coat_lengths). The first version (2026-10-18) had two tables, jeans and knitwear; dresses, the front rise, the labels and the full garment table were added on 2026-10-26, and the tables on label size against listed size, inside leg, jeans cuts, label size systems and coat lengths on 2026-11-29.
 
-- **Live versions, rebuilt as pieces are listed and sold:** [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [Knitwear sizing by brand](https://kitanesque.co.uk/knitwear-sizing-by-brand/) · [Dress sizing by brand](https://kitanesque.co.uk/dress-sizing-by-brand/) · [What counts as low-rise](https://kitanesque.co.uk/what-counts-as-low-rise/) · [Date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [Size guide](https://kitanesque.co.uk/size-guide/) · all of them on [Guides & data](https://kitanesque.co.uk/guides/)
+- **Live versions, rebuilt as pieces are listed and sold:** [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [Knitwear sizing by brand](https://kitanesque.co.uk/knitwear-sizing-by-brand/) · [Dress sizing by brand](https://kitanesque.co.uk/dress-sizing-by-brand/) · [What counts as low-rise](https://kitanesque.co.uk/what-counts-as-low-rise/) · [Date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Do vintage clothes run small?](https://kitanesque.co.uk/do-vintage-clothes-run-small/) · [Jeans inseam: L30, L32, L34 measured](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/) · [Flare vs bootcut vs straight jeans](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/) · [EU size to UK: what real labels say](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/) · [Vintage coat lengths measured](https://kitanesque.co.uk/vintage-coat-lengths-measured/) · all of them on [Guides & data](https://kitanesque.co.uk/guides/)
 - **Shop:** [kitanesque.co.uk](https://kitanesque.co.uk/)
-- **Snapshot date:** 2026-11-22 · **Licence:** CC BY 4.0 · **DOI of this version:** 10.5281/zenodo.24443705 · **DOI for all versions:** 10.5281/zenodo.23452245
+- **Snapshot date:** 2026-11-29 · **Licence:** CC BY 4.0 · **DOI of this version:** 10.5281/zenodo.24664334 · **DOI for all versions:** 10.5281/zenodo.23452245
 
 ## What is in it
 
 | Config / file | Rows | What one row is |
 |---|---|---|
-| `jeans` · `data/kitanesque-vintage-jeans-measurements-2026-11-22.csv` | 139 | One pair of jeans (denim only) with a W size on the label and a measured waistband, from 94 labels. Label waist W23–W33. 91 in stock, 48 sold on the snapshot date. |
-| `knitwear` · `data/kitanesque-vintage-knitwear-measurements-2026-11-22.csv` | 123 | One women's knitted piece with a measured bust and a UK size on its listing, from 86 labels (jumper/knit top 75 · cardigan 29 · knit dress 14 · knit vest/top 4 · knit jacket 1). 68 cashmere. 53 in stock, 70 sold. |
-| `dress` · `data/kitanesque-vintage-dress-measurements-2026-11-22.csv` | 56 | One women's dress with a measured bust and a UK size on its listing, from 45 labels; 28 of them stretch or wrap dresses, flagged. 26 in stock, 30 sold. |
-| `rise` · `data/kitanesque-vintage-rise-measurements-2026-11-22.csv` | 143 | One pair of jeans with a measured front rise and the band it falls in (ultra-low, low, mid, high), with or without a brand or a W label. 93 in stock, 50 sold. |
-| `labels` · `data/kitanesque-vintage-labels-measurements-2026-11-22.csv` | 517 | One piece whose brand or care label was photographed and read: country, fibre composition, care wording, sizes printed, RN/CA number with its registrant, number of label photographs. 264 in stock, 253 sold. |
-| `garments` · `data/kitanesque-vintage-garments-measurements-2026-11-22.csv` | 664 | One garment with at least one tape measurement: bust, waist and hips flat and round, length, sleeve, front rise, inside leg, with the listed size, era, give, material and cut. 231 tops, 248 bottoms, 76 dresses, 109 outerwear. Accessories left out. 337 in stock, 327 sold. |
+| `jeans` · `data/kitanesque-vintage-jeans-measurements-2026-11-29.csv` | 153 | One pair of jeans (denim only) with a W number in its listing title and a measured waistband, from 96 labels. 64 of them have the W printed on the label (W23–W33); for the rest the label is in US, junior or European sizes, or not on record, and `label_waist` is blank. 97 in stock, 56 sold on the snapshot date. |
+| `knitwear` · `data/kitanesque-vintage-knitwear-measurements-2026-11-29.csv` | 134 | One women's knitted piece with a measured bust and a UK size on its listing, from 91 labels (jumper/knit top 81 · cardigan 33 · knit dress 15 · knit vest/top 4 · knit jacket 1). 73 cashmere. 57 in stock, 77 sold. |
+| `dress` · `data/kitanesque-vintage-dress-measurements-2026-11-29.csv` | 57 | One women's dress with a measured bust and a UK size on its listing, from 46 labels; 29 of them stretch or wrap dresses, flagged. 27 in stock, 30 sold. |
+| `rise` · `data/kitanesque-vintage-rise-measurements-2026-11-29.csv` | 157 | One pair of jeans with a measured front rise and the band it falls in (ultra-low, low, mid, high), with or without a brand or a W label. 99 in stock, 58 sold. |
+| `labels` · `data/kitanesque-vintage-labels-measurements-2026-11-29.csv` | 546 | One piece whose brand or care label was photographed and read: country, fibre composition, care wording, sizes printed, RN/CA number with its registrant, number of label photographs. 276 in stock, 270 sold. |
+| `garments` · `data/kitanesque-vintage-garments-measurements-2026-11-29.csv` | 710 | One garment with at least one tape measurement: bust, waist and hips flat and round, length, sleeve, front rise, inside leg, with the listed size, era, give, material and cut. 251 tops, 266 bottoms, 77 dresses, 116 outerwear. Accessories left out. 356 in stock, 354 sold. |
+| `runs_small` · `data/kitanesque-vintage-runs-small-measurements-2026-11-29.csv` | 619 | One measured garment in at least one of three comparisons: the UK size on its label (where the listing records it) against the UK size it was listed as; the W on the label against the waistband; the tape against the UK standard body for the listed size. Stretch pieces are kept and flagged. No brand column. 313 in stock, 306 sold. |
+| `inseam` · `data/kitanesque-vintage-inseam-measurements-2026-11-29.csv` | 157 | One pair of denim jeans with an inside leg on the tape, the leg-length band it falls in, and the label's own leg length and length name where the listing records them; leg opening, front rise, listed size. 98 in stock, 59 sold. |
+| `jeans_cuts` · `data/kitanesque-vintage-jeans-cuts-measurements-2026-11-29.csv` | 153 | One pair of denim jeans with a hem on the tape: the cut as the listing title names it (bootcut, flare, both words, straight…), the hem flat and round, the thigh, hem ÷ thigh, inside leg, front rise, listed size. 97 in stock, 56 sold. |
+| `label_sizes` · `data/kitanesque-vintage-label-sizes-measurements-2026-11-29.csv` | 58 | One size tab that prints a size in more than one system (UK, EU, FR, DE, IT, US, AU, CA, MEX), as read from the label photographs (47 with two or more values read, 11 with one), with the size the piece was listed as and, for the 19 tabs with a UK and an EU number, which scale the EU number follows. 17 in stock, 41 sold. |
+| `coat_lengths` · `data/kitanesque-vintage-coat-lengths-measurements-2026-11-29.csv` | 110 | One coat or jacket with a length on the tape (shoulder to hem) and the band it falls in (cropped to maxi), its type from the title, shoulders, two sleeve figures, chest and listed size. Waistcoats and gilets left out. 50 in stock, 60 sold. |
 
 Column-by-column definitions are in [`data_dictionary.md`](data_dictionary.md).
 
-**How the tables relate.** The same garment can appear in several tables: a pair of jeans is in `jeans`, `rise` and `garments`, and in `labels` if its label was read; a jumper is in `knitwear` and `garments`. `listing_url` is the same value everywhere and joins them. `rise` is wider than `jeans` (it keeps pairs without a brand or without a W label); `garments` is the widest of the measurement tables; `labels` is independent of the measurements.
+**How the tables relate.** The same garment can appear in several tables: a pair of jeans is in `jeans`, `rise`, `inseam`, `jeans_cuts`, `garments` and `runs_small`, and in `labels` if its label was read; a jumper is in `knitwear`, `garments` and `runs_small`; a coat is in `garments`, `coat_lengths` and `runs_small`. `listing_url` is the same value everywhere and joins them. `rise` and `inseam` keep pairs without a brand; `garments` is the widest of the measurement tables; `labels` and `label_sizes` are independent of the measurements.
 
 ## What is measured, and how
 
 - **Girths** (bust, waist, hips): the garment is laid flat and unstretched and measured straight across; the `*_round_in` columns are that number doubled. Bust straight across under the arms; waist across the waistband or the narrowest point; hips across the widest point. In `garments` both the flat number and the doubled one are given; the flat column is blank when the listing gave the measurement round.
-- **Lengths:** length from the shoulder seam (or the top of the waistband on bottoms) to the hem; sleeve from the underarm seam to the cuff; front rise from the crotch seam, where the four seams meet, straight up to the top of the waistband; inside leg along the inseam from the crotch seam to the hem.
+- **Lengths:** length from the shoulder seam (or the top of the waistband on bottoms) to the hem, and on coats from the highest point of the shoulder to the hem; sleeve from the underarm seam to the cuff; front rise from the crotch seam, where the four seams meet, straight up to the top of the waistband; inside leg along the inseam from the crotch seam to the hem; hem (leg opening) flat across the bottom edge of one leg; thigh flat across one leg an inch below the crotch seam.
 - **Unit:** inches, as written on the listing, usually to the nearest 0.5 in. Second-hand garments as sold, not as made.
-- **The listed size** (`listed_uk_size`, `listed_size`) is the size the piece was sold as, judged by hand from its flat measurements. It is never computed from the label or from a chart. The `uk_standard_*` columns give the body measurement a UK woman of that size is usually made for, from the one size table used across the shop, so garment and standard can be compared.
-- **Rise bands** (`rise_band`) are the shop's working bands on the front rise measured flat: ultra-low under 7 in, low 7 in to under 8.5 in, mid 8.5 to 10.5 in, high over 10.5 in (since 10 November 2026; before that mid ended under 10 in and high started at 10 in).
-- **Labels** (`labels`): every photograph in the listing gallery was read by optical character recognition, run locally (Apple Vision); country, fibre percentages, sizes, care phrases and RN/CA numbers were parsed from the text with rules. RN numbers were looked up in the US Federal Trade Commission's RN register and CA numbers in the Canadian Competition Bureau's register, and the registrant was compared with the brand on the listing. A reading that disagreed with the listing was flagged for review, never corrected automatically. The columns are facts as printed on the label; none of them is a judgement of authenticity.
+- **The listed size** (`listed_uk_size`, `listed_size`, `listed_as`) is the size the piece was sold as, judged by hand from its flat measurements. It is never computed from the label or from a chart. The `uk_standard_*` columns give the body measurement a UK woman of that size is usually made for, from the one size table used across the shop, so garment and standard can be compared.
+- **Bands** are the shop's working bands on a measured length: `rise_band` ultra-low under 7 in, low 7 in to under 8.5 in, mid 8.5 to 10.5 in, high over 10.5 in (since 10 November 2026); `leg_band` petite to tall after New Look's UK leg lengths; `length_band` cropped to maxi, set where hems fell in the shop's photographs on its 5 ft 6 in model.
+- **Cuts and coat types** come from the words in the listing title (the site category only when the title names no cut); never from the numbers.
+- **Labels** (`labels`, `label_sizes`): every photograph in the listing gallery was read by optical character recognition, run locally (Apple Vision); country, fibre percentages, sizes, care phrases and RN/CA numbers were parsed from the text with rules. RN numbers were looked up in the US Federal Trade Commission's RN register and CA numbers in the Canadian Competition Bureau's register, and the registrant was compared with the brand on the listing. A reading that disagreed with the listing was flagged for review, never corrected automatically. The columns are facts as printed on the label; none of them is a judgement of authenticity. In `runs_small` and `inseam` the label size and the label leg length come from the listing text ("Tagged UK 14", "Tagged W29 L32"), only where the listing records them.
 
 ## Some numbers from the snapshot
 
-- **Jeans:** on the 139 pairs, the waistband measured from -2 to +6 in against the W number printed on the label; +2.4 in on average. Era tags: 84 Y2K, 3 1990s.
-- **Front rise:** across the 143 pairs the median front rise is 8.5 in (lowest 6, highest 12.5); 59 of them at 8 in or under. By band: 6 ultra-low, 53 low, 73 mid, 11 high. Y2K pairs: 88, median 8.5 in.
-- **Knitwear:** the bust came out +1.6 in against the UK standard for the listed size on average (123 pieces compared); 33 of them within 1.5 in of it.
-- **Dresses:** on the 28 woven dresses the bust came out +0.2 in against the standard on average (28 compared). Stretch or wrap dresses, listed but not compared: 28 (a stretch dress measured flat reads well under the body it is made for). Dresses with a waist measurement as well: 31.
-- **Labels:** of the 517 pieces, 300 name a country of manufacture (32 countries), 314 give a fibre composition, 193 carry care wording, 136 a printed size and 136 an RN or CA number. Numbers registered to the brand on the listing: 66; to a different company: 69. 724 label photographs in all.
-- **Garments:** 664 pieces from 413 labels; 411 with a bust, 314 with a waist, 28 with hips, 199 with a front rise. Stretch fabrics (knit, jersey), measured unstretched: 238. Cut for women 610, for men 37, unisex 17.
+- **Jeans:** on the 64 pairs whose label prints a W (of 153), the waistband measured from -2 to +6 in against that W; +2.3 in on average. Era tags: 94 Y2K, 3 1990s.
+- **Front rise:** across the 157 pairs the median front rise is 8.5 in (lowest 6, highest 12.5); 67 of them at 8 in or under. By band: 7 ultra-low, 60 low, 77 mid, 13 high. Y2K pairs: 98, median 8.5 in.
+- **Knitwear:** the bust came out +1.7 in against the UK standard for the listed size on average (134 pieces compared); 36 of them within 1.5 in of it.
+- **Dresses:** on the 28 woven dresses the bust came out +0.2 in against the standard on average (28 compared). Stretch or wrap dresses, listed but not compared: 29 (a stretch dress measured flat reads well under the body it is made for). Dresses with a waist measurement as well: 32.
+- **Labels:** of the 546 pieces, 314 name a country of manufacture (32 countries), 334 give a fibre composition, 203 carry care wording, 147 a printed size and 148 an RN or CA number. Numbers registered to the brand on the listing: 71; to a different company: 76. 769 label photographs in all.
+- **Garments:** 710 pieces from 436 labels; 439 with a bust, 335 with a waist, 29 with hips, 216 with a front rise. Stretch fabrics (knit, jersey), measured unstretched: 259. Cut for women 653, for men 37, unisex 20.
+- **Label size against listed size:** 44 pieces have both a UK size from the label (as the listing records it) and a listed UK size: 6 were listed wholly below the label size, 17 as a range that starts below it and reaches it, 19 at the label size, 2 from the label size up, 0 above it. Against the UK standard body for the listed size (376 pieces: bust for tops, dresses and coats, waistband less an allowance for where it sits for bottoms) the median gap is +1 in: 35 fitted (more than 1.5 in under), 253 standard, 88 relaxed (more than 2.5 in over). Bottoms with a W on the label: 38, waistband +2.5 in against the W (median), 10 within 1 in.
+- **Inside leg:** 157 pairs, median 30.5 in (25.5 to 35): 22 petite (under 29 in), 66 short (29–30.5), 51 regular (31–32.5), 16 long (33–34.5), 2 tall (35 and over). The listing records the label's own leg length on 18 pairs; on those the tape reads -1 in against it (median), and 25 listings in the file say the hems were altered or shortened.
+- **Jeans cuts:** median hem, flat across one leg: 8.5 in on the 52 bootcuts, 9.5 in on the 45 flares, 9 in on the 28 pairs whose title uses both words. 3 pairs name two shapes and 1 none; they stay out of the comparison.
+- **Label size systems:** 58 size tabs; 19 print both a UK and an EU number: on 12 of them the EU number is the UK number plus 28 (the French scale), on 7 plus 26 (the German scale); 0 follow neither. 13 print a UK and a US number. 11 tabs have a single readable value.
+- **Coat lengths:** 110 coats and jackets, median length 26.5 in (15 to 52): 20 cropped (21 in or under), 36 hip length (21.5–26.5), 31 thigh length (27–34.5), 11 knee length (35–40.5), 7 calf length (41–47.5), 5 maxi (48 and over).
 
 ## How it was collected
 
-Kitanesque is a small online shop: one buyer chooses every piece, and one person measures, photographs and lists it. The measurements were written into each listing on kitanesque.co.uk between 29 August 2026 and 22 November 2026 and read back from the listings for these files; the label facts were read from the listing photographs as described above. Sold pieces stay in the data, so the sample does not shrink as stock sells; sold pieces stay online, marked as sold.
+Kitanesque is a small online shop: one buyer chooses every piece, and one person measures, photographs and lists it. The measurements were written into each listing on kitanesque.co.uk between 29 August 2026 and 29 November 2026 and read back from the listings for these files; the label facts were read from the listing photographs as described above. Sold pieces stay in the data, so the sample does not shrink as stock sells; sold pieces stay online, marked as sold.
 
 ## Limitations and biases
 
 - **One shop, one buyer.** Brands and eras reflect what the shop stocks: mostly US and UK labels, with a strong Y2K denim lean and a lot of cashmere. Not a random sample of the market.
-- **Mostly women's.** All knitwear and dresses, and most jeans, are women's.
-- **Second-hand garments.** Fabric may have stretched or shrunk with wear and washing; measurements describe the garment as sold.
+- **Mostly women's.** All knitwear and dresses, and most jeans and coats, are women's.
+- **Second-hand garments.** Fabric may have stretched or shrunk with wear and washing; measurements describe the garment as sold. A hem that was taken up shortens the inside leg; `inseam` flags only the listings that say so.
 - **Measured flat, by hand.** About ±0.5 in.
 - **Label sizes as printed.** W numbers and letter sizes are vanity-sized differently by every brand and era; that difference is the point of the data. The listed size is the one on the listing, which usually but not always matches the label.
-- **Small counts per brand.** Most labels appear once or twice.
-- **Label reading.** A worn, curled or blurred label can be misread by the OCR, and a percentage can be mis-parsed; `country` is as printed, and a reprinted label can lie. `rn_matches_brand` compares the registrant's name with the brand on the listing, so licensees, parent companies and renamed firms show as `no`.
-- **Grouping columns are coarse.** `garment` in `labels` is a word taken from the listing title; `material` in `garments` is the listing's material term, not the label's composition (that is in `labels`).
-- **Rise bands** are one shop's working definitions, not an industry standard.
-- **Snapshot.** The live files on the website keep changing; these files are fixed at 2026-11-22.
+- **Small counts.** Most labels appear once or twice. Some comparisons rest on few rows: label size against listed size on 44 pieces, label leg length against the tape on 18 pairs, the EU-to-UK scale on 19 tabs (of 58).
+- **Label reading.** A worn, curled or blurred label can be misread by the OCR, and a percentage can be mis-parsed; `country` is as printed, and a reprinted label can lie. `rn_matches_brand` compares the registrant's name with the brand on the listing, so licensees, parent companies and renamed firms show as `no`. `label_as_read` keeps misreads as read.
+- **Grouping columns are coarse.** `garment` in `labels` is a word taken from the listing title; `material` in `garments` is the listing's material term, not the label's composition (that is in `labels`); `cut` in `jeans_cuts` and `coat_type` in `coat_lengths` follow the words in the title.
+- **Bands** (rise, leg length, coat length) are one shop's working definitions, not an industry standard; the coat-length bands were set on one model's height.
+- **Rounding.** In `runs_small` the standard and the allowance are written to one decimal while the gap was worked out before rounding, so recomputing it can differ by up to about 0.15 in.
+- **Snapshot.** The live files on the website keep changing; these files are fixed at 2026-11-29.
 
 ## Guides and listings as plain text
 
-The sizing and fabric guides built from these measurements, and a text page for every piece in stock, are kept as Markdown next to the data (`docs/` on GitHub, `guides/` on Hugging Face) and served at https://guides.kitanesque.co.uk/. They are copies, refreshed daily: the pages with photos, live prices and checkout are on https://kitanesque.co.uk/.
+The shop's sizing, fabric and data pages, and a text page for every piece in stock, are kept as Markdown next to the data (`docs/` on GitHub, `guides/` on Hugging Face) and served at https://guides.kitanesque.co.uk/. They are copies, refreshed daily: the pages with photos, live prices and checkout are on https://kitanesque.co.uk/.
 
 ## Versions
 
@@ -112,15 +138,16 @@ The sizing and fabric guides built from these measurements, and a text page for 
 |---|---|---|---|
 | 2026-10-18 | jeans, knitwear | 198 | Zenodo version 1, DOI 10.5281/zenodo.23452246 |
 | 2026-10-26 | jeans, knitwear, dress, rise, labels, garments | 1378 | Zenodo version 2, DOI 10.5281/zenodo.23674846 |
-| 2026-11-22 | jeans, knitwear, dress, rise, labels, garments | 1642 | this version, DOI 10.5281/zenodo.24443705 |
+| 2026-11-22 | jeans, knitwear, dress, rise, labels, garments | 1642 | Zenodo version 3, DOI 10.5281/zenodo.24443705 |
+| 2026-11-29 | jeans, knitwear, dress, rise, labels, garments, runs_small, inseam, jeans_cuts, label_sizes, coat_lengths | 2854 | this version, DOI 10.5281/zenodo.24664334 |
 
-New versions are made every few months (first Monday of January, April, July and October, skipped when fewer than 20 new rows have been measured). The concept DOI 10.5281/zenodo.23452245 always resolves to the latest version. Older files stay in the git history of this repository.
+New versions are made in the first week of a month, and skipped when fewer than 20 rows have been added since the last one. The concept DOI 10.5281/zenodo.23452245 always resolves to the latest version. Older files stay in the git history of this repository.
 
 ## Licence and how to cite
 
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Free to use, share and adapt, including commercially, with credit and a link back.
 
-> Dălcăran, A. (2026). *Kitanesque vintage sizing and labels: tape measurements and label data for second-hand clothing* (Version 2026-11-22) [Data set]. Kitanesque Ltd. https://doi.org/10.5281/zenodo.24443705
+> Dălcăran, A. (2026). *Kitanesque vintage sizing and labels: tape measurements and label data for second-hand clothing* (Version 2026-11-29) [Data set]. Kitanesque Ltd. https://doi.org/10.5281/zenodo.24664334
 
 Concept DOI for all versions: https://doi.org/10.5281/zenodo.23452245. A `CITATION.cff` file is included. Please link to [kitanesque.co.uk](https://kitanesque.co.uk/) when you quote the numbers.
 
