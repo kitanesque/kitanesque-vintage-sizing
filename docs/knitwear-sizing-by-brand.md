@@ -4,7 +4,7 @@ description: "Second-hand knitwear by brand: bust measured against the label siz
 canonical_url: https://kitanesque.co.uk/knitwear-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 29 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/knitwear-sizing-by-brand/](https://kitanesque.co.uk/knitwear-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 30 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/knitwear-sizing-by-brand/](https://kitanesque.co.uk/knitwear-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Knitwear Sizing by Brand
 
@@ -71,6 +71,6 @@ Every piece in these tables, one line each, as a plain CSV file: brand, the UK s
 
 [kitanesque-knitwear-measurements.csv](https://kitanesque.co.uk/kitanesque-knitwear-measurements.csv) · 134 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
-Dated snapshot of 22 November 2026, citable: [Zenodo (DOI 10.5281/zenodo.24443705)](https://doi.org/10.5281/zenodo.24443705) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). All versions: [DOI 10.5281/zenodo.23452245](https://doi.org/10.5281/zenodo.23452245). New versions every few months; the file above is always current.
+Dated snapshot of 29 November 2026, citable: [Zenodo (DOI 10.5281/zenodo.24664334)](https://doi.org/10.5281/zenodo.24664334) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). All versions: [DOI 10.5281/zenodo.23452245](https://doi.org/10.5281/zenodo.23452245). New versions every few months; the file above is always current.
 
 Built from the measurements on our own listings and rebuilt as pieces come and go. Jumpers, cardigans and knitted dresses; sweatshirts and fleeces are left out. Newest piece listed 29 November 2026.

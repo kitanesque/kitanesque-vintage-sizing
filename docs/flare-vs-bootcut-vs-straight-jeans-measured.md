@@ -4,7 +4,7 @@ description: "Flare, bootcut and straight jeans: hem and thigh measured, cut by 
 canonical_url: https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 29 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 30 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Flare vs Bootcut vs Straight Jeans: What’s the Difference? The Hem Measured
 

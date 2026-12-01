@@ -4,7 +4,7 @@ description: "Men's coats against women's: chest, shoulders, sleeve and length m
 canonical_url: https://kitanesque.co.uk/can-women-wear-mens-coats/
 ---
 
-> Text copy of a Kitanesque page, taken on 29 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 30 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Can Women Wear Men’s Coats?
 

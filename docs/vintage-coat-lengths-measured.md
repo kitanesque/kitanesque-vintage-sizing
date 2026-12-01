@@ -4,7 +4,7 @@ description: "Coat and jacket lengths measured: cropped, hip, thigh, knee, calf 
 canonical_url: https://kitanesque.co.uk/vintage-coat-lengths-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 29 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/vintage-coat-lengths-measured/](https://kitanesque.co.uk/vintage-coat-lengths-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 30 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/vintage-coat-lengths-measured/](https://kitanesque.co.uk/vintage-coat-lengths-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # How Long Is a Maxi Coat? Vintage Coat Lengths Measured
 
@@ -26,7 +26,7 @@ Sizes are the UK sizes on each listing, judged from the flat measurements. Waist
 | **Hip length** | 21.5–26.5″ | over the hip | 36 | 15 |
 | **Thigh length** | 27–34.5″ | from the top of the thigh to mid-thigh | 31 | 16 |
 | **Knee length** | 35–40.5″ | around the knee, from just above it to just below | 11 | 4 |
-| **Calf length** | 41–47.5″ | on the calf | 7 | 4 |
+| **Calf length** | 41–47.5″ | on the calf | 7 | 3 |
 | **Maxi** | 48″ and over | at the ankle | 5 | 1 |
 
 ## Where the hem falls on our model
@@ -55,7 +55,7 @@ The type comes from the words in each listing title. Types with fewer than 3 pie
 | --- | --- | --- | --- | --- | --- | --- |
 | Leather and suede, real and faux | 24 | 16.5″ | 24″ | 33″ | Hip length (13) | 11 |
 | Blazers | 18 | 22.5″ | 28.5″ | 33″ | Thigh length (10) | 11 |
-| Penny Lane and Afghan | 17 | 22.5″ | 42.5″ | 52″ | Calf length (7) | 8 |
+| Penny Lane and Afghan | 17 | 22.5″ | 42.5″ | 52″ | Calf length (7) | 7 |
 | Denim jackets | 17 | 15″ | 20.5″ | 28″ | Cropped (13) | 8 |
 | Wool, cashmere and bouclé | 15 | 22″ | 30″ | 40.5″ | Thigh length (6) | 4 |
 | Trench coats and macs | 7 | 33″ | 37″ | 40″ | Knee length (6) | 4 |
@@ -192,11 +192,10 @@ Not on the coats we have measured. Pit to cuff has a median of 18.25″ on the w
 - [Pink Jeans Womens button denim fitted trench coat belted long…](https://kitanesque.co.uk/product/pink-jeans-womens-button-denim-fitted-trench-coat-belted-long-jacket-uk-10-12/) — length 38″ · listed as UK 10–12 · £25
 - [Jonathan Michael Vintage 80s Wool Swing Coat Black Velvet Braid…](https://kitanesque.co.uk/product/jonathan-michael-vintage-80s-wool-swing-coat-black-velvet-braid-trim-double-breasted-uk-16-18/) — length 39″ · listed as UK 16–18 · £43
 
-### Calf length (41–47.5″): 4 in stock
+### Calf length (41–47.5″): 3 in stock
 
 - [Womens Brown Merino Wool Knit Fitted Coat Fur Penny Lane Afghan…](https://kitanesque.co.uk/product/womens-brown-merino-wool-knit-fitted-coat-fur-penny-lane-afghan-cardigan-uk-8-10/) — length 41.5″ · listed as UK 8–10 · £67.50
 - [M.F.L. Womens Faux Shearling Afghan Coat UK 14-16 Penny Lane…](https://kitanesque.co.uk/product/m-f-l-womens-faux-shearling-afghan-coat-uk-14-16-penny-lane-long-whipstitch/) — length 42″ · listed as UK 14–16 · £25
-- [Vintage 70s Real Shearling Penny Lane Fit&Flare Coat UK 8 Brown…](https://kitanesque.co.uk/product/vintage-70s-real-shearling-penny-lane-fitflare-coat-uk-8-brown-suede-long-curly-chunky-sheepskin/) — length 42″ · listed as UK 8 · £124
 - [Xanaka Womens Y2K grey faux fur shearling coat UK 8-10 fitted…](https://kitanesque.co.uk/product/xanaka-womens-y2k-grey-faux-fur-shearling-coat-uk-8-10-fitted-penny-lane-afghan/) — length 42.5″ · listed as UK 8–10 · £31.50
 
 ### Maxi (48″ and over): 1 in stock
@@ -213,4 +212,4 @@ Every piece on this page, one line each, as a plain CSV file: brand, type, the g
 
 **Related:** [Which vintage coat is warmest?](https://kitanesque.co.uk/which-vintage-coat-is-warmest/) · [Penny Lane and Afghan coats: the guide](https://kitanesque.co.uk/penny-lane-afghan-coat-guide/) · [Real vs faux shearling and leather](https://kitanesque.co.uk/real-vs-faux-shearling-and-leather/) · [Afghan and shearling coats](https://kitanesque.co.uk/product-category/women/afghan-shearling-coats/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) · [Every guide and data page](https://kitanesque.co.uk/guides/)
 
-Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 29 November 2026.
+Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 30 November 2026.

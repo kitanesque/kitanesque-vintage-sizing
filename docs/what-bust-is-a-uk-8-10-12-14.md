@@ -4,7 +4,7 @@ description: "The bust behind each UK size, and what our tops, dresses and coats
 canonical_url: https://kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/
 ---
 
-> Text copy of a Kitanesque page, taken on 29 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/](https://kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 30 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/](https://kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Bust Is a UK 8, 10, 12 and 14?
 
@@ -25,11 +25,11 @@ These are the single figures [Will it fit?](https://kitanesque.co.uk/will-it-fit
 | UK size | Body bust | In stock now |
 | --- | --- | --- |
 | **UK 6** | 31.5″ | 29 pieces in UK 6 → |
-| **UK 8** | 33″ | 148 pieces in UK 8 → |
+| **UK 8** | 33″ | 147 pieces in UK 8 → |
 | **UK 10** | 35″ | 138 pieces in UK 10 → |
 | **UK 12** | 37″ | 95 pieces in UK 12 → |
-| **UK 14** | 39″ | 67 pieces in UK 14 → |
-| **UK 16** | 41″ | 35 pieces in UK 16 → |
+| **UK 14** | 39″ | 66 pieces in UK 14 → |
+| **UK 16** | 41″ | 34 pieces in UK 16 → |
 | **UK 18** | 43.5″ | 15 pieces in UK 18 → |
 
 In stock counts every kind of piece listed at that size, as the shop filter shows them. A piece listed across two sizes counts in both.

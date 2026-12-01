@@ -4,13 +4,13 @@ description: "What the care labels on our vintage pieces actually say."
 canonical_url: https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/
 ---
 
-> Text copy of a Kitanesque page, taken on 29 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 30 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # How to Wash Vintage Cashmere, Silk and Wool: What the Care Labels Say
 
 Of the 43 cashmere care labels we have read, 14 say hand wash (11 with no temperature, 3 with one), 13 allow a machine wash, 5 say dry clean only or do not wash. 28 say dry flat and 7 say do not tumble dry. Of the 19 wool care labels we have read, 1 says hand wash (with a temperature), 4 allow a machine wash, 9 say dry clean only or do not wash. 2 say dry flat and 4 say do not tumble dry. Of the 3 silk care labels we have read, 1 says dry clean only or do not wash. 1 says dry flat.
 
-Those are the care labels on our own pieces, read from the label photos: 203 labels so far, 100 of them on pieces in stock, sold pieces included. Nothing below is a rule of ours: the table counts what the labels say, and the right-hand column is the care line we already print on each piece. When they differ, the label on the piece wins. Labels read up to 29 November 2026.
+Those are the care labels on our own pieces, read from the label photos: 204 labels so far, 101 of them on pieces in stock, sold pieces included. Nothing below is a rule of ours: the table counts what the labels say, and the right-hand column is the care line we already print on each piece. When they differ, the label on the piece wins. Labels read up to 30 November 2026.
 
 ## What the labels say, by material
 
@@ -19,7 +19,7 @@ Those are the care labels on our own pieces, read from the label photos: 203 lab
 | Cashmere | 43 (17 in stock) | dry flat 28 · wash inside out 12 · hand wash, no temperature 11 · wash at 30° 10 | Hand wash cold with a wool wash, press the water out in a towel and dry flat. Fold it rather than hang it. |
 | Wool | 19 (6 in stock) | do not bleach 7 · dry clean only 7 · iron low 5 · do not tumble dry 4 | Hand wash cold or on the wool cycle, dry flat and fold rather than hang. No tumble dryer. |
 | Silk | 3 (3 in stock) | do not bleach 3 · do not wash 1 · gentle dry clean 1 · dry flat 1 | Hand wash cold and briefly with a mild detergent, or dry clean. Don’t soak or wring; dry flat in the shade; iron low on the reverse. |
-| Cotton and denim (37 denim) | 63 (38 in stock) | machine wash 26 · do not bleach 22 · wash with similar colours 18 · tumble dry low 17 | Wash at 30–40° with similar colours, hang to dry and iron medium. |
+| Cotton and denim (37 denim) | 64 (39 in stock) | machine wash 27 · do not bleach 22 · wash with similar colours 18 · tumble dry low 17 | Wash at 30–40° with similar colours, hang to dry and iron medium. |
 | Linen | 3 (2 in stock) | wash at 30° 2 · wash with similar colours 1 · iron low 1 · dry flat 1 | Wash at 30–40°, hang to dry and iron while still slightly damp. |
 | Viscose and rayon | 12 (4 in stock) | wash with similar colours 4 · dry clean only 3 · wash inside out 3 · iron low 3 | Hand wash cold or a 30° delicate cycle; don’t wring; dry flat or on a hanger. It can shrink in heat. |
 | Synthetics | 26 (12 in stock) | do not bleach 11 · dry flat 8 · wash with similar colours 8 · wash inside out 7 | Wash at 30°, hang to dry and use a cool iron. |
@@ -63,9 +63,9 @@ On our silk pieces we print: Hand wash cold and briefly with a mild detergent, o
 
 ## Cotton and denim
 
-Of the 63 cotton and denim care labels we have read, 5 say hand wash (all with no temperature), 33 allow a machine wash. 2 say dry flat and 6 say do not tumble dry.
+Of the 64 cotton and denim care labels we have read, 5 say hand wash (all with no temperature), 34 allow a machine wash. 3 say dry flat and 7 say do not tumble dry.
 
-- **Machine wash** (26 labels): machine washable on a normal cycle unless a temperature is given
+- **Machine wash** (27 labels): machine washable on a normal cycle unless a temperature is given
 - **Do not bleach** (22 labels): no chlorine or oxygen bleach; it strips colour and weakens the fibre
 - **Wash with similar colours** (18 labels): the dye can run in the wash, so keep it with like colours
 - **Tumble dry low** (17 labels): tumble dryer allowed on the low heat setting
@@ -130,24 +130,24 @@ Only when the label says so. On the 43 cashmere labels we have read, 14 say hand
 
 ### Does "dry clean only" really mean it?
 
-We treat it as it reads. 23 of the 203 labels we have read say dry clean only, most of them on wool (7), cashmere (5), synthetics (4). On tailored wool and lined pieces our own care line says: Dry clean. Brush after wearing, hang on a shaped hanger and steam out creases.
+We treat it as it reads. 23 of the 204 labels we have read say dry clean only, most of them on wool (7), cashmere (5), synthetics (4). On tailored wool and lined pieces our own care line says: Dry clean. Brush after wearing, hang on a shaped hanger and steam out creases.
 
 ### Why do so many labels say "wash with similar colours" or "wash inside out"?
 
-Because the dye can run and the surface can rub. 48 labels say wash with similar colours and 45 say wash inside out; on cotton and denim alone the two lines appear 18 and 17 times (37 of the 63 cotton pieces are jeans or denim). Inside out keeps the surface, the print and the embroidery away from the drum; similar colours keeps a bleeding dye off lighter pieces.
+Because the dye can run and the surface can rub. 48 labels say wash with similar colours and 45 say wash inside out; on cotton and denim alone the two lines appear 18 and 17 times (37 of the 64 cotton pieces are jeans or denim). Inside out keeps the surface, the print and the embroidery away from the drum; similar colours keeps a bleeding dye off lighter pieces.
 
 ### How do I dry a jumper flat?
 
-47 labels say dry flat, 30 of them on cashmere and wool. Flat means laid out on a towel, pushed back into shape, away from direct heat; hanging a wet knit stretches it under its own weight. On our wool knits we print: Hand wash cold or on the wool cycle, dry flat and fold rather than hang. No tumble dryer.
+48 labels say dry flat, 30 of them on cashmere and wool. Flat means laid out on a towel, pushed back into shape, away from direct heat; hanging a wet knit stretches it under its own weight. On our wool knits we print: Hand wash cold or on the wool cycle, dry flat and fold rather than hang. No tumble dryer.
 
 ### What does "do not bleach" mean on a vintage label?
 
-It is the most common line on the labels we have read: 63 of 203. It means no chlorine and no oxygen bleach; both strip colour and weaken the fibre, and on an old piece they also lift the age marks unevenly.
+It is the most common line on the labels we have read: 63 of 204. It means no chlorine and no oxygen bleach; both strip colour and weaken the fibre, and on an old piece they also lift the age marks unevenly.
 
 ### Where do these numbers come from?
 
-From the photographs of the labels on our own pieces, in stock and sold: 203 care labels read so far, 100 of them on pieces in stock. Each piece shows its own care line on its listing; this page adds them up and rebuilds itself when a piece is added, sold or re-read. Latest label read on 29 November 2026.
+From the photographs of the labels on our own pieces, in stock and sold: 204 care labels read so far, 101 of them on pieces in stock. Each piece shows its own care line on its listing; this page adds them up and rebuilds itself when a piece is added, sold or re-read. Latest label read on 30 November 2026.
 
 Related: [how we check whether a vintage designer piece is real](https://kitanesque.co.uk/authentication/) · [second-hand cashmere brands and prices](https://kitanesque.co.uk/second-hand-cashmere-brands-prices/) · [cashmere knitwear in stock](https://kitanesque.co.uk/product-category/women/cashmere-knitwear/) · [silk in stock](https://kitanesque.co.uk/product-category/women/silk/).
 
-Updated 29 November 2026, from the label photos on our own listings; rebuilt as pieces come and go.
+Updated 30 November 2026, from the label photos on our own listings; rebuilt as pieces come and go.

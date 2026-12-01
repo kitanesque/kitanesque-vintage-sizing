@@ -4,13 +4,13 @@ description: "Dating vintage clothing from its labels, RN numbers and care symbo
 canonical_url: https://kitanesque.co.uk/date-vintage-clothing-by-label/
 ---
 
-> Text copy of a Kitanesque page, taken on 29 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/date-vintage-clothing-by-label/](https://kitanesque.co.uk/date-vintage-clothing-by-label/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 30 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/date-vintage-clothing-by-label/](https://kitanesque.co.uk/date-vintage-clothing-by-label/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # How to Date Vintage Clothing from Its Label
 
-To date a vintage piece from its label, read four things together: the RN or CA number, which fixes the earliest year the maker could have used that label; the country of manufacture, which rules out years for countries that have since changed name; the care wording or symbols, compulsory in the United States from 1972 and symbols only from 1997; and the fibre names, where trade names such as Crimplene belong to a decade while generic names mostly say which side of the Atlantic the label was written for. On the 775 labels we have photographed and read on our own pieces (389 in stock, the rest sold), 148 carry an RN or CA number, 314 name a country and 203 carry care wording. None of these is a proof on its own; together they narrow a piece to a decade.
+To date a vintage piece from its label, read four things together: the RN or CA number, which fixes the earliest year the maker could have used that label; the country of manufacture, which rules out years for countries that have since changed name; the care wording or symbols, compulsory in the United States from 1972 and symbols only from 1997; and the fibre names, where trade names such as Crimplene belong to a decade while generic names mostly say which side of the Atlantic the label was written for. On the 778 labels we have photographed and read on our own pieces (389 in stock, the rest sold), 148 carry an RN or CA number, 315 name a country and 204 carry care wording. None of these is a proof on its own; together they narrow a piece to a decade.
 
-Everything below is counted from those labels and rebuilds itself as pieces are listed or sold. Where a rule comes from outside our own rail, the reference is linked. Updated 29 November 2026 (newest label reading). Decades on our listings with a read label: Y2K 230 · 90s 78 · 80s 15 · 70s 8.
+Everything below is counted from those labels and rebuilds itself as pieces are listed or sold. Where a rule comes from outside our own rail, the reference is linked. Updated 30 November 2026 (newest label reading). Decades on our listings with a read label: Y2K 230 · 90s 79 · 80s 15 · 70s 8.
 
 ## RN number lookup: RN and CA numbers on the label, and the earliest year they date
 
@@ -71,11 +71,11 @@ Showing 40 of 208 numbers; the rest are on the listings themselves, under "Label
 
 A country of manufacture rarely gives a year, but some names stop or start at a known date. "Made in Hong Kong" is typical of the 1960s to the 1980s, and after the [Handover of Hong Kong, 1 July 1997](https://en.wikipedia.org/wiki/Handover_of_Hong_Kong) labels moved towards "China" or "Hong Kong SAR", without the old wording ever vanishing. "Made in the EU" cannot be older than the [Maastricht Treaty in force, 1 November 1993](https://en.wikipedia.org/wiki/Maastricht_Treaty). West Germany ends with [German reunification, 3 October 1990](https://en.wikipedia.org/wiki/German_reunification), Czechoslovakia with its [Dissolution of Czechoslovakia, 31 December 1992](https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia), Yugoslavia with the [Breakup of Yugoslavia, from 1991](https://en.wikipedia.org/wiki/Breakup_of_Yugoslavia), the USSR with its [Dissolution of the Soviet Union, 26 December 1991](https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union): a label naming any of them is a piece from before that date. Each is a "not after" or "not before", and a reprinted label can lie, so again a guide, not a proof.
 
-The countries on our own labels, 314 pieces that name one:
+The countries on our own labels, 315 pieces that name one:
 
 | Country on the label | Pieces | In stock | What it says about the date |
 | --- | --- | --- | --- |
-| China | 129 | 66 | mass production from the 1980s; little by itself |
+| China | 130 | 67 | mass production from the 1980s; little by itself |
 | Italy | 43 | 20 | any decade; read the care tag and fibres |
 | UK | 21 | 8 | any decade; read the care tag and fibres |
 | Bangladesh | 17 | 6 | export garment industry from the 1980s |
@@ -94,20 +94,20 @@ The right-hand column is our reading of trade history, offered as orientation on
 
 In the United States a permanent care label has been compulsory since the [FTC on the Care Labeling Rule (issued December 1971)](https://www.ftc.gov/sites/default/files/documents/cases/1999/03/ftc.gov-hilfiger2.htm) came into force in 1972, so an American-labelled piece with no care wording at all is either earlier than that or outside the rule (leather, suede, fur). The rule asked for words; [FTC: care symbols allowed from July 1997](https://www.ftc.gov/sites/default/files/documents/federal_register_notices/concerning-trade-regulation-rule-care-labeling-textile-wearing-apparel-and-certain-piece-goods/970206carelabelingoftextile.pdf), so a US label with symbols only is 1997 or later. In Europe the symbols are the [GINETEX, the care symbols used in Europe](https://www.ginetex.net/) set, in use since the 1960s, and care wording has always been voluntary: what is compulsory there is the fibre content ([EU Regulation 1007/2011 on textile fibre names](https://eur-lex.europa.eu/eli/reg/2011/1007/oj)). Two habits that help place a label: temperatures written in degrees ("wash at 30°") tend to be European; "do not bleach" and "tumble dry low" spelled out as words tend to be American.
 
-What the 203 care labels on our pieces say, counted phrase by phrase:
+What the 204 care labels on our pieces say, counted phrase by phrase:
 
 | Wording on the label | Labels |
 | --- | --- |
 | do not bleach | 63 |
+| dry flat | 48 |
 | wash with similar colours | 48 |
-| dry flat | 47 |
 | iron low | 46 |
 | wash inside out | 45 |
-| machine wash | 42 |
+| machine wash | 43 |
 | hand wash | 26 |
+| do not tumble dry | 24 |
 | tumble dry low | 23 |
 | wash at 30° | 23 |
-| do not tumble dry | 23 |
 | dry clean only | 23 |
 | do not iron | 12 |
 | do not dry clean | 11 |
@@ -117,18 +117,18 @@ What the 203 care labels on our pieces say, counted phrase by phrase:
 
 Trade names are the sharpest clue a label offers. Terylene is ICI's polyester, in bulk production from 1955; [Crimplene (ICI, launched 1959)](https://en.wikipedia.org/wiki/Crimplene) is its textured version, the fabric of the 1960s A-line dress, out of fashion by the mid-1970s; [Lyocell / Tencel (commercial from 1992)](https://en.wikipedia.org/wiki/Lyocell) cannot appear on a label before the 1990s. Generic names date less and place more: EU labels say "viscose", "elastane" and "polyamide" where American labels say "rayon", "spandex" and "nylon". Stretch denim appeared around 1980 and became common in the late 1990s, so "elastane" on a pair of jeans points to the 1980s or later, most often Y2K.
 
-The fibres on the 334 composition labels we have read:
+The fibres on the 336 composition labels we have read:
 
 | Fibre on the label | Labels | Clue |
 | --- | --- | --- |
-| cotton | 165 | any decade |
+| cotton | 166 | any decade |
 | polyester | 104 | 1950s onwards; "Terylene" / "Crimplene" if named |
 | elastane | 82 | EU word for spandex; on denim, mostly late 1990s onwards |
 | cashmere | 65 | any decade |
-| viscose | 30 | EU word; "rayon" is the US word for the same fibre |
-| polyamide | 19 | EU word; "nylon" in the US |
+| viscose | 31 | EU word; "rayon" is the US word for the same fibre |
+| polyamide | 20 | EU word; "nylon" in the US |
+| acrylic | 19 | common from the 1950s |
 | silk | 19 | any decade |
-| acrylic | 18 | common from the 1950s |
 | wool | 16 | any decade |
 | rayon | 8 | US word for viscose |
 | linen | 8 | any decade |
@@ -159,15 +159,15 @@ No. An RN number is a registration the US Federal Trade Commission issues to a c
 
 ### What does "Made in Hong Kong" tell me about the date?
 
-That the piece most likely pre-dates the late 1990s. Hong Kong was a major garment exporter from the 1960s to the 1980s; after the handover of 1 July 1997 labels increasingly read "Made in China" or "Hong Kong SAR", though "Made in Hong Kong" never disappeared, so treat it as a guide, not a proof. 4 of the 314 country labels we have read say Hong Kong.
+That the piece most likely pre-dates the late 1990s. Hong Kong was a major garment exporter from the 1960s to the 1980s; after the handover of 1 July 1997 labels increasingly read "Made in China" or "Hong Kong SAR", though "Made in Hong Kong" never disappeared, so treat it as a guide, not a proof. 4 of the 315 country labels we have read say Hong Kong.
 
 ### Why does my 1970s jacket have no care label?
 
-Because care labels only became compulsory in the United States with the FTC Care Labeling Rule, issued in December 1971 and in force from 1972, and in the UK and Europe they have always been voluntary: fibre content is the legal requirement there, care wording is a courtesy. Leather, fur and suede are outside the US rule as well. On our pieces, 203 of 775 labels carry care wording, and it is the European habit of writing temperatures ("wash at 30°", 23 of ours) that often gives away where a piece was labelled.
+Because care labels only became compulsory in the United States with the FTC Care Labeling Rule, issued in December 1971 and in force from 1972, and in the UK and Europe they have always been voluntary: fibre content is the legal requirement there, care wording is a courtesy. Leather, fur and suede are outside the US rule as well. On our pieces, 204 of 778 labels carry care wording, and it is the European habit of writing temperatures ("wash at 30°", 23 of ours) that often gives away where a piece was labelled.
 
 ### Can I date a piece from the fibre name on the label?
 
-Sometimes. Trade names belong to decades: Terylene is ICI polyester from the mid-1950s and Crimplene, its textured cousin, was launched in 1959 and was out of fashion by the mid-1970s; lyocell (Tencel) only exists on labels from 1992. Generic names tell you where a label was written for rather than when: "viscose", "elastane" and "polyamide" are the EU words, "rayon", "spandex" and "nylon" the American ones. On our labels, elastane appears 82 times, almost all on Y2K stretch denim, viscose 30 times against rayon 8, lyocell 2.
+Sometimes. Trade names belong to decades: Terylene is ICI polyester from the mid-1950s and Crimplene, its textured cousin, was launched in 1959 and was out of fashion by the mid-1970s; lyocell (Tencel) only exists on labels from 1992. Generic names tell you where a label was written for rather than when: "viscose", "elastane" and "polyamide" are the EU words, "rayon", "spandex" and "nylon" the American ones. On our labels, elastane appears 82 times, almost all on Y2K stretch denim, viscose 31 times against rayon 8, lyocell 2.
 
 ### How accurate is the "RN formula" for the year?
 
@@ -177,9 +177,9 @@ Rough. The community method subtracts 13670 (by the collectors' reading, the fir
 
 Every label behind these tables, one line per piece, as a plain CSV file: brand, garment, the decade on the listing, the country on the label, the fibre composition, the care wording, the sizes printed on the label, the RN or CA number with its registrant and whether it matches the brand, how many label photographs the listing carries, in stock or sold, the date it was listed and a link to the listing. No prices and no raw text, only what was read from the label. The file is generated from the live catalogue, so it is as current as the tables above.
 
-[kitanesque-label-data.csv](https://kitanesque.co.uk/kitanesque-label-data.csv) · 546 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-label-data.csv](https://kitanesque.co.uk/kitanesque-label-data.csv) · 548 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
-Dated snapshot of 22 November 2026, citable: [Zenodo (DOI 10.5281/zenodo.24443705)](https://doi.org/10.5281/zenodo.24443705) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). New versions every few months; the file above is always current.
+Dated snapshot of 29 November 2026, citable: [Zenodo (DOI 10.5281/zenodo.24664334)](https://doi.org/10.5281/zenodo.24664334) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). New versions every few months; the file above is always current.
 
 Related: [How to tell if vintage designer clothing is real](https://kitanesque.co.uk/authentication/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Vintage jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/)
 

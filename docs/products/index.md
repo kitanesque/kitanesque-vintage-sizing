@@ -6,7 +6,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 # Pieces in stock at Kitanesque
 
-391 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 29 November 2026.
+389 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 30 November 2026.
 
 ## Jeans (99)
 
@@ -179,36 +179,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Tulchan Navy Polka Dot Knit Tunic Jumper UK 16 Scoop Neck Oversized 3/4 Sleeve Bobble Spot Cotton](tulchan-navy-polka-dot-knit-tunic-jumper-uk-16-scoop-neck-oversized-3-4-sleeve-bobble-spot-cotton.md) - UK16 · £13.50
 - [Whistles 100% Cashmere Funnel Neck Jumper L UK 14-16 Ivory Oversized Split Cuff Knit Luxury Sweater](whistles-100-cashmere-funnel-neck-jumper-l-uk-14-16-ivory-oversized-split-cuff-knit-luxury-sweater.md) - UK14 · £58.50
 
-## Sweatshirts (27)
-
-- [Bo+Tee womens red embroidered heart cropped oversized sweatshirt UK 10–12 boxy](botee-womens-red-embroidered-heart-cropped-oversized-sweatshirt-uk-10-12-boxy.md) - UK10 · £15
-- [Calvin Klein & Andy Warhol Portrait Pinup Print Sweatshirt White Pink XS UK 6-8-10 Pop-Art Y2k](calvin-klein-x-andy-warhol-portrait-print-sweatshirt-white-pink-xs-pop-art-y2k.md) - UK6 · £27
-- [Diesel womens reversible sequin logo black sweatshirt UK8–10 shimmer silver star](diesel-womens-reversible-sequin-logo-black-sweatshirt-uk8-10-shimmer-silver-star.md) - UK8 · £33
-- [Disney Stitch Light Up Christmas Blue Sweatshirt UK 8 Merry Stitchmas Navy Fair Isle Crewneck LED](disney-stitch-light-up-christmas-blue-sweatshirt-uk-8-merry-stitchmas-navy-fair-isle-crewneck-led.md) - UK8 · £18
-- [Freeze Light Up Christmas Black Sweatshirt UK 10-12 Black Jingle All The Way Xmas Lights Led](freeze-light-up-christmas-black-sweatshirt-uk-10-12-black-jingle-all-the-way-xmas-lights-led.md) - UK10 · £13.50
-- [Fruit of the Loom Vintage 1998 Jingle Bell Run Crewneck Sweatshirt XL Grey Christmas 90s](fruit-of-the-loom-vintage-1998-jingle-bell-run-crewneck-sweatshirt-xl-grey-christmas-90s.md) - XL · £21.50
-- [Fruit of the Loom Womens 90s Christmas Sweatshirt L Cowboy Snowman Horse Cream](fruit-of-the-loom-womens-90s-christmas-sweatshirt-l-cowboy-snowman-horse-cream.md) - L · £23
-- [Ghostbusters Christmas Jumper S UK 8-10 Black Orange Ugly Sweatshirt Retro 80s Ghost Movie](ghostbusters-christmas-jumper-s-uk-8-10-black-orange-ugly-sweatshirt-retro-80s-ghost-movie.md) - UK10 · £10.50
-- [Gildan Christmas UK 14-16 Black Moose Fair Isle Ugly Christmas Sweatshirt Unisex Crewneck](gildan-christmas-uk-14-16-black-moose-fair-isle-ugly-christmas-sweatshirt-unisex-crewneck.md) - UK14 · £15
-- [Gildan Touchdown Jesus Clemson Tigers Oversized Christmas Sweatshirt XL Purple Orange Football](gildan-touchdown-jesus-clemson-tigers-oversized-christmas-sweatshirt-xl-purple-orange-football.md) - XL · £19.50
-- [Hasting & Smith Vintage Embroidered Sweatshirt 2X UK 22 Bridge Autumn Grannycore](hasting-smith-vintage-embroidered-sweatshirt-2x-uk-22-bridge-autumn-grannycore.md) - UK22 · £18
-- [Holiday Time World's Tallest Elf Christmas Red Ugly Sweatshirt Funny Xmas Oversized Crewneck Fleece](holiday-time-worlds-tallest-elf-christmas-red-ugly-sweatshirt-funny-xmas-oversized-crewneck-fleece.md) - £10.50
-- [Jerzees Womens 90s Collared Sweatshirt UK 10-12 Purple Applique Diva Lady Hat](jerzees-womens-90s-collared-sweatshirt-uk-10-12-purple-applique-diva-lady-hat.md) - UK10 · £25
-- [Lee Heavyweight 90s USPS Christmas Sweatshirt XL Green Santa Candy crewneck](lee-heavyweight-90s-usps-christmas-sweatshirt-xl-green-santa-candy-crewneck.md) - XL · £30.50
-- [M&C Sportswear Vintage Let It Snow Polar Bear Embroidered Sweatshirt UK 12 Xmas](mc-sportswear-vintage-let-it-snow-polar-bear-embroidered-sweatshirt-uk-12-xmas.md) - UK12 · £21.50
-- [Mad Engine Christmas Sweatshirt Red Stay Cool Snowman Graphic Festive Jumper Crew Neck](mad-engine-christmas-sweatshirt-red-stay-cool-snowman-graphic-festive-crew-neck.md) - £9
-- [Morning Star Vintage 90s Embroidered Hug a Snowman Christmas Crewneck Sweatshirt UK 10-12 Grey](morning-star-vintage-90s-embroidered-hug-a-snowman-christmas-crewneck-sweatshirt-uk-10-12-grey.md) - UK10 · £19.50
-- [Morning Sun Vintage 90s Four Seasons Tree Sweatshirt M Navy Green Mock Neck USA](morning-sun-vintage-90s-four-seasons-tree-sweatshirt-m-navy-green-mock-neck-usa.md) - M · £28.50
-- [Northern Reflections Vintage 90s Snowman crewneck Sweatshirt M UK 12 Cream White Christmas](northern-reflections-vintage-90s-snowman-crewneck-sweatshirt-m-uk-12-cream-white-christmas.md) - UK12 · £21.50
-- [Spencer's Ho Ho Hammered Christmas Sweatshirt M Green Glitter Santa Reindeer](spencers-ho-ho-hammered-christmas-sweatshirt-m-green-glitter-santa-reindeer.md) - M · £13.50
-- [Star Wars Christmas Jumper L Grey Darth Vader Stormtrooper Fair Isle Print Sweatshirt Gildan Unisex](star-wars-christmas-jumper-l-grey-darth-vader-stormtrooper-fair-isle-print-sweatshirt-gildan-unisex.md) - L · £19.50
-- [Star Wars Darth Vader Christmas Jumper Sweatshirt M UK 12 Sithmas Red Xmas](star-wars-darth-vader-christmas-jumper-sweatshirt-m-uk-12-sithmas-red-xmas.md) - UK12 · £15
-- [Time and Tru Christmas Crewneck Sweatshirt XL Red Bleached Santa Ho Ho Ho Jumper](time-and-tru-christmas-crewneck-sweatshirt-xl-red-bleached-santa-ho-ho-ho-jumper.md) - XL · £9
-- [Top Stitch 90s Christmas Sweatshirt Cat Santa Glitter Oversized Crewneck Black](top-stitch-90s-christmas-sweatshirt-cat-santa-glitter-oversized-crewneck-black.md) - £21.50
-- [Top Stitch Morning Sun 90s Christmas Sweatshirt Kittens Oversized crewneck black](top-stitch-morning-sun-90s-christmas-sweatshirt-kittens-oversized-crewneck-black.md) - £28.50
-- [Valories Folk Art Applique Vintage 90s Christmas Sweatshirt XL Green Santa](valories-folk-art-applique-vintage-90s-christmas-sweatshirt-xl-green-santa.md) - XL · £30.50
-- [Vintage 90s Womens Christmas Sweatshirt Collared Tartan Heart Bow White UK 12-14](vintage-90s-womens-christmas-sweatshirt-collared-tartan-heart-bow-white-uk-12-14.md) - UK12 · £28.50
-
 ## Tops (27)
 
 - [ASOS womens Metallic Knit Cropped Cami Top Bronze Shimmer Y2K UK10 clubwear glam](asos-womens-metallic-knit-cropped-cami-top-bronze-shimmer-y2k-uk10-clubwear-glam-2.md) - UK10 · £11.50
@@ -238,6 +208,35 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Y2K womens Off Shoulder Ruched Stretch Fitted Draped Top Blue UK6-8 summer glam](y2k-womens-off-shoulder-ruched-stretch-fitted-draped-top-blue-uk6-8-summer-glam-2.md) - UK6 · £15
 - [Zara womens Asymmetric Drape Cowl Neck Sleeveless Top Nude UK 8-10 Y2K indie](zara-womens-asymmetric-drape-cowl-neck-sleeveless-top-nude-uk-8-10-y2k-indie-2.md) - UK10 · £15
 - [Zuiki womens Y2K Metallic Glitter Fitted Crop tank Top Silver Sparkle UK 6-8](zuiki-womens-y2k-metallic-glitter-fitted-crop-tank-top-silver-sparkle-uk-6-8.md) - UK6 · £13.50
+
+## Sweatshirts (26)
+
+- [Bo+Tee womens red embroidered heart cropped oversized sweatshirt UK 10–12 boxy](botee-womens-red-embroidered-heart-cropped-oversized-sweatshirt-uk-10-12-boxy.md) - UK10 · £15
+- [Calvin Klein & Andy Warhol Portrait Pinup Print Sweatshirt White Pink XS UK 6-8-10 Pop-Art Y2k](calvin-klein-x-andy-warhol-portrait-print-sweatshirt-white-pink-xs-pop-art-y2k.md) - UK6 · £27
+- [Diesel womens reversible sequin logo black sweatshirt UK8–10 shimmer silver star](diesel-womens-reversible-sequin-logo-black-sweatshirt-uk8-10-shimmer-silver-star.md) - UK8 · £33
+- [Disney Stitch Light Up Christmas Blue Sweatshirt UK 8 Merry Stitchmas Navy Fair Isle Crewneck LED](disney-stitch-light-up-christmas-blue-sweatshirt-uk-8-merry-stitchmas-navy-fair-isle-crewneck-led.md) - UK8 · £18
+- [Freeze Light Up Christmas Black Sweatshirt UK 10-12 Black Jingle All The Way Xmas Lights Led](freeze-light-up-christmas-black-sweatshirt-uk-10-12-black-jingle-all-the-way-xmas-lights-led.md) - UK10 · £13.50
+- [Fruit of the Loom Vintage 1998 Jingle Bell Run Crewneck Sweatshirt XL Grey Christmas 90s](fruit-of-the-loom-vintage-1998-jingle-bell-run-crewneck-sweatshirt-xl-grey-christmas-90s.md) - XL · £21.50
+- [Fruit of the Loom Womens 90s Christmas Sweatshirt L Cowboy Snowman Horse Cream](fruit-of-the-loom-womens-90s-christmas-sweatshirt-l-cowboy-snowman-horse-cream.md) - L · £23
+- [Ghostbusters Christmas Jumper S UK 8-10 Black Orange Ugly Sweatshirt Retro 80s Ghost Movie](ghostbusters-christmas-jumper-s-uk-8-10-black-orange-ugly-sweatshirt-retro-80s-ghost-movie.md) - UK10 · £10.50
+- [Gildan Touchdown Jesus Clemson Tigers Oversized Christmas Sweatshirt XL Purple Orange Football](gildan-touchdown-jesus-clemson-tigers-oversized-christmas-sweatshirt-xl-purple-orange-football.md) - XL · £19.50
+- [Hasting & Smith Vintage Embroidered Sweatshirt 2X UK 22 Bridge Autumn Grannycore](hasting-smith-vintage-embroidered-sweatshirt-2x-uk-22-bridge-autumn-grannycore.md) - UK22 · £18
+- [Holiday Time World's Tallest Elf Christmas Red Ugly Sweatshirt Funny Xmas Oversized Crewneck Fleece](holiday-time-worlds-tallest-elf-christmas-red-ugly-sweatshirt-funny-xmas-oversized-crewneck-fleece.md) - £10.50
+- [Jerzees Womens 90s Collared Sweatshirt UK 10-12 Purple Applique Diva Lady Hat](jerzees-womens-90s-collared-sweatshirt-uk-10-12-purple-applique-diva-lady-hat.md) - UK10 · £25
+- [Lee Heavyweight 90s USPS Christmas Sweatshirt XL Green Santa Candy crewneck](lee-heavyweight-90s-usps-christmas-sweatshirt-xl-green-santa-candy-crewneck.md) - XL · £30.50
+- [M&C Sportswear Vintage Let It Snow Polar Bear Embroidered Sweatshirt UK 12 Xmas](mc-sportswear-vintage-let-it-snow-polar-bear-embroidered-sweatshirt-uk-12-xmas.md) - UK12 · £21.50
+- [Mad Engine Christmas Sweatshirt Red Stay Cool Snowman Graphic Festive Jumper Crew Neck](mad-engine-christmas-sweatshirt-red-stay-cool-snowman-graphic-festive-crew-neck.md) - £9
+- [Morning Star Vintage 90s Embroidered Hug a Snowman Christmas Crewneck Sweatshirt UK 10-12 Grey](morning-star-vintage-90s-embroidered-hug-a-snowman-christmas-crewneck-sweatshirt-uk-10-12-grey.md) - UK10 · £19.50
+- [Morning Sun Vintage 90s Four Seasons Tree Sweatshirt M Navy Green Mock Neck USA](morning-sun-vintage-90s-four-seasons-tree-sweatshirt-m-navy-green-mock-neck-usa.md) - M · £28.50
+- [Northern Reflections Vintage 90s Snowman crewneck Sweatshirt M UK 12 Cream White Christmas](northern-reflections-vintage-90s-snowman-crewneck-sweatshirt-m-uk-12-cream-white-christmas.md) - UK12 · £21.50
+- [Spencer's Ho Ho Hammered Christmas Sweatshirt M Green Glitter Santa Reindeer](spencers-ho-ho-hammered-christmas-sweatshirt-m-green-glitter-santa-reindeer.md) - M · £13.50
+- [Star Wars Christmas Jumper L Grey Darth Vader Stormtrooper Fair Isle Print Sweatshirt Gildan Unisex](star-wars-christmas-jumper-l-grey-darth-vader-stormtrooper-fair-isle-print-sweatshirt-gildan-unisex.md) - L · £19.50
+- [Star Wars Darth Vader Christmas Jumper Sweatshirt M UK 12 Sithmas Red Xmas](star-wars-darth-vader-christmas-jumper-sweatshirt-m-uk-12-sithmas-red-xmas.md) - UK12 · £15
+- [Time and Tru Christmas Crewneck Sweatshirt XL Red Bleached Santa Ho Ho Ho Jumper](time-and-tru-christmas-crewneck-sweatshirt-xl-red-bleached-santa-ho-ho-ho-jumper.md) - XL · £9
+- [Top Stitch 90s Christmas Sweatshirt Cat Santa Glitter Oversized Crewneck Black](top-stitch-90s-christmas-sweatshirt-cat-santa-glitter-oversized-crewneck-black.md) - £21.50
+- [Top Stitch Morning Sun 90s Christmas Sweatshirt Kittens Oversized crewneck black](top-stitch-morning-sun-90s-christmas-sweatshirt-kittens-oversized-crewneck-black.md) - £28.50
+- [Valories Folk Art Applique Vintage 90s Christmas Sweatshirt XL Green Santa](valories-folk-art-applique-vintage-90s-christmas-sweatshirt-xl-green-santa.md) - XL · £30.50
+- [Vintage 90s Womens Christmas Sweatshirt Collared Tartan Heart Bow White UK 12-14](vintage-90s-womens-christmas-sweatshirt-collared-tartan-heart-bow-white-uk-12-14.md) - UK12 · £28.50
 
 ## Jackets (21)
 
@@ -308,26 +307,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Vintage Wallis Womens Floral Full Midi Pleated Skirt UK8/S W26 100% Viscose](vintage-wallis-womens-floral-full-midi-pleated-skirt-uk8-s-w26-100-viscose.md) - UK8 · £22.50
 - [Zoe Womens Low Rise Embellished Denim Mini Skirt UK 8-10 W30 Beaded Sequin Raw](zoe-womens-low-rise-embellished-denim-mini-skirt-uk-8-10-w30-beaded-sequin-raw.md) - UK10 · £18
 
-## Coats (17)
-
-- [Allander House of Fraser Men’s brown suede shearling sheepskin coat M 90s afghan](allander-house-of-fraser-mens-brown-suede-shearling-sheepskin-coat-m-90s-afghan.md) - M · £49.50
-- [Aviator men's real sheepskin coat brown chunky suede leather jacket UK 12-14/M](aviator-mens-real-sheepskin-coat-brown-chunky-suede-leather-jacket-uk-12-14-m.md) - UK12 · £63
-- [Beth Terrell Womens Black Genuine Suede Leather Trench Long Coat Jacket UK14-16](beth-terrell-womens-black-genuine-suede-leather-trench-long-coat-jacket-uk14-16.md) - UK14 · £49.50
-- [Chantal Rosner Womens Y2K Penny Lane Afghan Fur Long Coat UK 12/14 Maxi Beige](chantal-rosner-womens-y2k-penny-lane-afghan-fur-long-coat-uk-12-14-maxi-beige.md) - UK12 · £67.50
-- [EAST Womens Brown 100% Linen Draped Waterfall Long Jacket Coat UK 12-14](east-womens-brown-100-linen-draped-waterfall-long-jacket-coat-uk-12-14.md) - UK12 · £19.50
-- [Fabbri Vintage Toscana Shearling Coat Penny Lane Suede Sheepskin Oversized UK 12-16 Beige](fabbri-vintage-toscana-shearling-coat-penny-lane-suede-sheepskin-oversized-uk-12-16-beige.md) - UK12 · £198
-- [Illusion Vintage 90s Olive Green Genuine Leather Longline Fitted Blazer Coat UK 12-14](illusion-vintage-90s-olive-green-genuine-leather-longline-fitted-blazer-coat-uk-12-14.md) - UK12 · £49.50
-- [Jonathan Michael Vintage 80s Wool Swing Coat Black Velvet Braid Trim Double Breasted UK 16-18](jonathan-michael-vintage-80s-wool-swing-coat-black-velvet-braid-trim-double-breasted-uk-16-18.md) - UK16 · £43
-- [Kesta London womens wool cashmere oversized coat UK 16-18 raspberry red jacket](kesta-london-womens-wool-cashmere-oversized-coat-uk-16-18-raspberry-red-jacket.md) - UK16 · £34
-- [M.F.L. Womens Faux Shearling Afghan Coat UK 14-16 Penny Lane Long Whipstitch](m-f-l-womens-faux-shearling-afghan-coat-uk-14-16-penny-lane-long-whipstitch.md) - UK14 · £25
-- [Marithé+François Girbaud Womens black wool ruffle fitted coat UK 8-10 jacket](marithefrancois-girbaud-womens-black-wool-ruffle-fitted-coat-uk-8-10-jacket.md) - UK10 · £171
-- [New York & Company Mens Oversized Leather Glossy Black Belted Midi Trench Coat XL Jacket](new-york-company-mens-leather-glossy-black-belted-midi-trench-coat-xl-uk-16-18.md) - UK16 · £58.50
-- [Pink Jeans Womens button denim fitted trench coat belted long jacket UK 10-12](pink-jeans-womens-button-denim-fitted-trench-coat-belted-long-jacket-uk-10-12.md) - UK10 · £25
-- [Thomas Jeans Womens Blue Denim Belted Midi Button Trench Coat belt UK 10-12](thomas-jeans-womens-blue-denim-belted-midi-button-trench-coat-belt-uk-10-12.md) - UK10 · £25
-- [Vintage 70s Real Shearling Penny Lane Fit&Flare Coat UK 8 Brown Suede Long Curly Chunky Sheepskin](vintage-70s-real-shearling-penny-lane-fitflare-coat-uk-8-brown-suede-long-curly-chunky-sheepskin.md) - UK8 · £124
-- [Womens Brown Merino Wool Knit Fitted Coat Fur Penny Lane Afghan Cardigan UK 8-10](womens-brown-merino-wool-knit-fitted-coat-fur-penny-lane-afghan-cardigan-uk-8-10.md) - UK10 · £67.50
-- [Xanaka Womens Y2K grey faux fur shearling coat UK 8-10 fitted Penny Lane Afghan](xanaka-womens-y2k-grey-faux-fur-shearling-coat-uk-8-10-fitted-penny-lane-afghan.md) - UK10 · £31.50
-
 ## Cardigans (16)
 
 - [Anna Pure 100% New Wool Floral Embroidered Fair Isle Button Cardigan UK10-12 Crewneck Knit](anna-pure-100-new-wool-floral-embroidered-fair-isle-button-cardigan-uk10-12-crewneck-knit.md) - UK10 · £40.50
@@ -347,6 +326,25 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Tianyuboge womens 100% Cashmere Baby Blue Button Fitted Crewneck Cardigan UK 6-8](tianyuboge-womens-100-cashmere-baby-blue-button-fitted-crewneck-cardigan-uk-6-8.md) - UK6 · £31.50
 - [Vintage Womens Pure 100% Cashmere Beige Velvet Button Cardigan UK10-12 Beaded](vintage-womens-pure-100-cashmere-beige-velvet-button-cardigan-uk10-12-beaded.md) - UK10 · £58.50
 
+## Coats (16)
+
+- [Allander House of Fraser Men’s brown suede shearling sheepskin coat M 90s afghan](allander-house-of-fraser-mens-brown-suede-shearling-sheepskin-coat-m-90s-afghan.md) - M · £49.50
+- [Aviator men's real sheepskin coat brown chunky suede leather jacket UK 12-14/M](aviator-mens-real-sheepskin-coat-brown-chunky-suede-leather-jacket-uk-12-14-m.md) - UK12 · £63
+- [Beth Terrell Womens Black Genuine Suede Leather Trench Long Coat Jacket UK14-16](beth-terrell-womens-black-genuine-suede-leather-trench-long-coat-jacket-uk14-16.md) - UK14 · £49.50
+- [Chantal Rosner Womens Y2K Penny Lane Afghan Fur Long Coat UK 12/14 Maxi Beige](chantal-rosner-womens-y2k-penny-lane-afghan-fur-long-coat-uk-12-14-maxi-beige.md) - UK12 · £67.50
+- [EAST Womens Brown 100% Linen Draped Waterfall Long Jacket Coat UK 12-14](east-womens-brown-100-linen-draped-waterfall-long-jacket-coat-uk-12-14.md) - UK12 · £19.50
+- [Fabbri Vintage Toscana Shearling Coat Penny Lane Suede Sheepskin Oversized UK 12-16 Beige](fabbri-vintage-toscana-shearling-coat-penny-lane-suede-sheepskin-oversized-uk-12-16-beige.md) - UK12 · £198
+- [Illusion Vintage 90s Olive Green Genuine Leather Longline Fitted Blazer Coat UK 12-14](illusion-vintage-90s-olive-green-genuine-leather-longline-fitted-blazer-coat-uk-12-14.md) - UK12 · £49.50
+- [Jonathan Michael Vintage 80s Wool Swing Coat Black Velvet Braid Trim Double Breasted UK 16-18](jonathan-michael-vintage-80s-wool-swing-coat-black-velvet-braid-trim-double-breasted-uk-16-18.md) - UK16 · £43
+- [Kesta London womens wool cashmere oversized coat UK 16-18 raspberry red jacket](kesta-london-womens-wool-cashmere-oversized-coat-uk-16-18-raspberry-red-jacket.md) - UK16 · £34
+- [M.F.L. Womens Faux Shearling Afghan Coat UK 14-16 Penny Lane Long Whipstitch](m-f-l-womens-faux-shearling-afghan-coat-uk-14-16-penny-lane-long-whipstitch.md) - UK14 · £25
+- [Marithé+François Girbaud Womens black wool ruffle fitted coat UK 8-10 jacket](marithefrancois-girbaud-womens-black-wool-ruffle-fitted-coat-uk-8-10-jacket.md) - UK10 · £171
+- [New York & Company Mens Oversized Leather Glossy Black Belted Midi Trench Coat XL Jacket](new-york-company-mens-leather-glossy-black-belted-midi-trench-coat-xl-uk-16-18.md) - UK16 · £58.50
+- [Pink Jeans Womens button denim fitted trench coat belted long jacket UK 10-12](pink-jeans-womens-button-denim-fitted-trench-coat-belted-long-jacket-uk-10-12.md) - UK10 · £25
+- [Thomas Jeans Womens Blue Denim Belted Midi Button Trench Coat belt UK 10-12](thomas-jeans-womens-blue-denim-belted-midi-button-trench-coat-belt-uk-10-12.md) - UK10 · £25
+- [Womens Brown Merino Wool Knit Fitted Coat Fur Penny Lane Afghan Cardigan UK 8-10](womens-brown-merino-wool-knit-fitted-coat-fur-penny-lane-afghan-cardigan-uk-8-10.md) - UK10 · £67.50
+- [Xanaka Womens Y2K grey faux fur shearling coat UK 8-10 fitted Penny Lane Afghan](xanaka-womens-y2k-grey-faux-fur-shearling-coat-uk-8-10-fitted-penny-lane-afghan.md) - UK10 · £31.50
+
 ## Shirts & blouses (15)
 
 - [Hollister Womens Boxy Crochet Button Shirt S UK 8/10 Pink White Open Knit Cami](hollister-womens-boxy-crochet-button-shirt-s-uk-8-10-pink-white-open-knit-cami.md) - UK10 · £16
@@ -365,13 +363,14 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Womens Abstract Floral Sheer Button Shirt Blouse UK12-14 Cottagecore Boho Pink](womens-abstract-floral-sheer-button-shirt-blouse-uk12-14-cottagecore-boho-pink.md) - UK12 · £15
 - [Womens Botanical Floral Fitted Button Shirt Sleeveless Top Blouse Green UK 12-14](womens-botanical-floral-fitted-button-shirt-sleeveless-top-blouse-green-uk-12-14.md) - UK12 · £18.50
 
-## Accessories (13)
+## Accessories (14)
 
 - [Art Print Scarf Floral Still Life Oil Painting Mustard Purple Red Fringed Oversized Shawl Wrap](art-print-scarf-floral-still-life-oil-painting-mustard-purple-red-fringed-oversized-shawl-wrap.md) - £13.50
 - [Balmain Paris mens 90s vintage 100% silk geometric patterned tie black grey](balmain-paris-mens-90s-vintage-100-silk-geometric-patterned-tie-black-grey.md) - £16
 - [Chunky Leopard Print Scarf Brown Grey Fluffy Brushed Knit Fringed Oversized Winter Animal Print](chunky-leopard-print-scarf-brown-grey-fluffy-brushed-knit-fringed-oversized-winter-animal-print.md) - £10.50
 - [DKNY Vintage Y2K Monogram Logo Pink Brown Pure 100% Silk Scarf Made in Italy Headscarf](dkny-vintage-y2k-monogram-logo-pink-brown-pure-100-silk-scarf-made-in-italy-headscarf.md) - £16
 - [Echt Lammfell Lambskin Shearling Gloves Size S Dark Brown Suede Fur Cuff Winter Vintage](echt-lammfell-lambskin-shearling-gloves-size-s-dark-brown-suede-fur-cuff-winter-vintage.md) - S · £21.50
+- [Green Cable Knit Beanie Fur Raccoon Pom Pom Bobble Hat One Size Khaki Winter Chunky](green-cable-knit-beanie-fur-raccoon-pom-pom-bobble-hat-one-size-khaki-winter-chunky.md) - £18
 - [Happy Paws Dog Santa Cape Size M 27 cm Christmas Dog Costume Hooded Red Pug](happy-paws-dog-santa-cape-size-m-27-cm-christmas-dog-costume-hooded-red-pug-2.md) - M · £7
 - [Land Rover 100% Scottish Cashmere Scarf Blue Navy Check Fringed Unisex Wrap](land-rover-100-scottish-cashmere-scarf-blue-navy-check-fringed-unisex-wrap.md) - £31.50
 - [Odeon 100% Pure Cashmere Striped Scarf Fringed Multicolour Knit Unisex Neutral Winter Vintage](odeon-100-pure-cashmere-striped-scarf-fringed-multicolour-knit-unisex-neutral-winter-vintage.md) - £31.50
@@ -428,17 +427,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Vintage 90s Furla Y2K Brown Pebbled Leather Slouchy Hobo Shoulder Bag O-Ring](vintage-90s-furla-y2k-brown-pebbled-leather-slouchy-hobo-shoulder-bag-o-ring.md) - £130.50
 - [Vivienne Westwood Jasmin Dusty Pink Pebble Leather Orb Handbag Shoulder Bag](vivienne-westwood-jasmin-dusty-pink-pebble-leather-orb-handbag-shoulder-bag.md) - £292.50
 
-## Boots & shoes (8)
-
-- [Black Leather Slouch Mid Calf Boots UK 6 Goodyear Welt Block Heel Western Biker Boho Grunge](black-leather-slouch-mid-calf-boots-uk-6-goodyear-welt-block-heel-western-biker-boho-grunge.md) - UK6 · £40.50
-- [Bronx Womens Shearling Suede Knee High Boots UK 5 Fold Down Buckle Heeled Biker](bronx-womens-shearling-suede-knee-high-boots-uk-5-fold-down-buckle-heeled-biker.md) - UK5 · £34
-- [Fly London Womens Brown Suede Slouch Knee High Boots EU40/UK7 Chunky Block Heel](fly-london-womens-brown-suede-slouch-knee-high-boots-eu40-uk7-chunky-block-heel.md) - UK7 · £67.50
-- [Hobbs Y2K Chunky Shearling Sheepskin Wrap Strap Boots EU 38 UK 5 Brown Leather Boho](hobbs-y2k-chunky-shearling-sheepskin-wrap-strap-boots-eu-38-uk-5-brown-leather-boho.md) - UK5 · £57.50
-- [Hush Puppies Black Leather Knee High Riding Boots UK 4 EU 37 Buckle Strap Biker Block Heel Zip](hush-puppies-black-leather-knee-high-riding-boots-uk-4-eu-37-buckle-strap-biker-block-heel-zip.md) - UK4 · £39.50
-- [Oswaldo Pericoli Y2K Black Slouch Soft Leather Knee High Biker Boots EU41/UK8 Buckle Block Heel](oswaldo-pericoli-y2k-black-slouch-soft-leather-knee-high-biker-boots-eu41-uk8-buckle-block-heel.md) - UK8 · £61
-- [Strategia Leather Over Knee High Biker Pull On Slouch Boots UK 6 Gold Military Patch Embroidered](strategia-leather-over-knee-high-biker-pull-on-slouch-boots-uk-6-gold-military-patch-embroidered.md) - UK6 · £135
-- [UST Black Soft Grain Leather Knee High Riding Boots EU 40.5 UK 7.5 Buckle Biker Block Heel](ust-black-soft-grain-leather-knee-high-riding-boots-eu-40-5-uk-7-5-buckle-biker-block-heel.md) - UK7 · £45
-
 ## Waistcoats (8)
 
 - [Casucci Womens Ferrari Marlboro Custom Black Denim Biker Button Vest UK 8-10](casucci-womens-ferrari-marlboro-custom-black-denim-biker-button-vest-uk-8-10.md) - UK10 · £21
@@ -449,3 +437,13 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Pugs Gear Mens Vintage Patchwork Leather Biker Vest L-XL Black Waistcoat Eagle](pugs-gear-mens-vintage-patchwork-leather-biker-vest-l-xl-black-waistcoat-eagle-2.md) - L · £27
 - [Stephanie Andrews Vintage 90s Black Leather Fitted Waistcoat UK 12-14 Zip Front Biker Vest Y2K](stephanie-andrews-vintage-90s-black-leather-fitted-waistcoat-uk-12-14-zip-front-biker-vest-y2k.md) - UK12 · £16
 - [Sumwon Womens Faux Leather Waistcoat UK 10/12 Distressed Brown Zip Vest Grunge](sumwon-womens-faux-leather-waistcoat-uk-10-12-distressed-brown-zip-vest-grunge.md) - UK10 · £16
+
+## Boots & shoes (7)
+
+- [Black Leather Slouch Mid Calf Boots UK 6 Goodyear Welt Block Heel Western Biker Boho Grunge](black-leather-slouch-mid-calf-boots-uk-6-goodyear-welt-block-heel-western-biker-boho-grunge.md) - UK6 · £40.50
+- [Bronx Womens Shearling Suede Knee High Boots UK 5 Fold Down Buckle Heeled Biker](bronx-womens-shearling-suede-knee-high-boots-uk-5-fold-down-buckle-heeled-biker.md) - UK5 · £34
+- [Fly London Womens Brown Suede Slouch Knee High Boots EU40/UK7 Chunky Block Heel](fly-london-womens-brown-suede-slouch-knee-high-boots-eu40-uk7-chunky-block-heel.md) - UK7 · £67.50
+- [Hush Puppies Black Leather Knee High Riding Boots UK 4 EU 37 Buckle Strap Biker Block Heel Zip](hush-puppies-black-leather-knee-high-riding-boots-uk-4-eu-37-buckle-strap-biker-block-heel-zip.md) - UK4 · £39.50
+- [Oswaldo Pericoli Y2K Black Slouch Soft Leather Knee High Biker Boots EU41/UK8 Buckle Block Heel](oswaldo-pericoli-y2k-black-slouch-soft-leather-knee-high-biker-boots-eu41-uk8-buckle-block-heel.md) - UK8 · £61
+- [Strategia Leather Over Knee High Biker Pull On Slouch Boots UK 6 Gold Military Patch Embroidered](strategia-leather-over-knee-high-biker-pull-on-slouch-boots-uk-6-gold-military-patch-embroidered.md) - UK6 · £135
+- [UST Black Soft Grain Leather Knee High Riding Boots EU 40.5 UK 7.5 Buckle Biker Block Heel](ust-black-soft-grain-leather-knee-high-riding-boots-eu-40-5-uk-7-5-buckle-biker-block-heel.md) - UK7 · £45
