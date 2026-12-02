@@ -4,7 +4,7 @@ description: "Second-hand knitwear by brand: bust measured against the label siz
 canonical_url: https://kitanesque.co.uk/knitwear-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 30 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/knitwear-sizing-by-brand/](https://kitanesque.co.uk/knitwear-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 1 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/knitwear-sizing-by-brand/](https://kitanesque.co.uk/knitwear-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Knitwear Sizing by Brand
 
@@ -20,7 +20,7 @@ Labels with three or more measured pieces get their own row. “Listed as” is 
 | Autograph | 5 (1 in stock) | UK 6–20 | 31–47″ | 0″ | standard | 19.5–25″ | Cashmere |
 | F&F | 5 (1 in stock) | UK 8–14 | 34–38″ | 0″ | standard | 22–24″ | Cashmere |
 | John Lewis | 5 (2 in stock) | UK 8–16 | 33–42″ | +1″ | standard | 20.5–24″ | Cashmere |
-| Brora | 4 (2 in stock) | UK 8–18 | 32–45″ | 0″ | standard | 19–40″ | Cashmere |
+| Brora | 4 (1 in stock) | UK 8–18 | 32–45″ | 0″ | standard | 19–40″ | Cashmere |
 | Pure Collection | 4 (2 in stock) | UK 6–12 | 28–42″ | +2″ | standard | 20–25″ | Cashmere |
 | Phase Eight | 3 | UK 10–16 | 35.2–42″ | +0.5″ | standard | 20.5–22″ | Cotton |
 | Repeat | 3 (2 in stock) | UK 8–10 | 36–40″ | +3.5″ | relaxed | 27–35″ | Cashmere |

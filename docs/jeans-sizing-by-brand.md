@@ -4,11 +4,11 @@ description: "Vintage jeans by brand: label waist against the tape."
 canonical_url: https://kitanesque.co.uk/jeans-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 30 November 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-sizing-by-brand/](https://kitanesque.co.uk/jeans-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 1 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-sizing-by-brand/](https://kitanesque.co.uk/jeans-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Jeans Sizing by Brand
 
-153 pairs of jeans from 96 labels, measured flat with the label in hand, in stock and sold. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16.
+154 pairs of jeans from 97 labels, measured flat with the label in hand, in stock and sold. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16.
 
 Labels with three or more measured pairs get their own row. “Listed as” is the UK size on each pair’s own listing, judged from its flat measurements, never a calculation. Inches throughout; the waistband is measured flat across the top and doubled.
 
@@ -57,25 +57,25 @@ Shop jeans by cut: [Low-rise jeans](https://kitanesque.co.uk/product-category/wo
 
 ## Questions people ask
 
-**Do all jeans labels size the same?** No. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16. This page compares 153 pairs from 96 labels, each one measured flat on the table with the label in hand. 64 of them carry a W on the label and 51 a US, junior or European size; for the other 38 the label size is not on record, so they count for their tape measurements only.
+**Do all jeans labels size the same?** No. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16. This page compares 154 pairs from 97 labels, each one measured flat on the table with the label in hand. 64 of them carry a W on the label and 51 a US, junior or European size; for the other 39 the label size is not on record, so they count for their tape measurements only.
 
 **What UK size is a Miss Sixty W28?** On the 3 Miss Sixty W28 pairs we measured, the waistband was 30–32″ round, with a rise of 6–8.5″. We listed them as a UK 8–10. Jeans sit on the hips, so the waistband measures more than the natural waist it is made for.
 
 **What UK size is a Silver W26?** On the 2 Silver W26 pairs we measured, the waistband was 27″ round, with a rise of 8–8.5″. We listed them as a UK 8. Jeans sit on the hips, so the waistband measures more than the natural waist it is made for.
 
-**How low did Y2K jeans sit?** On the 94 Y2K pairs we have measured, the median front rise is 8.5″; 34 of them sit under 8″, the lowest at 6″. Our tape, laid flat, not the brand's chart.
+**How low did Y2K jeans sit?** On the 95 Y2K pairs we have measured, the median front rise is 8.5″; 35 of them sit under 8″, the lowest at 6″. Our tape, laid flat, not the brand's chart.
 
-**Where do these numbers come from?** From our own listings. Every pair of jeans we sell is measured flat before it goes online, and this page reads those measurements straight from the catalogue, sold pairs included. It rebuilds itself when a pair is added or sold; the newest pair in it was listed on 28 November 2026.
+**Where do these numbers come from?** From our own listings. Every pair of jeans we sell is measured flat before it goes online, and this page reads those measurements straight from the catalogue, sold pairs included. It rebuilds itself when a pair is added or sold; the newest pair in it was listed on 30 November 2026.
 
 ## Download the data
 
 Every pair in these tables, one line each, as a plain CSV file: brand, label waist, waistband measured round, rise, inside leg, the UK size we listed it as, in stock or sold, the date it was listed and a link to the listing. The file is generated from the live catalogue, so it is as current as the tables above.
 
-[kitanesque-jeans-measurements.csv](https://kitanesque.co.uk/kitanesque-jeans-measurements.csv) · 153 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-jeans-measurements.csv](https://kitanesque.co.uk/kitanesque-jeans-measurements.csv) · 154 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 Dated snapshot of 29 November 2026, citable: [Zenodo (DOI 10.5281/zenodo.24664334)](https://doi.org/10.5281/zenodo.24664334) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). All versions: [DOI 10.5281/zenodo.23452245](https://doi.org/10.5281/zenodo.23452245). New versions every few months; the file above is always current.
 
-Built from the measurements on our own listings and rebuilt as pieces come and go. Jeans only, with a waist printed on the label; trousers, shorts, skirts and jumpsuits are left out. 2 of the pairs are men’s or unisex, listed with the UK size they fit, judged from their flat measurements. Newest pair listed 28 November 2026.
+Built from the measurements on our own listings and rebuilt as pieces come and go. Jeans only, with a waist printed on the label; trousers, shorts, skirts and jumpsuits are left out. 2 of the pairs are men’s or unisex, listed with the UK size they fit, judged from their flat measurements. Newest pair listed 30 November 2026.
 
 What size is a… (by the number on the label): [W25](https://kitanesque.co.uk/what-size-is-a-w25-jeans-uk-size-guide/) · [W26](https://kitanesque.co.uk/what-size-is-a-w26-jeans-uk-size-guide/) · [W27](https://kitanesque.co.uk/what-size-is-a-w27-jeans-uk-size-guide/) · [W28](https://kitanesque.co.uk/what-size-is-a-w28-jeans-uk-size-guide/) · [W29](https://kitanesque.co.uk/what-size-is-a-w29-jeans-uk-size-guide/) · [W30](https://kitanesque.co.uk/what-size-is-a-w30-jeans-uk-size-guide/) · [W31](https://kitanesque.co.uk/what-size-is-a-w31-jeans-uk-size-guide/) · [W32](https://kitanesque.co.uk/what-size-is-a-w32-jeans-uk-size-guide/) · [W33](https://kitanesque.co.uk/what-size-is-a-w33-jeans-uk-size-guide/) · [W34](https://kitanesque.co.uk/what-size-is-a-w34-jeans-uk-size-guide/) · [W35](https://kitanesque.co.uk/what-size-is-a-w35-jeans-uk-size-guide/)
 
