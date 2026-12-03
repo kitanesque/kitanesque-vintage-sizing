@@ -23,11 +23,13 @@ Text copies of the guides on [kitanesque.co.uk](https://kitanesque.co.uk/), a UK
 - [How Long Is a Maxi Coat? Vintage Coat Lengths Measured](vintage-coat-lengths-measured.md): Coat and jacket lengths measured: cropped, hip, thigh, knee, calf and maxi in inches. Live page: [kitanesque.co.uk/vintage-coat-lengths-measured/](https://kitanesque.co.uk/vintage-coat-lengths-measured/)
 - [Can Women Wear Men’s Coats?](can-women-wear-mens-coats.md): Men's coats against women's: chest, shoulders, sleeve and length measured, with photos on our model. Live page: [kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)
 - [What Bust Is a UK 8, 10, 12 and 14?](what-bust-is-a-uk-8-10-12-14.md): The bust behind each UK size, and what our tops, dresses and coats at that size measure. Live page: [kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/](https://kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/)
+- [What Were 90s Clothes Made Of? 90s and Y2K Labels Compared](90s-vs-y2k-clothing-labels.md): What 90s and Y2K clothes were made of and where, from the fibre and country labels on our pieces. Live page: [kitanesque.co.uk/90s-vs-y2k-clothing-labels/](https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/)
+- [Who Made It? RN and CA Numbers on Our Labels, Checked Against the Registers](who-made-it-rn-ca-numbers.md): RN and CA numbers on our labels checked against the US and Canadian registers: who holds each brand's number. Live page: [kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)
 
 ## Pieces in stock
 
-[All 390 pieces in stock, with size, price and measurements](products/index.md), one page per piece.
+[All 404 pieces in stock, with size, price and measurements](products/index.md), one page per piece.
 
 The measurements are also published as open data (CSV, CC BY 4.0): [DOI 10.5281/zenodo.23452245](https://doi.org/10.5281/zenodo.23452245).
 
-Copies taken on 1 December 2026.
+Copies taken on 3 December 2026.
