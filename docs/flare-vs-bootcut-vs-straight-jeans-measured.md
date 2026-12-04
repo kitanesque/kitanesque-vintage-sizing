@@ -4,13 +4,13 @@ description: "Flare, bootcut and straight jeans: hem and thigh measured, cut by 
 canonical_url: https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 3 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 4 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Flare vs Bootcut vs Straight Jeans: What’s the Difference? The Hem Measured
 
-The difference is the hem: laid flat, our flare jeans measure a median 9.5″ across, our bootcuts 8.5″. The only 3 pairs we call straight sit at 6.5″–7.5″, and skinny and slim pairs at 5.5″. The gap is small, and the two overlap: 47 of 52 bootcuts and 44 of 48 flares sit between 7″ and 10.5″.
+The difference is the hem: laid flat, our flare jeans measure a median 9.5″ across, our bootcuts 8.5″. The only 3 pairs we call straight sit at 6.5″–7.5″, and skinny and slim pairs at 5.5″. The gap is small, and the two overlap: 47 of 52 bootcuts and 47 of 51 flares sit between 7″ and 10.5″.
 
-Denim jeans only: 158 pairs with a hem on the tape, in stock and sold. Trousers, shorts and skirts are left out. Every number is flat, in inches; double it for the round opening. The hem is measured straight across the bottom edge of one leg. The thigh is measured straight across one leg, an inch below the crotch seam, as in [how we measure jeans](https://kitanesque.co.uk/how-to-measure-jeans-waist-rise-inseam/). We do not measure the knee, so this page cannot show where a leg starts to widen.
+Denim jeans only: 161 pairs with a hem on the tape, in stock and sold. Trousers, shorts and skirts are left out. Every number is flat, in inches; double it for the round opening. The hem is measured straight across the bottom edge of one leg. The thigh is measured straight across one leg, an inch below the crotch seam, as in [how we measure jeans](https://kitanesque.co.uk/how-to-measure-jeans-waist-rise-inseam/). We do not measure the knee, so this page cannot show where a leg starts to widen.
 
 The cut comes from what we say about each pair, never from its numbers. The listing title names it first. Only when the title names no cut does the category decide (1 pair). Titles that say both bootcut and flare have their own row. 5 pairs name two shapes or none, and stay out of the comparison.
 
@@ -25,7 +25,7 @@ Medians are the middle pair of each group. “Middle half” is where half the p
 | Straight | 3 (too few to call a rule) | – | – | 6.5″–7.5″ | – | – | 3 |
 | Bootcut | 52 | 8.5″ (17″ round) | 7.5″–9″ | 6″–10.5″ | 11″ | 76 % | 37 |
 | Bootcut flare (both words) | 28 | 9″ (18″ round) | 8.5″–9.5″ | 4.5″–11″ | 11″ | 82 % | 17 |
-| Flare | 48 | 9.5″ (19″ round) | 9″–10″ | 7″–14″ | 10.5″ | 88 % | 30 |
+| Flare | 51 | 9.5″ (19″ round) | 9″–10″ | 7″–14″ | 10.5″ | 88 % | 32 |
 | Wide leg & baggy | 6 | 10″ (20″ round) | 7.5″–11″ | 7.5″–13.5″ | 12.5″ | 85 % | 5 |
 
 ## Where bootcut and flare overlap
@@ -44,22 +44,22 @@ Pairs per half inch of hem, laid flat. Read across a row to see which cuts share
 | 7.5″ | 7 | | 1 | | 1 | 1 | 2 |
 | 8″ | 8 | 1 | 4 | | | | |
 | 8.5″ | 6 | 5 | 3 | | | | |
-| 9″ | 13 | 13 | 10 | | | | |
-| 9.5″ | 6 | 5 | 8 | | | | |
-| 10″ | 3 | 1 | 9 | | | | 2 |
+| 9″ | 13 | 13 | 11 | | | | |
+| 9.5″ | 6 | 5 | 9 | | | | |
+| 10″ | 3 | 1 | 10 | | | | 2 |
 | 10.5″ | 1 | 1 | 8 | | | | |
 | 11″ | | 1 | 2 | | | | 1 |
 | 13″ | | | 1 | | | | |
 | 13.5″ | | | | | | | 1 |
 | 14″ | | | 1 | | | | |
 
-10 of 52 bootcuts are as wide at the hem as the flare median, 9.5″. 9 of 48 flares are no wider than the bootcut median, 8.5″. 4 flares are wider than any bootcut we have measured.
+10 of 52 bootcuts are as wide at the hem as the flare median, 9.5″. 9 of 51 flares are no wider than the bootcut median, 8.5″. 4 flares are wider than any bootcut we have measured.
 
 ## The hem against the thigh
 
 A bigger size tends to have a wider hem, so medians alone mix cut and size. Dividing the hem by the thigh takes the size out. On our skinny and slim pairs the hem is 58 % of the thigh; on bootcuts, 76 %; on flares, 88 % (medians).
 
-On 11 of 48 flares the hem is as wide as the thigh or wider. No bootcut hem is.
+On 11 of 51 flares the hem is as wide as the thigh or wider. No bootcut hem is.
 
 ## The hem by listed size
 
@@ -72,14 +72,14 @@ Median hem, flat, by the smallest UK size on the listing. The size is the one we
 | Straight | 6.5″ (3) | – | – |
 | Bootcut | 7.5″ (20) | 8.5″ (17) | 9.5″ (15) |
 | Bootcut flare (both words) | 9″ (8) | 9″ (13) | 9.5″ (7) |
-| Flare | 9″ (20) | 10″ (19) | 9.5″ (9) |
+| Flare | 9″ (20) | 9.8″ (22) | 9.5″ (9) |
 | Wide leg & baggy | 10″ (5) | – | – |
 
 Read down a column: flares sit wider than bootcuts in 2 of the 3 size bands with enough pairs.
 
 ## What our flare category holds
 
-Our [Women's flare jeans](https://kitanesque.co.uk/product-category/women/womens-flare-jeans/) category takes both shapes. Of the 120 measured pairs in it, 48 are called flare in the title, 42 bootcut and 28 both. The other 2 are named another shape. The title names the cut, and the hem is on every listing.
+Our [Women's flare jeans](https://kitanesque.co.uk/product-category/women/womens-flare-jeans/) category takes both shapes. Of the 123 measured pairs in it, 51 are called flare in the title, 42 bootcut and 28 both. The other 2 are named another shape. The title names the cut, and the hem is on every listing.
 
 ## In stock now, cut by cut
 
@@ -170,7 +170,7 @@ More in [Women's flare jeans](https://kitanesque.co.uk/product-category/women/wo
 
 More in [Women's flare jeans](https://kitanesque.co.uk/product-category/women/womens-flare-jeans/)
 
-### Flare: 30 in stock
+### Flare: 32 in stock
 
 - [Silver Womens Flare low 7.5”rise blue jeans W27 L30.5 UK 8-10…](https://kitanesque.co.uk/product/silver-womens-flare-low-7-5rise-blue-jeans-w27-l30-5-uk-8-10-embroidered-stitch/) — hem 8″ · thigh 10″ · listed as UK 8–10 · £29.50
 - [Kookai Womens embellished low rise 7.5” flare jeans blue 36/UK…](https://kitanesque.co.uk/product/kookai-womens-embellished-low-rise-7-5-flare-jeans-blue-36-uk-8-w29-l33-y2k/) — hem 8″ · thigh 10″ · listed as UK 8 · £38.50
@@ -184,11 +184,13 @@ More in [Women's flare jeans](https://kitanesque.co.uk/product-category/women/wo
 - [Silver Jeans Womens Low 7.5”Rise Flared Jeans W29 L29 UK 8-10…](https://kitanesque.co.uk/product/silver-jeans-womens-low-7-5rise-flared-jeans-w29-l29-uk-8-10-embroidered-s-blue/) — hem 9″ · thigh 10″ · listed as UK 8–10 · £32
 - [Anoname Womens Y2K Low 8”Rise Flare Jeans W29L33 UK10 Studded…](https://kitanesque.co.uk/product/anoname-womens-y2k-low-8rise-flare-jeans-w29l33-uk10-studded-embroidered-floral/) — hem 9″ · thigh 11″ · listed as UK 10 · £28.50
 - [Miss Sixty Y2K Ultra Low 7”Rise Flared Jeans W30 L32 UK 10 Made…](https://kitanesque.co.uk/product/miss-sixty-y2k-ultra-low-7rise-flared-jeans-w30-l32-uk-10-made-in-italy-faded-blue-stretch/) — hem 9″ · thigh 10.5″ · listed as UK 10 · £37.50
+- [L.e.i. Y2K Low 9”Rise Flare Jeans W33 L33 UK 12 Koi Fish…](https://kitanesque.co.uk/product/l-e-i-y2k-low-9rise-flare-jeans-w33-l33-uk-12-koi-fish-studded-embroidered-pocket-dark-wash/) — hem 9″ · thigh 11.5″ · listed as UK 12 · £26
 - [Calvin Klein womens mid rise 9.5” W32 L30 flare dark jeans UK…](https://kitanesque.co.uk/product/calvin-klein-womens-mid-rise-9-5-w32-l30-flare-dark-jeans-uk-12-embellished-y2k/) — hem 9.5″ · thigh 11.5″ · listed as UK 12 · £37.50
 - [Maurices Womens low rise 8.5” flare blue jeans W35 L30.5…](https://kitanesque.co.uk/product/maurices-womens-low-rise-8-5-flare-blue-jeans-w35-l30-5-embroidered-uk-16-18/) — hem 9.5″ · thigh 13″ · listed as UK 16–18 · £25
 - [Angels womens ultra low rise 7” flare jeans W33 L32 UK 12-14…](https://kitanesque.co.uk/product/angels-womens-ultra-low-rise-7-flare-jeans-w33-l32-uk-12-14-blue-embroidered/) — hem 9.5″ · thigh 11″ · listed as UK 12–14 · £32
 - [Garage Womens Y2K Ultra Low 6.5”Rise Flare Petite Jeans UK 8…](https://kitanesque.co.uk/product/garage-womens-y2k-ultra-low-6-5rise-flare-petite-jeans-uk-8-w31-l30-embroidered/) — hem 9.5″ · thigh 9.5″ · listed as UK 8 · £34
 - [Paige Womens Y2K Low 8”Rise Flared Jeans W29 L31 UK 10…](https://kitanesque.co.uk/product/paige-womens-y2k-low-8rise-flared-jeans-w29-l31-uk-10-embroidered-rhinestone/) — hem 9.5″ · thigh 10.5″ · listed as UK 10 · £32
+- [Aeropostale Y2K Low 8”Rise Flare Jeans W33 L32.5 UK 10…](https://kitanesque.co.uk/product/aeropostale-y2k-low-8rise-flare-jeans-w33-l32-5-uk-10-embroidered-pocket-rhinestone-light-wash/) — hem 9.5″ · thigh 11.5″ · listed as UK 10 · £26
 - [Amethyst Womens Flare low 8”rise blue jeans W33 L30 UK 12…](https://kitanesque.co.uk/product/amethyst-womens-flare-low-8rise-blue-jeans-w33-l30-uk-12-embroidered-rhinestone/) — hem 10″ · thigh 10.5″ · listed as UK 12 · £28.50
 - [Silver Jeans Aiko Womens Low 8”Rise Flare Jeans W33 L31.5 UK…](https://kitanesque.co.uk/product/silver-jeans-aiko-womens-low-8rise-flare-jeans-w33-l31-5-uk-12-14-thick-stitch/) — hem 10″ · thigh 11.5″ · listed as UK 12–14 · £25
 - [BKE Womens Low 7”Rise Flare Jeans W30 L30.5 UK 10-12 Y2K Flap…](https://kitanesque.co.uk/product/bke-womens-low-7rise-flare-jeans-w30-l30-5-uk-10-12-y2k-flap-contrast-stitch/) — hem 10″ · thigh 11.5″ · listed as UK 10–12 · £35
@@ -217,11 +219,11 @@ More in [Women's flare jeans](https://kitanesque.co.uk/product-category/women/wo
 
 ### What is the difference between flare and bootcut jeans?
 
-On our tape, the width at the hem. Laid flat, our 48 flares have a median hem of 9.5″ across, 19″ round. Our 52 bootcuts have a median of 8.5″, 17″ round. Against the thigh, a flare hem is 88 % of the thigh width and a bootcut hem 76 %. We call 28 pairs both, bootcut flare, and their hems sit in between, at a median of 9″.
+On our tape, the width at the hem. Laid flat, our 51 flares have a median hem of 9.5″ across, 19″ round. Our 52 bootcuts have a median of 8.5″, 17″ round. Against the thigh, a flare hem is 88 % of the thigh width and a bootcut hem 76 %. We call 28 pairs both, bootcut flare, and their hems sit in between, at a median of 9″.
 
 ### How wide is the hem on flare jeans?
 
-Laid flat, our 48 flares measure 7″ to 14″ across the hem, with a median of 9.5″. Half of them sit between 9″ and 10″. Double the flat number for the round opening: 19″ at the median. 4 flares are wider than any bootcut we have measured; 2 of them are custom pieces.
+Laid flat, our 51 flares measure 7″ to 14″ across the hem, with a median of 9.5″. Half of them sit between 9″ and 10″. Double the flat number for the round opening: 19″ at the median. 4 flares are wider than any bootcut we have measured; 2 of them are custom pieces.
 
 ### How wide is a bootcut hem?
 
@@ -229,7 +231,7 @@ Laid flat, our 52 bootcuts measure 6″ to 10.5″ across the hem, with a median
 
 ### Is bootcut the same as flare?
 
-Not quite, though they are close. On our tape, 10 of 52 bootcuts are as wide at the hem as the flare median, 9.5″. 9 of 48 flares are no wider than the bootcut median, 8.5″. No bootcut hem is as wide as its thigh; 11 flare hems are. When a pair sits in between, we often name both: 28 titles say bootcut and flare.
+Not quite, though they are close. On our tape, 10 of 52 bootcuts are as wide at the hem as the flare median, 9.5″. 9 of 51 flares are no wider than the bootcut median, 8.5″. No bootcut hem is as wide as its thigh; 11 flare hems are. When a pair sits in between, we often name both: 28 titles say bootcut and flare.
 
 ### What hem width are straight-leg jeans?
 
@@ -247,8 +249,8 @@ Lay one leg flat and measure straight across the bottom edge. That is the flat h
 
 Every pair on this page, one line each, as a plain CSV file: brand, the cut and where it was named, the shape words in the title, hem flat and round, thigh, hem against thigh, inside leg, front rise, the UK size we listed it as, women’s or men’s cut, in stock or sold, the listing date and a link. Generated from the live catalogue.
 
-[kitanesque-jeans-cuts-measurements.csv](https://kitanesque.co.uk/kitanesque-jeans-cuts-measurements.csv) · 158 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-jeans-cuts-measurements.csv](https://kitanesque.co.uk/kitanesque-jeans-cuts-measurements.csv) · 161 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [What counts as low-rise](https://kitanesque.co.uk/what-counts-as-low-rise/) · [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [Low-rise flare jeans, label by label](https://kitanesque.co.uk/vintage-low-rise-flare-jeans-labels-measured/) · [How to measure jeans](https://kitanesque.co.uk/how-to-measure-jeans-waist-rise-inseam/) · [Size guide](https://kitanesque.co.uk/size-guide/)
 
-Built from the measurements on our own listings and rebuilt as pieces come and go; denim jeans only, in stock and sold, 1 men’s pair included. Updated 2 December 2026.
+Built from the measurements on our own listings and rebuilt as pieces come and go; denim jeans only, in stock and sold, 1 men’s pair included. Updated 4 December 2026.

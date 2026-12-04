@@ -4,15 +4,15 @@ description: "RN and CA numbers on our labels checked against the US and Canadia
 canonical_url: https://kitanesque.co.uk/who-made-it-rn-ca-numbers/
 ---
 
-> Text copy of a Kitanesque page, taken on 3 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 4 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Who Made It? RN and CA Numbers on Our Labels, Checked Against the Registers
 
-We looked up the 211 RN and CA numbers printed on 151 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 3 December 2026). For 96 of them, on 71 pieces, the register names the brand on the label or the company that holds that brand's numbers: 55 different numbers from 41 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
+We looked up the 214 RN and CA numbers printed on 153 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 4 December 2026). For 97 of them, on 72 pieces, the register names the brand on the label or the company that holds that brand's numbers: 55 different numbers from 41 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
 
 An RN or CA number on a label tells you which company holds that registration. It can be the maker, the importer, the distributor or the seller, so the tables give the holder as the register names it and say nothing more about the companies.
 
-The numbers are read from our own photos of each label. Updated 3 December 2026.
+The numbers are read from our own photos of each label. Updated 4 December 2026.
 
 ## Brands whose number sits under another name
 
@@ -30,13 +30,13 @@ On these labels the register gives the number to a company whose name is not the
 
 ## Every number we listed, brand by brand
 
-55 numbers (35 RN, 20 CA) from 41 brands, on 71 pieces, in stock and sold. A piece is linked while it is in stock.
+55 numbers (35 RN, 20 CA) from 41 brands, on 72 pieces, in stock and sold. A piece is linked while it is in stock.
 
 | Brand | Number | Registered to | Register | Our pieces |
 | --- | --- | --- | --- | --- |
 | **Abercrombie & Fitch** | CA 50316 | Abercrombie & Fitch Canada Company | Competition Bureau, Canada | Abercrombie&Fitch Womens Grey Cable Knit Mini Flare Knit… |
 | **Abercrombie & Fitch** | RN 75654 | Abercrombie & Fitch | FTC, USA | Abercrombie&Fitch Womens Grey Cable Knit Mini Flare Knit… Abercrombie & Fitch Vintage 90s Cable Knit Cricket Jumper L… |
-| **Aéropostale** | CA 53201 | Aeropostale Canada Inc. | Competition Bureau, Canada | Aeropostale Womens Low Rise 6” Denim Cuff Shorts Blue W28… |
+| **Aéropostale** | CA 53201 | Aeropostale Canada Inc. | Competition Bureau, Canada | Aeropostale Womens Low Rise 6” Denim Cuff Shorts Blue W28… Aeropostale Y2K Low 8”Rise Flare Jeans W33 L32.5 UK 10… |
 | **Aéropostale** | RN 121726 | Aeropostale, Inc. | FTC, USA | Aeropostale Womens Low Rise 6” Denim Cuff Shorts Blue W28… |
 | **American Eagle** | CA 03873 | American Eagle Outfitters Canada Corporation | Competition Bureau, Canada | American Eagle womens Mid rise denim shorts studded micro… 2 sold |
 | **American Eagle** | RN 54485 | American Eagle Outfitters, Inc. | FTC, USA | American Eagle womens Mid rise denim shorts studded micro… 2 sold |
@@ -102,7 +102,7 @@ The holder of a number can be the importer or the shop that sold the garment, an
 
 ## What we left out, and why
 
-Of the 211 numbers we read, 6 returned nothing from the register, 108 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
+Of the 214 numbers we read, 6 returned nothing from the register, 110 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
 
 ## Questions about RN and CA numbers
 
@@ -152,15 +152,16 @@ On the 6 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 
 ### What if the number on a label belongs to another company?
 
-109 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
+111 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
 
 ## In stock now, with a checked number
 
-42 pieces in stock with a listed number · show ▾
+43 pieces in stock with a listed number · show ▾
 
 - [Abercrombie&Fitch Womens Grey Cable Knit Mini Flare Knit…](https://kitanesque.co.uk/product/abercrombiefitch-womens-grey-cable-knit-mini-flare-knit-dress-rabbit-uk-10-12/) · CA 50316, RN 75654 · £40.50
 - [Abercrombie & Fitch Vintage 90s Cable Knit Cricket Jumper L…](https://kitanesque.co.uk/product/abercrombie-fitch-vintage-90s-cable-knit-cricket-jumper-l-yellow-cotton-v-neck-tennis-sweater/) · RN 75654 · £48.50
 - [Aeropostale Womens Low Rise 6” Denim Cuff Shorts Blue W28…](https://kitanesque.co.uk/product/aeropostale-womens-low-rise-6-denim-cuff-shorts-blue-w28-l4-uk-6-8-y2k-stitch/) · CA 53201, RN 121726 · £19.50
+- [Aeropostale Y2K Low 8”Rise Flare Jeans W33 L32.5 UK 10…](https://kitanesque.co.uk/product/aeropostale-y2k-low-8rise-flare-jeans-w33-l32-5-uk-10-embroidered-pocket-rhinestone-light-wash/) · CA 53201 · £26
 - [American Eagle womens Mid rise denim shorts studded micro…](https://kitanesque.co.uk/product/american-eagle-womens-mid-rise-denim-shorts-studded-micro-hot-pants-w25-y2k-00s/) · CA 03873, RN 54485 · £30.50
 - [Bebe Womens Ultra Low 7” Rise Flare Jeans W27 L32 UK8 Logo…](https://kitanesque.co.uk/product/bebe-womens-ultra-low-7-rise-flare-jeans-w27-l32-uk8-logo-pocket-stitch-bootcut/) · CA 35682, RN 86017 · £34
 - [Benetton Womens Alpaca Wool Oversized Slouchy Button…](https://kitanesque.co.uk/product/benetton-womens-alpaca-wool-oversized-slouchy-button-cardigan-brown-uk8-10-s/) · RN 64961 · £25
@@ -205,6 +206,6 @@ On the 6 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 
 Every listed number, one line per piece, as a plain CSV file: brand, RN or CA, the number, the holder as the register prints it, whether the holder’s name carries the brand, the register link, in stock or sold, the date listed and a link. No prices.
 
-[kitanesque-rn-makers.csv](https://kitanesque.co.uk/kitanesque-rn-makers.csv) · 96 lines · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-rn-makers.csv](https://kitanesque.co.uk/kitanesque-rn-makers.csv) · 97 lines · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [Date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [How to tell if vintage designer clothing is real](https://kitanesque.co.uk/authentication/) · [Care labels, read](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/) · [Every guide and data page](https://kitanesque.co.uk/guides/)
