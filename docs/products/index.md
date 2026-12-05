@@ -6,9 +6,9 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 # Pieces in stock at Kitanesque
 
-405 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 4 December 2026.
+412 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 5 December 2026.
 
-## Jeans (104)
+## Jeans (105)
 
 - [9th&Main womens low-mid rise 9” flare jeans petite W27 L28 UK 8-10 dark stitch](9thmain-womens-low-mid-rise-9-flare-jeans-petite-w27-l28-uk-8-10-dark-stitch.md) - UK10 · £19.50
 - [ASOS Womens High Rise 11.5” Wide Leg Jeans W26 30 UK 8 Tan Brown Baggy denim](asos-womens-high-rise-11-5-wide-leg-jeans-w26-30-uk-8-tan-brown-baggy-denim.md) - UK8 · £19.50
@@ -54,6 +54,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Kookai Womens embellished low rise 7.5” flare jeans blue 36/UK 8 W29 L33 Y2K](kookai-womens-embellished-low-rise-7-5-flare-jeans-blue-36-uk-8-w29-l33-y2k.md) - UK8 · £38.50
 - [Kut from the Kloth Womens Y2K Mid 10”Rise Bootcut Jeans W36 L33.5 UK 16-18](kut-from-the-kloth-womens-y2k-mid-10rise-bootcut-jeans-w36-l33-5-uk-16-18.md) - UK16 · £24
 - [L.A. Idol womens bootcut jeans Low rise 9.5” W37 L30.5 UK 18-20 embellished y2k](l-a-idol-womens-bootcut-jeans-low-rise-9-5-w37-l30-5-uk-18-20-embellished-y2k.md) - UK18 · £40.50
+- [L.e.i. Y2K Low 8”Rise Flare Jeans W28 L34 UK 10 Tall Embroidered Light Acid Wash Hiphugger](l-e-i-y2k-low-8rise-flare-jeans-w28-l34-uk-10-tall-embroidered-light-acid-wash-hiphugger.md) - UK10 · £23
 - [L.e.i. Y2K Low 9”Rise Flare Jeans W33 L33 UK 12 Koi Fish Studded Embroidered Pocket Dark Wash](l-e-i-y2k-low-9rise-flare-jeans-w33-l33-uk-12-koi-fish-studded-embroidered-pocket-dark-wash.md) - UK12 · £26
 - [L.e.i. womens low rise 9” petite flare blue jeans UK 16-18 W36 L26.5 embroidered](l-e-i-womens-low-rise-9-petite-flare-blue-jeans-uk-16-18-w36-l26-5-embroidered.md) - UK16 · £21.50
 - [Levi's '94 Baggy Ultra Wide Leg Jeans W29 L32 UK 6/8 Washed Black Faded Skater High 10.5”Rise](levis-94-baggy-ultra-wide-leg-jeans-w29-l32-uk-6-8-washed-black-faded-skater-high-10-5rise.md) - UK6 · £21.50
@@ -154,6 +155,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 - [Abercrombie & Fitch Vintage 90s Cable Knit Cricket Jumper L Yellow Cotton V Neck Tennis Sweater](abercrombie-fitch-vintage-90s-cable-knit-cricket-jumper-l-yellow-cotton-v-neck-tennis-sweater.md) - L · £48.50
 - [Absolut 100% Cashmere Womens blush pink embroidered rainbow fitted jumper UK 4-6-8](absolut-100-cashmere-womens-blush-pink-embroidered-rainbow-fitted-jumper-uk-6-8.md) - UK4 · £67.50
+- [Autograph Merino Wool Blend V-Neck Slouchy Jumper Men's M Charcoal Grey Fine Knit](autograph-merino-wool-blend-v-neck-slouchy-jumper-mens-m-charcoal-grey-fine-knit.md) - M · £13.50
 - [Barrie Scotland Womens 100% New Wool Hot Pink V-Neck Jumper UK 8-10 Luxury Knit](barrie-scotland-womens-100-new-wool-hot-pink-v-neck-jumper-uk-8-10-luxury-knit.md) - UK10 · £67.50
 - [Billionaire mens red lion embroidered crewneck wool blend jumper oversized 3XL](billionaire-mens-red-lion-embroidered-crewneck-wool-blend-jumper-oversized-3xl.md) - XXXL · £31.50
 - [Brora Womens Custom 100% Cashmere V Neck Jumper Tartan Flower Stitched UK16-18](brora-womens-custom-100-cashmere-v-neck-jumper-tartan-flower-stitched-uk16-18.md) - UK16 · £145
@@ -168,7 +170,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Hand Knit Vintage Pure Virgin Wool Baby Jumper UK 6-8 Multicoloured Space Dye Stretchy Crew Neck](hand-knit-vintage-pure-virgin-wool-baby-jumper-uk-6-8-multicoloured-space-dye-stretchy-crew-neck.md) - UK6 · £25
 - [Heyton Womens Pure 100% Merino Wool Striped Crewneck Fitted Jumper UK 8–10](heyton-womens-pure-100-merino-wool-striped-crewneck-fitted-jumper-uk-8-10.md) - UK8 · £22.50
 - [John Lewis Womens 100% Cashmere Jumper UK 8-10 Pink Colour Stripe Crew Neck](john-lewis-womens-100-cashmere-jumper-uk-8-10-pink-colour-stripe-crew-neck.md) - UK10 · £34
-- [John Lewis Womens 100% Cashmere Lilac Pink V-Neck Jumper Sweater UK 8-10 Luxury](john-lewis-womens-100-cashmere-lilac-pink-v-neck-jumper-sweater-uk-8-10-luxury.md) - UK10 · £31.50
 - [Lord&Taylor Womens 100% cashmere Pink Cable Knit Fitted Crewneck Jumper UK 8-10](lordtaylor-womens-100-cashmere-pink-cable-knit-fitted-crewneck-jumper-uk-8-10.md) - UK10 · £40.50
 - [M&S Womens 100% Cashmere Fuchsia Boat neck Back Zip Jumper UK 14-16 Luxury Knit](ms-womens-100-cashmere-fuchsia-boat-neck-back-zip-jumper-uk-14-16-luxury-knit.md) - UK14 · £34
 - [N.Peal custom womens 100% cashmere V-neck jumper metal chain eyelet grey UK 8-12](n-peal-custom-womens-100-cashmere-v-neck-jumper-metal-chain-eyelet-grey-uk-8-12.md) - UK12 · £135
@@ -217,6 +218,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 ## Coats (24)
 
+- [70s Toscana Chunky Sheepskin Shearling Penny Lane Coat UK 14 Double Breasted Suede Tan Jacket](70s-toscana-chunky-sheepskin-shearling-penny-lane-coat-uk-14-double-breasted-suede-tan-jacket.md) - UK14 · £99
 - [Allander House of Fraser Men’s brown suede shearling sheepskin coat M 90s afghan](allander-house-of-fraser-mens-brown-suede-shearling-sheepskin-coat-m-90s-afghan.md) - M · £49.50
 - [Aviator men's real sheepskin coat brown chunky suede leather jacket UK 12-14/M](aviator-mens-real-sheepskin-coat-brown-chunky-suede-leather-jacket-uk-12-14-m.md) - UK12 · £63
 - [Bench Y2K Chunky Knit Long Fit&Flare Cardigan Coat UK 8-10 Faux Fur Collar 100% Wool Belted Coatigan](bench-y2k-chunky-knit-long-fitflare-cardigan-coat-uk-8-10-faux-fur-collar-100-wool-belted-coatigan.md) - UK10 · £32
@@ -237,7 +239,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Thomas Jeans Womens Blue Denim Belted Midi Button Trench Coat belt UK 10-12](thomas-jeans-womens-blue-denim-belted-midi-button-trench-coat-belt-uk-10-12.md) - UK10 · £25
 - [Vintage 70s Chunky Shearling Toscana Sheepskin Penny Lane Long Fit& Flare Coat UK 10 Maxi Beige Grey](vintage-70s-chunky-shearling-toscana-sheepskin-penny-lane-long-fit-flare-coat-uk-10-maxi-beige-grey.md) - UK10 · £148.50
 - [Vintage 70s Chunky Sheepskin Shearling Penny Lane Coat Fitted Jacket UK 8-10 Brown Suede Afghan](vintage-70s-chunky-sheepskin-shearling-penny-lane-coat-fitted-jacket-uk-8-10-brown-suede-afghan.md) - UK10 · £77
-- [Vintage 70s Genuine Sheepskin Shearling Toscana Long Coat Fur Collar UK 12 Brown Suede Boho](vintage-70s-genuine-sheepskin-shearling-toscana-long-coat-fur-collar-uk-12-brown-suede-boho-2.md) - UK12 · £99
 - [Vintage Y2K Faux Suede Shaggy Fur Afghan Penny Lane Long Coat UK 12 Floral Cut Boho Beige](vintage-y2k-faux-suede-shaggy-fur-afghan-penny-lane-long-coat-uk-12-floral-cut-boho-beige.md) - UK12 · £57.50
 - [Womens Brown Merino Wool Knit Fitted Coat Fur Penny Lane Afghan Cardigan UK 8-10](womens-brown-merino-wool-knit-fitted-coat-fur-penny-lane-afghan-cardigan-uk-8-10.md) - UK10 · £67.50
 - [Xanaka Womens Y2K grey faux fur shearling coat UK 8-10 fitted Penny Lane Afghan](xanaka-womens-y2k-grey-faux-fur-shearling-coat-uk-8-10-fitted-penny-lane-afghan.md) - UK10 · £31.50
@@ -317,6 +318,29 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Vigoss Womens Low rise 8” micro jeans Embellished Rhinestone Shorts UK10/S W31](vigoss-womens-low-rise-8-micro-jeans-embellished-rhinestone-shorts-uk10-s-w31.md) - UK10 · £36
 - [Womens Linen Waistcoat & Shorts Co-Ord Set Beige UK8-10 holiday safari outfit](womens-linen-waistcoat-shorts-co-ord-set-beige-uk8-10-holiday-safari-outfit.md) - UK10 · £27
 
+## Cardigans (20)
+
+- [Anna Pure 100% New Wool Floral Embroidered Fair Isle Button Cardigan UK10-12 Crewneck Knit](anna-pure-100-new-wool-floral-embroidered-fair-isle-button-cardigan-uk10-12-crewneck-knit.md) - UK10 · £40.50
+- [Autograph 100% Cashmere Crew Neck Cardigan UK 6-8 Camel Beige Fitted Button Up Minimalist](autograph-100-cashmere-crew-neck-cardigan-uk-6-8-camel-beige-fitted-button-up-minimalist.md) - UK6 · £21.50
+- [Benetton Womens Alpaca Wool Oversized Slouchy Button Cardigan Brown UK8–10/S](benetton-womens-alpaca-wool-oversized-slouchy-button-cardigan-brown-uk8-10-s.md) - UK8 · £25
+- [Carlo Colucci Womens Merino Wool Wrap Chunky Fitted Cardigan Grey UK 8–10 Knit](carlo-colucci-womens-merino-wool-wrap-chunky-fitted-cardigan-grey-uk-8-10-knit.md) - UK8 · £63
+- [Compagnie de la Maille Black Ribbed Knit Collared Button Cardigan UK 8 Wool Blend Y2K Fitted Italy](compagnie-de-la-maille-black-ribbed-knit-collared-button-cardigan-uk-8-wool-blend-y2k-fitted-italy.md) - UK8 · £27
+- [Cotton Traders Ribbed Knit Cardigan UK 12 Blue V Neck Button Up 100% Cotton Chunky Slouchy Rib](cotton-traders-ribbed-knit-cardigan-uk-12-blue-v-neck-button-up-100-cotton-chunky-slouchy-rib.md) - UK12 · £10.50
+- [Equipment Femme womens 100% Cashmere Grey Oversized Button V-Neck Cardigan UK12](equipment-femme-womens-100-cashmere-grey-oversized-button-v-neck-cardigan-uk12.md) - UK12 · £121.50
+- [Escada Heavy embellished Hand Beaded Button Cardigan UK 10-12 Turquoise Wool Floral Vintage knit](escada-heavy-embellished-hand-beaded-button-cardigan-uk-10-12-turquoise-wool-floral-vintage-knit.md) - UK10 · £76.50
+- [Jack & Jones Mens Black Ribbed Zip Chunky Cardigan High Neck Jumper M Casual](jack-jones-mens-black-ribbed-zip-chunky-cardigan-high-neck-jumper-m-casual.md) - M · £18
+- [Jaeger Pure 100% Cashmere Grey Draped Open Front Relaxed Shawl Collar Cardigan UK 10–12](jaeger-womens-100-cashmere-grey-ribbed-tie-front-open-front-cardigan-uk12-14-m.md) - UK10 · £45
+- [Jette Joop Womens Pink 100% cashmere embellished rhinestone cardigan UK 10-12](jette-joop-womens-pink-100-cashmere-embellished-rhinestone-cardigan-uk-10-12.md) - UK10 · £33
+- [Jumper 1234 Womens 100% Cashmere Cardigan UK 8 Green Custom Flower Stitch Boho](jumper-1234-womens-100-cashmere-cardigan-uk-8-green-custom-flower-stitch-boho.md) - UK8 · £90
+- [M&S Collection Navy Speckled Chunky Rib Knit Cardigan XS UK 6-8 V Neck Longline Pockets](ms-collection-navy-speckled-chunky-rib-knit-cardigan-xs-uk-6-8-v-neck-longline-pockets.md) - UK6 · £10.50
+- [Marks & Spencer Y2K Black Pointelle Cotton Button Cardigan UK 12 3/4 Sleeve Empire Waist Knit Top](marks-spencer-y2k-black-pointelle-cotton-button-cardigan-uk-12-3-4-sleeve-empire-waist-knit-top.md) - UK12 · £10.50
+- [Miss Foxy Vintage Red Floral Fair Isle Button Cardigan Folk Chunky Knit UK 8–10](miss-foxy-vintage-red-floral-fair-isle-button-cardigan-folk-chunky-knit-uk-8-10.md) - UK8 · £22.50
+- [Repeat Womens 100% Cashmere grey longline fitted button cardigan UK 8-10 v-neck](repeat-womens-100-cashmere-grey-longline-fitted-button-cardigan-uk-8-10-v-neck.md) - UK10 · £112.50
+- [Seasalt Cornwall Button Cardigan UK 16 Lavender Purple Wool Blend Cropped Crewneck Knit Jumper](seasalt-cornwall-button-cardigan-uk-16-lavender-purple-wool-blend-cropped-crewneck-knit-jumper.md) - UK16 · £30.50
+- [Theory Y2K Pure Soft 100% Alpaca Wrap V-neck Belted Cardigan UK 8-10 Dye Rust Beige Striped Knit](theory-y2k-pure-soft-100-alpaca-wrap-v-neck-belted-cardigan-uk-8-10-dye-rust-beige-striped-knit.md) - UK10 · £58.50
+- [Tianyuboge womens 100% Cashmere Baby Blue Button Fitted Crewneck Cardigan UK 6-8](tianyuboge-womens-100-cashmere-baby-blue-button-fitted-crewneck-cardigan-uk-6-8.md) - UK6 · £31.50
+- [Vintage Womens Pure 100% Cashmere Beige Velvet Button Cardigan UK10-12 Beaded](vintage-womens-pure-100-cashmere-beige-velvet-button-cardigan-uk10-12-beaded.md) - UK10 · £58.50
+
 ## Skirts (20)
 
 - [Acne Studios Pacific Mix dark navy mini skirt S W26 Panelled Runway Preppy Sculptural party layer](acne-studios-pacific-mix-dark-navy-mini-skirt-s-w26-panelled-runway-preppy-sculptural-party-layer.md) - S · £130.50
@@ -340,28 +364,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Vintage Wallis Womens Floral Full Midi Pleated Skirt UK8/S W26 100% Viscose](vintage-wallis-womens-floral-full-midi-pleated-skirt-uk8-s-w26-100-viscose.md) - UK8 · £22.50
 - [Zoe Womens Low Rise Embellished Denim Mini Skirt UK 8-10 W30 Beaded Sequin Raw](zoe-womens-low-rise-embellished-denim-mini-skirt-uk-8-10-w30-beaded-sequin-raw.md) - UK10 · £18
 
-## Cardigans (18)
-
-- [Anna Pure 100% New Wool Floral Embroidered Fair Isle Button Cardigan UK10-12 Crewneck Knit](anna-pure-100-new-wool-floral-embroidered-fair-isle-button-cardigan-uk10-12-crewneck-knit.md) - UK10 · £40.50
-- [Autograph 100% Cashmere Crew Neck Cardigan UK 6-8 Camel Beige Fitted Button Up Minimalist](autograph-100-cashmere-crew-neck-cardigan-uk-6-8-camel-beige-fitted-button-up-minimalist.md) - UK6 · £21.50
-- [Benetton Womens Alpaca Wool Oversized Slouchy Button Cardigan Brown UK8–10/S](benetton-womens-alpaca-wool-oversized-slouchy-button-cardigan-brown-uk8-10-s.md) - UK8 · £25
-- [Carlo Colucci Womens Merino Wool Wrap Chunky Fitted Cardigan Grey UK 8–10 Knit](carlo-colucci-womens-merino-wool-wrap-chunky-fitted-cardigan-grey-uk-8-10-knit.md) - UK8 · £63
-- [Compagnie de la Maille Black Ribbed Knit Collared Button Cardigan UK 8 Wool Blend Y2K Fitted Italy](compagnie-de-la-maille-black-ribbed-knit-collared-button-cardigan-uk-8-wool-blend-y2k-fitted-italy.md) - UK8 · £27
-- [Equipment Femme womens 100% Cashmere Grey Oversized Button V-Neck Cardigan UK12](equipment-femme-womens-100-cashmere-grey-oversized-button-v-neck-cardigan-uk12.md) - UK12 · £121.50
-- [Escada Heavy embellished Hand Beaded Button Cardigan UK 10-12 Turquoise Wool Floral Vintage knit](escada-heavy-embellished-hand-beaded-button-cardigan-uk-10-12-turquoise-wool-floral-vintage-knit.md) - UK10 · £76.50
-- [Jack & Jones Mens Black Ribbed Zip Chunky Cardigan High Neck Jumper M Casual](jack-jones-mens-black-ribbed-zip-chunky-cardigan-high-neck-jumper-m-casual.md) - M · £18
-- [Jaeger Pure 100% Cashmere Grey Draped Open Front Relaxed Shawl Collar Cardigan UK 10–12](jaeger-womens-100-cashmere-grey-ribbed-tie-front-open-front-cardigan-uk12-14-m.md) - UK10 · £45
-- [Jette Joop Womens Pink 100% cashmere embellished rhinestone cardigan UK 10-12](jette-joop-womens-pink-100-cashmere-embellished-rhinestone-cardigan-uk-10-12.md) - UK10 · £33
-- [Jumper 1234 Womens 100% Cashmere Cardigan UK 8 Green Custom Flower Stitch Boho](jumper-1234-womens-100-cashmere-cardigan-uk-8-green-custom-flower-stitch-boho.md) - UK8 · £90
-- [M&S Collection Navy Speckled Chunky Rib Knit Cardigan XS UK 6-8 V Neck Longline Pockets](ms-collection-navy-speckled-chunky-rib-knit-cardigan-xs-uk-6-8-v-neck-longline-pockets.md) - UK6 · £10.50
-- [Miss Foxy Vintage Red Floral Fair Isle Button Cardigan Folk Chunky Knit UK 8–10](miss-foxy-vintage-red-floral-fair-isle-button-cardigan-folk-chunky-knit-uk-8-10.md) - UK8 · £22.50
-- [Repeat Womens 100% Cashmere grey longline fitted button cardigan UK 8-10 v-neck](repeat-womens-100-cashmere-grey-longline-fitted-button-cardigan-uk-8-10-v-neck.md) - UK10 · £112.50
-- [Seasalt Cornwall Button Cardigan UK 16 Lavender Purple Wool Blend Cropped Crewneck Knit Jumper](seasalt-cornwall-button-cardigan-uk-16-lavender-purple-wool-blend-cropped-crewneck-knit-jumper.md) - UK16 · £30.50
-- [Theory Y2K Pure Soft 100% Alpaca Wrap V-neck Belted Cardigan UK 8-10 Dye Rust Beige Striped Knit](theory-y2k-pure-soft-100-alpaca-wrap-v-neck-belted-cardigan-uk-8-10-dye-rust-beige-striped-knit.md) - UK10 · £58.50
-- [Tianyuboge womens 100% Cashmere Baby Blue Button Fitted Crewneck Cardigan UK 6-8](tianyuboge-womens-100-cashmere-baby-blue-button-fitted-crewneck-cardigan-uk-6-8.md) - UK6 · £31.50
-- [Vintage Womens Pure 100% Cashmere Beige Velvet Button Cardigan UK10-12 Beaded](vintage-womens-pure-100-cashmere-beige-velvet-button-cardigan-uk10-12-beaded.md) - UK10 · £58.50
-
-## Accessories (15)
+## Accessories (16)
 
 - [Art Print Scarf Floral Still Life Oil Painting Mustard Purple Red Fringed Oversized Shawl Wrap](art-print-scarf-floral-still-life-oil-painting-mustard-purple-red-fringed-oversized-shawl-wrap.md) - £13.50
 - [Balmain Paris mens 90s vintage 100% silk geometric patterned tie black grey](balmain-paris-mens-90s-vintage-100-silk-geometric-patterned-tie-black-grey.md) - £16
@@ -373,6 +376,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Land Rover 100% Scottish Cashmere Scarf Blue Navy Check Fringed Unisex Wrap](land-rover-100-scottish-cashmere-scarf-blue-navy-check-fringed-unisex-wrap.md) - £31.50
 - [Odeon 100% Pure Cashmere Striped Scarf Fringed Multicolour Knit Unisex Neutral Winter Vintage](odeon-100-pure-cashmere-striped-scarf-fringed-multicolour-knit-unisex-neutral-winter-vintage.md) - £31.50
 - [Ostinelli Seta Italian Reversible Jacquard Scarf Shawl Wool Wrap Navy Burgundy Geometric Fringed](ostinelli-seta-italian-reversible-jacquard-scarf-shawl-wool-wrap-navy-burgundy-geometric-fringed.md) - £31.50
+- [Patra 100% Lambswool Beanie Hat Purple Textured Knit Ribbed Turn Up Cuff Winter Hat One Size](patra-100-lambswool-beanie-hat-purple-textured-knit-ribbed-turn-up-cuff-winter-hat-one-size.md) - £10.50
 - [Paul Smith Striped 100% Virgin Wool Scarf Unisex Pink Red Burgundy Fringed Knit Signature Logo Wrap](paul-smith-striped-100-virgin-wool-scarf-unisex-pink-red-burgundy-fringed-knit-signature-logo-wrap.md) - £31.50
 - [Vintage 90s Brown Women’s Lambskin Leather Gloves Size 8 Soft Grain Minimalist](vintage-90s-brown-womens-lambskin-leather-gloves-size-8-soft-grain-minimalist.md) - 8 · £19.50
 - [Vintage Scottish Pure 100% cashmere tartan fringe scarf blue plaid unisex luxury](vintage-scottish-pure-100-cashmere-tartan-fringe-scarf-blue-plaid-unisex-luxury.md) - £45
@@ -413,6 +417,21 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Ventiuno Mens Italian Vintage Brown Leather Jacket 3XL Oversized Button Blazer](ventiuno-mens-italian-vintage-brown-leather-jacket-3xl-oversized-button-blazer.md) - XXXL · £40.50
 - [Votre Nom Vintage Wool Button Blazer UK 12-14 Grey Check Leather Collar Tailored Fitted Jacket](votre-nom-womens-grey-prince-of-wales-wool-fitted-button-blazer-uk-10-12.md) - UK10 · £22.50
 
+## Bags (12)
+
+- [Alexander McQueen Flapper Novak Leather Shoulder large Handbag Black Gold 2008](alexander-mcqueen-flapper-novak-leather-shoulder-large-handbag-black-gold-2008.md) - £252
+- [Coach Hadley Exotic Python Leather Tote Duffle Extra Large Shoulder Bag Beige](coach-hadley-exotic-python-leather-tote-duffle-extra-large-shoulder-bag-beige.md) - £76.50
+- [Coach Legacy Mini Hamptons Market Tote 9846 tan leather bag Satchel Bag Purse](coach-legacy-mini-hamptons-market-tote-9846-tan-leather-bag-satchel-bag-purse.md) - £72
+- [Coach Madison 17016 Ivory Leather Drawstring Shoulder Hobo Bag Slouchy Logo](coach-madison-17016-ivory-leather-drawstring-shoulder-hobo-bag-slouchy-logo.md) - £121.50
+- [Coach Metro Horse & Carriage Large Tote Bag Beige Crossgrain Leather Shopper](coach-metro-horse-carriage-large-tote-bag-beige-crossgrain-leather-shopper.md) - £67.50
+- [Coach Vintage 1998 Tribeca Shopper Tote J8E-9098 Brown Leather Shoulder Bag 90s Y2K](coach-vintage-1998-tribeca-shopper-tote-j8e-9098-brown-leather-shoulder-bag-90s-y2k.md) - £70
+- [Coach Vintage 2001 Canvas Chunky Buckle Leather Saddle Flap Messenger Crossbody Bag Cream](coach-vintage-2001-canvas-chunky-buckle-leather-saddle-flap-messenger-crossbody-bag-cream.md) - £94.50
+- [Coach Voyager Signature Jacquard Large Tote Khaki Tan Leather Monogram Y2K Shoulder Bag Shopper](coach-voyager-signature-jacquard-large-tote-khaki-tan-leather-monogram-y2k-shoulder-bag-shopper.md) - £61
+- [Custom Suede leather Utility Belt Festival Pocket Waist Bag Burning Man W27-31 UK8-10 Biker](custom-womens-suede-leather-utility-belt-festival-pocket-waist-bag-adjustable.md) - UK10 · £75
+- [Moyna vintage silver beaded evening clutch bag hand embellished occasion purse](moyna-vintage-silver-beaded-evening-clutch-bag-hand-embellished-occasion-purse.md) - £40.50
+- [Vintage 90s Furla Y2K Brown Pebbled Leather Slouchy Hobo Shoulder Bag O-Ring](vintage-90s-furla-y2k-brown-pebbled-leather-slouchy-hobo-shoulder-bag-o-ring.md) - £130.50
+- [Vivienne Westwood Jasmin Dusty Pink Pebble Leather Orb Handbag Shoulder Bag](vivienne-westwood-jasmin-dusty-pink-pebble-leather-orb-handbag-shoulder-bag.md) - £292.50
+
 ## Trousers (12)
 
 - [Agenda Taupe Leather Trousers High 13”rise W41 L30.5 UK 20-22 Straight Bootcut Plus Size Vintage](agenda-taupe-leather-trousers-high-13rise-w41-l30-5-uk-20-22-straight-bootcut-plus-size-vintage.md) - UK20 · £21.50
@@ -428,25 +447,13 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Savida Blush Pink High Rise 12” Wide Leg Tailored Trousers UK 10 W30 L29 Soft girl Y2K](savida-blush-pink-high-rise-12-wide-leg-tailored-trousers-uk-10-w30-l29-soft-girl-y2k.md) - UK10 · £16
 - [Sutton Studio Womens Gold Leather Trousers W31 L31 UK 14 High 11.5”Rise Straight](sutton-studio-womens-gold-leather-trousers-w31-l31-uk-14-high-11-5rise-straight.md) - UK14 · £41
 
-## Bags (11)
-
-- [Alexander McQueen Flapper Novak Leather Shoulder large Handbag Black Gold 2008](alexander-mcqueen-flapper-novak-leather-shoulder-large-handbag-black-gold-2008.md) - £252
-- [Coach Hadley Exotic Python Leather Tote Duffle Extra Large Shoulder Bag Beige](coach-hadley-exotic-python-leather-tote-duffle-extra-large-shoulder-bag-beige.md) - £76.50
-- [Coach Legacy Mini Hamptons Market Tote 9846 tan leather bag Satchel Bag Purse](coach-legacy-mini-hamptons-market-tote-9846-tan-leather-bag-satchel-bag-purse.md) - £72
-- [Coach Madison 17016 Ivory Leather Drawstring Shoulder Hobo Bag Slouchy Logo](coach-madison-17016-ivory-leather-drawstring-shoulder-hobo-bag-slouchy-logo.md) - £121.50
-- [Coach Metro Horse & Carriage Large Tote Bag Beige Crossgrain Leather Shopper](coach-metro-horse-carriage-large-tote-bag-beige-crossgrain-leather-shopper.md) - £67.50
-- [Coach Vintage 1998 Tribeca Shopper Tote J8E-9098 Brown Leather Shoulder Bag 90s Y2K](coach-vintage-1998-tribeca-shopper-tote-j8e-9098-brown-leather-shoulder-bag-90s-y2k.md) - £70
-- [Coach Vintage 2001 Canvas Chunky Buckle Leather Saddle Flap Messenger Crossbody Bag Cream](coach-vintage-2001-canvas-chunky-buckle-leather-saddle-flap-messenger-crossbody-bag-cream.md) - £94.50
-- [Custom Suede leather Utility Belt Festival Pocket Waist Bag Burning Man W27-31 UK8-10 Biker](custom-womens-suede-leather-utility-belt-festival-pocket-waist-bag-adjustable.md) - UK10 · £75
-- [Moyna vintage silver beaded evening clutch bag hand embellished occasion purse](moyna-vintage-silver-beaded-evening-clutch-bag-hand-embellished-occasion-purse.md) - £40.50
-- [Vintage 90s Furla Y2K Brown Pebbled Leather Slouchy Hobo Shoulder Bag O-Ring](vintage-90s-furla-y2k-brown-pebbled-leather-slouchy-hobo-shoulder-bag-o-ring.md) - £130.50
-- [Vivienne Westwood Jasmin Dusty Pink Pebble Leather Orb Handbag Shoulder Bag](vivienne-westwood-jasmin-dusty-pink-pebble-leather-orb-handbag-shoulder-bag.md) - £292.50
-
-## Boots & shoes (8)
+## Boots & shoes (10)
 
 - [Anna De Valle Black Fitted Leather Knee High Riding Boots UK 6 EU 39 Stretch Studded Flat Equestrian](anna-de-valle-black-fitted-leather-knee-high-riding-boots-uk-6-eu-39-stretch-studded-flat-equestrian.md) - UK6 · £40.50
 - [Black Leather Slouch Mid Calf Boots UK 6 Goodyear Welt Block Heel Western Biker Boho Grunge](black-leather-slouch-mid-calf-boots-uk-6-goodyear-welt-block-heel-western-biker-boho-grunge.md) - UK6 · £40.50
 - [Bronx Womens Shearling Suede Knee High Boots UK 5 Fold Down Buckle Heeled Biker](bronx-womens-shearling-suede-knee-high-boots-uk-5-fold-down-buckle-heeled-biker.md) - UK5 · £34
+- [Converse Chuck Taylor Lugged 2.0 Counter Climate Hi UK 5 Pink Leather Waterproof Platform Boots](converse-chuck-taylor-lugged-2-0-counter-climate-hi-uk-5-pink-leather-waterproof-platform-boots.md) - UK5 · £30.50
+- [Dolce & Gabbana SS16 Sicilian Lemon Carretto Brocade Platform Wedge Sandals EU37 UK4 Italia is Love](dolce-gabbana-ss16-sicilian-lemon-carretto-brocade-platform-wedge-sandals-eu37-uk4-italia-is-love.md) - UK4 · £126
 - [Fly London Womens Brown Suede Slouch Knee High Boots EU40/UK7 Chunky Block Heel](fly-london-womens-brown-suede-slouch-knee-high-boots-eu40-uk7-chunky-block-heel.md) - UK7 · £67.50
 - [Hush Puppies Black Leather Knee High Riding Boots UK 4 EU 37 Buckle Strap Biker Block Heel Zip](hush-puppies-black-leather-knee-high-riding-boots-uk-4-eu-37-buckle-strap-biker-block-heel-zip.md) - UK4 · £39.50
 - [Kammi Black Leather Knee High Biker Slouch Boots EU 40 UK 7 Buckle Engine Riding Boots Y2K Grunge](kammi-black-leather-knee-high-biker-slouch-boots-eu-40-uk-7-buckle-engine-riding-boots-y2k-grunge.md) - UK7 · £40.50

@@ -4,7 +4,7 @@ description: "What 90s and Y2K clothes were made of and where, from the fibre an
 canonical_url: https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/
 ---
 
-> Text copy of a Kitanesque page, taken on 4 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/90s-vs-y2k-clothing-labels/](https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 5 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/90s-vs-y2k-clothing-labels/](https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Were 90s Clothes Made Of? 90s and Y2K Labels Compared
 
@@ -134,4 +134,4 @@ Every piece on this page, one line each: the decade we list it under, brand, jea
 
 **Related:** [How to date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [Is it real cashmere?](https://kitanesque.co.uk/is-it-real-cashmere/) · [Is it real silk?](https://kitanesque.co.uk/is-it-real-silk/) · [What vintage care labels say](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/) · [90s clothing in stock](https://kitanesque.co.uk/product-category/vintage/90s/) · [Y2K clothing in stock](https://kitanesque.co.uk/product-category/vintage/y2k/) · [Every guide and data page](https://kitanesque.co.uk/guides/)
 
-Rebuilt from our own label readings as pieces come and go. Updated 4 December 2026.
+Rebuilt from our own label readings as pieces come and go. Updated 5 December 2026.
