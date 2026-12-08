@@ -4,21 +4,21 @@ description: "What L30, L32 and L34 mean: the inside leg measured on our jeans."
 canonical_url: https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 6 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 7 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Do L30, L32 and L34 Mean on Jeans? Inseam Measured
 
-L30, L32 and L34 mean a 30″, 32″ or 34″ inside leg, from the crotch seam to the hem; on the 168 pairs of jeans we have measured flat, the median is 30.5″. Of those, 51 (30 %) reach 32″ or more.
+L30, L32 and L34 mean a 30″, 32″ or 34″ inside leg, from the crotch seam to the hem; on the 169 pairs of jeans we have measured flat, the median is 30.5″. Of those, 51 (30 %) reach 32″ or more.
 
 The shortest pair measures 25.5″ in the leg, the longest 35″.
 
 Some UK shops name the lengths too. At [New Look](https://help-uk.newlook.com/hc/en-gb/articles/4407686298513-Women-s-leg-lengths), L28 is Petite, L30 Short, L32 Regular, L34 Long and L36 Tall. Those are body measurements; New Look says the garment lengths vary with the style.
 
-On our listings the L in the title is, as a rule, our tape: on 140 of the 156 pairs with an L in the title, it is the inside leg we measured, half inches included.
+On our listings the L in the title is, as a rule, our tape: on 141 of the 157 pairs with an L in the title, it is the inside leg we measured, half inches included.
 
-Jeans only: denim legs, in stock and sold. Trousers have a small table of their own; shorts are left out. 166 of the 168 are cut for women.
+Jeans only: denim legs, in stock and sold. Trousers have a small table of their own; shorts are left out. 167 of the 169 are cut for women.
 
-## Where the 168 pairs sit
+## Where the 169 pairs sit
 
 Pairs per inch of inside leg, in stock and sold. The 30″ bar counts 30″ and 30.5″.
 
@@ -30,7 +30,7 @@ Pairs per inch of inside leg, in stock and sold. The 30″ bar counts 30″ and 
 
 28″: 13
 
-29″: 21
+29″: 22
 
 30″: 45
 
@@ -44,7 +44,7 @@ Pairs per inch of inside leg, in stock and sold. The 30″ bar counts 30″ and 
 
 35″: 2
 
-Petite under 29″: 23 · Short 29–30½″: 66 · Regular 31–32½″: 55 · Long 33–34½″: 22 · Tall 35″ and over: 2
+Petite under 29″: 23 · Short 29–30½″: 67 · Regular 31–32½″: 55 · Long 33–34½″: 22 · Tall 35″ and over: 2
 
 ## Short, regular or long?
 
@@ -53,7 +53,7 @@ Our bands take [New Look](https://help-uk.newlook.com/hc/en-gb/articles/44076862
 | Length | New Look’s leg | Our tape | Pairs | Share | In stock |
 | --- | --- | --- | --- | --- | --- |
 | Petite | 28″ (L28) | under 29″ | 23 | 14 % | 13 |
-| Short | 30″ (L30) | 29–30½″ | 66 | 39 % | 43 |
+| Short | 30″ (L30) | 29–30½″ | 67 | 40 % | 44 |
 | Regular | 32″ (L32) | 31–32½″ | 55 | 33 % | 35 |
 | Long | 34″ (L34) | 33–34½″ | 22 | 13 % | 13 |
 | Tall | 36″ (L36) | 35″ and over | 2 | 1 % | 1 |
@@ -110,8 +110,8 @@ The size is the one on each listing. A pair listed as UK 8–10 counts under bot
 | UK 4 | 6 | 25.5″ | 26.5″ | 31″ |
 | UK 6 | 13 | 25.5″ | 29″ | 33″ |
 | UK 8 | 69 | 25.5″ | 30.5″ | 34.5″ |
-| UK 10 | 50 | 27″ | 30.75″ | 35″ |
-| UK 12 | 33 | 28″ | 30″ | 35″ |
+| UK 10 | 51 | 27″ | 30.5″ | 35″ |
+| UK 12 | 34 | 28″ | 30″ | 35″ |
 | UK 14 | 34 | 28″ | 30.75″ | 34″ |
 | UK 16 | 22 | 26.5″ | 31.25″ | 34″ |
 | UK 18 | 11 | 26.5″ | 31″ | 34″ |
@@ -133,7 +133,7 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 | ASOS | 3 | 28.5″ | 30″ | 30.5″ | 1 | 2 |
 | Cato | 3 | 30″ | 32″ | 32.5″ | 0 | 3 |
 
-“Hems altered” counts the listings that say so: 26 of the 168 pairs on this page.
+“Hems altered” counts the listings that say so: 27 of the 169 pairs on this page.
 
 ## Trousers, measured the same way
 
@@ -165,7 +165,7 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 - [Glo Flare mid 9.5”rise charcoal jeans W34 L28.5 Petite UK 12-14…](https://kitanesque.co.uk/product/glo-flare-mid-9-5rise-charcoal-jeans-w34-l28-5-petite-uk-12-14-embroidered-firefly-rhinestone/) — inside leg 28.5″ · listed as UK 12–14 · £29.50
 - [XFN Y2K Low 8.5”Rise Flare Jeans UK 8-10 Petite W29 L28.5…](https://kitanesque.co.uk/product/xfn-y2k-low-8-5rise-flare-jeans-uk-8-10-petite-w29-l28-5-embroidered-pocket-western-stretch-2008/) — inside leg 28.5″ · listed as UK 8–10 · £21.50
 
-### Short (29–30½″): 43 in stock
+### Short (29–30½″): 44 in stock
 
 - [Wrangler Aura bootcut flared mid 10”rise blue jeans W35 L29…](https://kitanesque.co.uk/product/wrangler-aura-womens-bootcut-mid-10rise-blue-jeans-w35-l29-uk-16-embroidered/) — inside leg 29″ · listed as UK 14–16 · £21.50
 - [Brody Womens y2k Mid Rise 9.5” Bootcut Flare Blue Jeans W32 L29…](https://kitanesque.co.uk/product/brody-womens-y2k-mid-rise-9-5-bootcut-flare-blue-jeans-w32-l29-uk-12-14-stitch/) — inside leg 29″ · listed as UK 12–14 · £19.50
@@ -178,6 +178,7 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 - [Rock & Roll Denim Y2K Low 8.5”Rise Bootcut Jeans W27 L29 UK 6-8…](https://kitanesque.co.uk/product/rock-roll-denim-y2k-low-8-5rise-bootcut-jeans-w27-l29-uk-6-8-stitch-western/) — inside leg 29″ · listed as UK 6–8 · £24
 - [Pussy Y2K Low 9.5”Rise Flare Jeans W28 L29 UK 8 Paint Splatter…](https://kitanesque.co.uk/product/pussy-y2k-low-9-5rise-flare-jeans-w28-l29-uk-8-paint-splatter-button-fly-italian-stretch-denim/) — inside leg 29″ · listed as UK 8 · £28.50
 - [Miss Sixty Y2K Extra Low Rise 7” Flare Jeans Petite W26 L29 UK…](https://kitanesque.co.uk/product/miss-sixty-y2k-extra-low-rise-7-flare-jeans-petite-w26-l29-uk-6-8-contrast-stitch-stretch-denim/) — inside leg 29″ · listed as UK 6–8 · £34
+- [7 For All Mankind Y2K Low 8.5”Rise Flare Jeans W30 L29 Petite…](https://kitanesque.co.uk/product/7-for-all-mankind-y2k-low-8-5rise-flare-jeans-w30-l29-petite-uk-10-12-embroidered-rhinestone-denim/) — inside leg 29″ · listed as UK 10–12 · £39.50
 - [True Religion Julie Womens Low rise 7.5” slim skinny W23L29.5”…](https://kitanesque.co.uk/product/true-religion-julie-womens-low-rise-7-5-slim-skinny-w23l29-5-uk-4-6-blue-jeans/) — inside leg 29.5″ · listed as UK 4–6 · £36
 - [Cowgirl Womens embroidered floral bootcut jeans W28 L29.5 low…](https://kitanesque.co.uk/product/cowgirl-womens-embroidered-floral-bootcut-jeans-w28-l29-5-low-rise-8-uk-8-y2k/) — inside leg 29.5″ · listed as UK 8 · £22.50
 - [V Cristina Womens Jeans Y2K Low 9”Rise Bootcut Jeans W32 L29.5…](https://kitanesque.co.uk/product/v-cristina-womens-jeans-y2k-low-9rise-bootcut-jeans-w32-l29-5-uk8-10-rhinestone/) — inside leg 29.5″ · listed as UK 8–10 · £20.50
@@ -273,11 +274,11 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 
 ### What does L32 mean on jeans?
 
-A 32-inch inside leg, measured from the crotch seam to the hem. [New Look](https://help-uk.newlook.com/hc/en-gb/articles/4407686298513-Women-s-leg-lengths) sells L32 as its Regular length, with L30 as Short and L34 as Long; those are body measurements, and New Look says garment lengths vary with the style. On our tape, 27 of the 168 pairs of jeans we have measured flat come out at 32″ or 32.5″, and 51 reach 32″ or more.
+A 32-inch inside leg, measured from the crotch seam to the hem. [New Look](https://help-uk.newlook.com/hc/en-gb/articles/4407686298513-Women-s-leg-lengths) sells L32 as its Regular length, with L30 as Short and L34 as Long; those are body measurements, and New Look says garment lengths vary with the style. On our tape, 27 of the 169 pairs of jeans we have measured flat come out at 32″ or 32.5″, and 51 reach 32″ or more.
 
 ### Is a 30-inch inside leg short?
 
-In [New Look](https://help-uk.newlook.com/hc/en-gb/articles/4407686298513-Women-s-leg-lengths)'s UK sizes it is: Short is a 30″ leg and Regular is 32″. On the 168 pairs of vintage jeans we have measured, the median inside leg is 30.5″, and 89 of them (53 %) measure 30.5″ or less. On our rail, a 30″ leg sits close to the middle.
+In [New Look](https://help-uk.newlook.com/hc/en-gb/articles/4407686298513-Women-s-leg-lengths)'s UK sizes it is: Short is a 30″ leg and Regular is 32″. On the 169 pairs of vintage jeans we have measured, the median inside leg is 30.5″, and 90 of them (53 %) measure 30.5″ or less. On our rail, a 30″ leg sits close to the middle.
 
 ### Do vintage jeans measure shorter than the L on the label?
 
@@ -289,7 +290,7 @@ No. On the 26 pairs we have measured whose label prints a length name instead of
 
 ### Is the L in your listing titles the label or the tape?
 
-The tape, as a rule. On 140 of the 156 pairs with an L in the title, it is the same number as the inside leg we measured flat, half inches included. When we know the label's own length, the listing says so in words, for example "Tagged W29 L32".
+The tape, as a rule. On 141 of the 157 pairs with an L in the title, it is the same number as the inside leg we measured flat, half inches included. When we know the label's own length, the listing says so in words, for example "Tagged W29 L32".
 
 ### Do bigger sizes have longer legs?
 
@@ -303,8 +304,8 @@ Take a pair of jeans that fits you well, lay it flat and measure along the inner
 
 Every pair of jeans on this page, one line each, as a plain CSV file. It holds the inside leg and its band, the label’s own L where we know it and the gap, any length name on the label, and an altered-hem flag. It also has the leg opening, front rise, era, listed UK size, stock and a link.
 
-[kitanesque-inseam-measurements.csv](https://kitanesque.co.uk/kitanesque-inseam-measurements.csv) · 168 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-inseam-measurements.csv](https://kitanesque.co.uk/kitanesque-inseam-measurements.csv) · 169 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
-**Related:** [How we measure jeans: waist, rise, inseam and hem](https://kitanesque.co.uk/how-to-measure-jeans-waist-rise-inseam/) · [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [What counts as low-rise](https://kitanesque.co.uk/what-counts-as-low-rise/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) Waist by W: [W25](https://kitanesque.co.uk/what-size-is-a-w25-jeans-uk-size-guide/) · [W26](https://kitanesque.co.uk/what-size-is-a-w26-jeans-uk-size-guide/) · [W27](https://kitanesque.co.uk/what-size-is-a-w27-jeans-uk-size-guide/) · [W29](https://kitanesque.co.uk/what-size-is-a-w29-jeans-uk-size-guide/) · [W30](https://kitanesque.co.uk/what-size-is-a-w30-jeans-uk-size-guide/) · [W31](https://kitanesque.co.uk/what-size-is-a-w31-jeans-uk-size-guide/) · [W32](https://kitanesque.co.uk/what-size-is-a-w32-jeans-uk-size-guide/) · [W33](https://kitanesque.co.uk/what-size-is-a-w33-jeans-uk-size-guide/) · [W34](https://kitanesque.co.uk/what-size-is-a-w34-jeans-uk-size-guide/) · [W35](https://kitanesque.co.uk/what-size-is-a-w35-jeans-uk-size-guide/)
+**Related:** [How we measure jeans: waist, rise, inseam and hem](https://kitanesque.co.uk/how-to-measure-jeans-waist-rise-inseam/) · [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [What counts as low-rise](https://kitanesque.co.uk/what-counts-as-low-rise/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) Waist by W: [W25](https://kitanesque.co.uk/what-size-is-a-w25-jeans-uk-size-guide/) · [W26](https://kitanesque.co.uk/what-size-is-a-w26-jeans-uk-size-guide/) · [W27](https://kitanesque.co.uk/what-size-is-a-w27-jeans-uk-size-guide/) · [W29](https://kitanesque.co.uk/what-size-is-a-w29-jeans-uk-size-guide/) · [W30](https://kitanesque.co.uk/what-size-is-a-w30-jeans-uk-size-guide/) · [W31](https://kitanesque.co.uk/what-size-is-a-w31-jeans-uk-size-guide/) · [W32](https://kitanesque.co.uk/what-size-is-a-w32-jeans-uk-size-guide/) · [W33](https://kitanesque.co.uk/what-size-is-a-w33-jeans-uk-size-guide/) · [W34](https://kitanesque.co.uk/what-size-is-a-w34-jeans-uk-size-guide/) · [W35](https://kitanesque.co.uk/what-size-is-a-w35-jeans-uk-size-guide/) · [W36](https://kitanesque.co.uk/what-size-is-a-w36-jeans-uk-size-guide/)
 
 Built from the measurements on our own listings and rebuilt as pieces come and go; jeans only, in stock and sold. Updated 6 December 2026.
