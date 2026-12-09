@@ -4,13 +4,13 @@ description: "What 90s and Y2K clothes were made of and where, from the fibre an
 canonical_url: https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/
 ---
 
-> Text copy of a Kitanesque page, taken on 7 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/90s-vs-y2k-clothing-labels/](https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 8 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/90s-vs-y2k-clothing-labels/](https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Were 90s Clothes Made Of? 90s and Y2K Labels Compared
 
 On the pieces we list as 90s, 10 of the 20 fibre labels we counted name natural fibres only (50%). On the pieces we list as Y2K it is 21 of 94 (22%). Polyester, nylon, acrylic or another synthetic is on 6 of the 90s labels and 49 of the Y2K ones, and 23 more Y2K labels are natural fibre with a little elastane. Most of our Y2K labels are from jeans and other denim (62 of 94), against 3 of the 20 90s ones. Leave denim out and the two decades come out close: 7 of 17 90s labels and 11 of 32 Y2K labels are natural fibres only.
 
-Italy is the country we found most often on our 90s labels (7 of the 18 that name one). On our Y2K labels it is China (48 of 100).
+Italy is the country we found most often on our 90s labels (7 of the 18 that name one). On our Y2K labels it is China (48 of 101).
 
 Every figure comes from the care and fibre labels we photographed and read on our own pieces, sold ones included. The decade is our own call, made from the label, the cut and the style. This is a small sample from one shop’s rails, so it describes these labels and nothing wider.
 
@@ -65,7 +65,7 @@ Every label that names a country, coats and jackets included. “The EU” is a 
 | --- | --- | --- | --- |
 | China | 2 | 48 | 1 |
 | Italy | 7 | 11 | 6 |
-| Bangladesh | 1 | 8 | 0 |
+| Bangladesh | 1 | 9 | 0 |
 | Vietnam | 0 | 6 | 0 |
 | USA | 3 | 2 | 0 |
 | Turkey | 0 | 5 | 0 |
@@ -83,7 +83,7 @@ Every label that names a country, coats and jackets included. “The EU” is a 
 | Malaysia | 0 | 1 | 0 |
 | Australia | 0 | 1 | 0 |
 | Portugal | 0 | 1 | 0 |
-| Labels that name a country | 18 of 29 | 100 of 151 | 7 of 8 |
+| Labels that name a country | 18 of 29 | 101 of 152 | 7 of 8 |
 
 [Pieces with a Made in Italy label →](https://kitanesque.co.uk/product-category/vintage/made-in-italy/)
 
@@ -122,7 +122,7 @@ On the 18 labels from our 90s pieces that name a country: Italy 7, USA 3, UK 2, 
 
 ### Where were Y2K clothes made?
 
-On the 100 labels from our Y2K pieces that name a country: China 48, Italy 11, Bangladesh 8, Vietnam 6, Turkey 5, Hong Kong 3.
+On the 101 labels from our Y2K pieces that name a country: China 48, Italy 11, Bangladesh 9, Vietnam 6, Turkey 5, Hong Kong 3.
 
 ### Is viscose a natural fibre?
 
@@ -132,8 +132,8 @@ We don't count it as one. The UK list of textile fibre names describes viscose, 
 
 Every piece on this page, one line each: the decade we list it under, brand, jeans or not, the country and composition on the label, the group, the natural share, whether it is in the fibre count (and why not), in stock or sold, the date listed and a link. No prices.
 
-[kitanesque-90s-y2k-labels.csv](https://kitanesque.co.uk/kitanesque-90s-y2k-labels.csv) · 188 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-90s-y2k-labels.csv](https://kitanesque.co.uk/kitanesque-90s-y2k-labels.csv) · 189 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [How to date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [Is it real cashmere?](https://kitanesque.co.uk/is-it-real-cashmere/) · [Is it real silk?](https://kitanesque.co.uk/is-it-real-silk/) · [What vintage care labels say](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/) · [90s clothing in stock](https://kitanesque.co.uk/product-category/vintage/90s/) · [Y2K clothing in stock](https://kitanesque.co.uk/product-category/vintage/y2k/) · [Every guide and data page](https://kitanesque.co.uk/guides/)
 
-Rebuilt from our own label readings as pieces come and go. Updated 7 December 2026.
+Rebuilt from our own label readings as pieces come and go. Updated 8 December 2026.

@@ -4,15 +4,15 @@ description: "Front rise measured on our vintage jeans: where low-rise starts an
 canonical_url: https://kitanesque.co.uk/what-counts-as-low-rise/
 ---
 
-> Text copy of a Kitanesque page, taken on 7 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/what-counts-as-low-rise/](https://kitanesque.co.uk/what-counts-as-low-rise/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 8 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/what-counts-as-low-rise/](https://kitanesque.co.uk/what-counts-as-low-rise/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Counts as Low-Rise? Rise Measured on Vintage Jeans
 
-On the 169 pairs of jeans we have measured flat, the front rise runs from 6″ to 12.5″ with a median of 8.5″; 74 of them (44 %) sit at 8″ or under, which is what we call low-rise.
+On the 172 pairs of jeans we have measured flat, the front rise runs from 6″ to 12.5″ with a median of 8.5″; 75 of them (44 %) sit at 8″ or under, which is what we call low-rise.
 
 Our working bands, on the front rise measured flat from the crotch seam to the top of the waistband: **low** under 8.5″ (8″ or under on a tape read to the half inch), with **ultra-low** under 7″ as the lowest part of it; **mid** 8.5–10.5″; **high** over 10.5″. The same bands as our fit checker and [size guide](https://kitanesque.co.uk/size-guide/). Brands name the same measurement differently on the label and in their charts; the tape is what we go by. Our [Low-rise jeans](https://kitanesque.co.uk/product-category/women/low-rise-jeans/) category collects every pair at 8″ or under, plus the pairs the label itself calls low-rise.
 
-## Where the 169 pairs sit
+## Where the 172 pairs sit
 
 Pairs per half inch of front rise, in stock and sold. One bar is one half-inch step.
 
@@ -22,15 +22,15 @@ Pairs per half inch of front rise, in stock and sold. One bar is one half-inch s
 
 7″: 30
 
-7.5″: 22
+7.5″: 23
 
 8″: 15
 
-8.5″: 22
+8.5″: 23
 
 9″: 24
 
-9.5″: 15
+9.5″: 16
 
 10″: 14
 
@@ -44,7 +44,7 @@ Pairs per half inch of front rise, in stock and sold. One bar is one half-inch s
 
 12.5″: 2
 
-Ultra-low under 7″: 7 pairs · Low 7″ to under 8.5″: 67 pairs · Mid 8.5–10.5″: 82 pairs · High over 10.5″: 13 pairs
+Ultra-low under 7″: 7 pairs · Low 7″ to under 8.5″: 68 pairs · Mid 8.5–10.5″: 84 pairs · High over 10.5″: 13 pairs
 
 ## Label by label
 
@@ -52,16 +52,17 @@ Labels with 3 or more measured pairs. The rise is our tape on each pair; “smal
 
 | Label | Pairs | Rise, lowest | Rise, median | Rise, highest | Eras | Smallest waistband | In stock |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Silver | 8 | 7″ | 8″ | 9″ | Y2K | 27″ round | 7 |
+| Silver | 8 | 7″ | 8″ | 9″ | Y2K | 27″ round | 6 |
 | l.e.i. | 7 | 7.5″ | 9″ | 10″ | Y2K | 28″ round | 4 |
 | Miss Me | 7 | 7″ | 7″ | 8.5″ | Y2K | 28″ round | 3 |
 | Maurices | 6 | 7.5″ | 9″ | 10″ | Y2K | 31″ round | 5 |
 | Miss Sixty | 6 | 6″ | 7″ | 8.5″ | Y2K | 29″ round | 5 |
 | True Religion | 6 | 6.5″ | 7.3″ | 9″ | Y2K | 24″ round | 2 |
 | Wallflower | 6 | 8″ | 8.8″ | 9.5″ | Y2K | 27″ round | 4 |
-| Wrangler | 4 | 7″ | 9″ | 10″ | Y2K | 28″ round | 2 |
+| Wrangler | 5 | 7″ | 8.5″ | 10″ | Y2K | 28″ round | 3 |
 | ASOS | 3 | 11.5″ | 11.5″ | 12.5″ | Y2K | 28″ round | 2 |
 | Cato | 3 | 9″ | 9.5″ | 10.5″ | Y2K | 29″ round | 3 |
+| John Galliano | 3 | 7″ | 7.5″ | 7.5″ | Y2K | 30″ round | 2 |
 
 ## Era by era
 
@@ -69,10 +70,10 @@ The era is the tag on the listing (Y2K, 90s and so on); pairs without a decade o
 
 | Era | Pairs | Rise, median | At 8″ or under | Lowest | Highest |
 | --- | --- | --- | --- | --- | --- |
-| Y2K | 110 | 8.5″ | 51 | 6″ | 12.5″ |
+| Y2K | 112 | 8.5″ | 52 | 6″ | 12.5″ |
 | 90s | 3 (too few to call a rule) | 11.5″ | 0 | 11″ | 11.5″ |
 | 80s | 1 (too few to call a rule) | 12″ | 0 | 12″ | 12″ |
-| No era on the label | 55 | 8.5″ | 23 | 6.5″ | 11.5″ |
+| No era on the label | 56 | 8.5″ | 23 | 6.5″ | 11.5″ |
 
 ## In stock now, band by band
 
@@ -112,8 +113,8 @@ The era is the tag on the listing (Y2K, 90s and so on); pairs without a decade o
 - [Silver Jeans Womens Low 7.5”Rise Flared Jeans W29 L29 UK 8-10…](https://kitanesque.co.uk/product/silver-jeans-womens-low-7-5rise-flared-jeans-w29-l29-uk-8-10-embroidered-s-blue/) — rise 7.5″ · waistband 30.4″ round (W29) · listed as UK 8–10 · £32
 - [S.O.N.G Womens Y2K Low 7.5”Rise Bootcut Jeans UK10/12 W33 L32…](https://kitanesque.co.uk/product/s-o-n-g-womens-y2k-low-7-5rise-bootcut-jeans-uk10-12-w33-l32-embroidered-pocket/) — rise 7.5″ · waistband 33″ round · listed as UK 10–12 · £30.50
 - [City Streets Y2K Low 7.5”Rise Flare Jeans UK 8 W31 L32…](https://kitanesque.co.uk/product/city-streets-y2k-low-7-5rise-flare-jeans-uk-8-w31-l32-rhinestone-flap-pocket-sequin-embellished/) — rise 7.5″ · waistband 31″ round · listed as UK 8 · £25
+- [John Galliano Y2K Low 7.5”Rise Bootcut Jeans UK 8 W27 L33.5…](https://kitanesque.co.uk/product/john-galliano-y2k-low-7-5rise-bootcut-jeans-uk-8-w27-l33-5-tall-blood-pearls-embroidered-daisy/) — rise 7.5″ · waistband 31″ round (W27) · listed as UK 8 · £99
 - [Cowgirl Womens embroidered floral bootcut jeans W28 L29.5 low…](https://kitanesque.co.uk/product/cowgirl-womens-embroidered-floral-bootcut-jeans-w28-l29-5-low-rise-8-uk-8-y2k/) — rise 8″ · waistband 28″ round · listed as UK 8 · £22.50
-- [Silver Womens Flare low 8”rise dark jeans W33 L29 UK 12-14…](https://kitanesque.co.uk/product/silver-womens-flare-low-8rise-dark-jeans-w33-l29-uk-12-14-embroidered-s-stitch/) — rise 8″ · waistband 35″ round (W33) · listed as UK 12–14 · £27
 - [Amethyst Womens Flare low 8”rise blue jeans W33 L30 UK 12…](https://kitanesque.co.uk/product/amethyst-womens-flare-low-8rise-blue-jeans-w33-l30-uk-12-embroidered-rhinestone/) — rise 8″ · waistband 33″ round · listed as UK 12 · £28.50
 - [Arya Womens Bootcut Flare low 8”rise blue jeans W34 L28 UK…](https://kitanesque.co.uk/product/arya-womens-bootcut-flare-low-8rise-blue-jeans-w34-l28-uk-12-14-embroidered-y2k/) — rise 8″ · waistband 34″ round · listed as UK 12–14 · £18
 - [Silver Jeans Aiko Womens Low 8”Rise Flare Jeans W33 L31.5 UK…](https://kitanesque.co.uk/product/silver-jeans-aiko-womens-low-8rise-flare-jeans-w33-l31-5-uk-12-14-thick-stitch/) — rise 8″ · waistband 35″ round (W33) · listed as UK 12–14 · £25
@@ -124,7 +125,7 @@ The era is the tag on the listing (Y2K, 90s and so on); pairs without a decade o
 - [Aeropostale Y2K Low 8”Rise Flare Jeans W33 L32.5 UK 10…](https://kitanesque.co.uk/product/aeropostale-y2k-low-8rise-flare-jeans-w33-l32-5-uk-10-embroidered-pocket-rhinestone-light-wash/) — rise 8″ · waistband 33″ round · listed as UK 10 · £26
 - [L.e.i. Y2K Low 8”Rise Flare Jeans W28 L34 UK 10 Tall…](https://kitanesque.co.uk/product/l-e-i-y2k-low-8rise-flare-jeans-w28-l34-uk-10-tall-embroidered-light-acid-wash-hiphugger/) — rise 8″ · waistband 28″ round · listed as UK 10 · £23
 
-### Mid (8.5–10.5″): 59 in stock
+### Mid (8.5–10.5″): 61 in stock
 
 - [WallFlower Y2K Flared Low rise 8.5” Bootcut Blue Jeans W27 L30…](https://kitanesque.co.uk/product/wallflower-womens-low-rise-8-5-bootcut-flared-jeans-w27-l30-uk8-stitch-pocket/) — rise 8.5″ · waistband 27″ round · listed as UK 8–10 · £22.50
 - [Axcess Liz Claiborne Womens Low Rise 8.5” Bootcut Flare Jeans…](https://kitanesque.co.uk/product/axcess-liz-claiborne-womens-low-rise-8-5-bootcut-flare-jeans-uk10-s-w29-stitch/) — rise 8.5″ · waistband 29″ round · listed as UK 10 · £25
@@ -141,6 +142,7 @@ The era is the tag on the listing (Y2K, 90s and so on); pairs without a decade o
 - [XFN Y2K Low 8.5”Rise Flare Jeans UK 8-10 Petite W29 L28.5…](https://kitanesque.co.uk/product/xfn-y2k-low-8-5rise-flare-jeans-uk-8-10-petite-w29-l28-5-embroidered-pocket-western-stretch-2008/) — rise 8.5″ · waistband 29″ round · listed as UK 8–10 · £21.50
 - [Unionbay Y2K Low 8.5”Rise Flare Jeans UK 10 W32 L32.5 Flap…](https://kitanesque.co.uk/product/unionbay-y2k-low-8-5rise-flare-jeans-uk-10-w32-l32-5-flap-button-pocket-tab-waistband-stretch-denim/) — rise 8.5″ · waistband 32″ round · listed as UK 10 · £28.50
 - [7 For All Mankind Y2K Low 8.5”Rise Flare Jeans W30 L29 Petite…](https://kitanesque.co.uk/product/7-for-all-mankind-y2k-low-8-5rise-flare-jeans-w30-l29-petite-uk-10-12-embroidered-rhinestone-denim/) — rise 8.5″ · waistband 32″ round (W30) · listed as UK 10–12 · £39.50
+- [Wrangler Y2K Low 8.5”Rise Bootcut Jeans W28 L34.5 Tall UK 10…](https://kitanesque.co.uk/product/wrangler-y2k-low-8-5rise-bootcut-jeans-w28-l34-5-tall-uk-10-tall-western-w-pocket-contrast-stitch/) — rise 8.5″ · waistband 30″ round · listed as UK 10 · £21.50
 - [Earl Jeans Womens Low 9” Rise W31 L31 UK10 Embellished Chunky…](https://kitanesque.co.uk/product/earl-jeans-womens-low-9-rise-w31-l31-uk10-embellished-chunky-rhinestone-bootcut/) — rise 9″ · waistband 31″ round · listed as UK 10 · £24
 - [Trussardi Womens White Low Rise 9” Bootcut Jeans W28 L28 UK8-10…](https://kitanesque.co.uk/product/trussardi-womens-white-low-rise-9-bootcut-jeans-w28-l28-uk8-10-y2k-leather-logo/) — rise 9″ · waistband 28″ round · listed as UK 8–10 · £34
 - [Cato Womens Y2K low rise 9” bootcut flare jeans W29 L32 UK 10…](https://kitanesque.co.uk/product/cato-womens-y2k-low-rise-9-bootcut-flare-jeans-w29-l32-uk-10-indigo-stitch/) — rise 9″ · waistband 29″ round · listed as UK 10 · £25
@@ -171,6 +173,7 @@ The era is the tag on the listing (Y2K, 90s and so on); pairs without a decade o
 - [Pussy Y2K Low 9.5”Rise Flare Jeans W28 L29 UK 8 Paint Splatter…](https://kitanesque.co.uk/product/pussy-y2k-low-9-5rise-flare-jeans-w28-l29-uk-8-paint-splatter-button-fly-italian-stretch-denim/) — rise 9.5″ · waistband 28″ round · listed as UK 8 · £28.50
 - [Glo Flare mid 9.5”rise charcoal jeans W34 L28.5 Petite UK 12-14…](https://kitanesque.co.uk/product/glo-flare-mid-9-5rise-charcoal-jeans-w34-l28-5-petite-uk-12-14-embroidered-firefly-rhinestone/) — rise 9.5″ · waistband 34″ round · listed as UK 12–14 · £29.50
 - [Wallflower y2k mid 9.5”rise blue flared bootcut jeans W33 L30…](https://kitanesque.co.uk/product/wallflower-y2k-mid-9-5rise-blue-flared-bootcut-jeans-w33-l30-uk-12-14-embroidered-stitch-pocket/) — rise 9.5″ · waistband 33″ round · listed as UK 12–14 · £24
+- [M&S Slim Boot Mid 10”Rise Bootcut Jeans UK 12 W30 L30.5 Leg…](https://kitanesque.co.uk/product/ms-slim-boot-mid-10rise-bootcut-jeans-uk-12-w30-l30-5-leg-western-stitch-pockets-stretch-blue/) — rise 9.5″ · waistband 30″ round · £11.50
 - [Wrangler Aura bootcut flared mid 10”rise blue jeans W35 L29…](https://kitanesque.co.uk/product/wrangler-aura-womens-bootcut-mid-10rise-blue-jeans-w35-l29-uk-16-embroidered/) — rise 10″ · waistband 35″ round · listed as UK 14–16 · £21.50
 - [Maurices Womens Y2K Mid Rise 10” Bootcut Jeans W34L32.5 UK 14…](https://kitanesque.co.uk/product/maurices-womens-y2k-mid-rise-10-bootcut-jeans-w34l32-5-uk-14-embroidered-pocket/) — rise 10″ · waistband 34″ round · listed as UK 14 · £25
 - [C&A Womens Bootcut Flare Mid-High 10”rise blue jeans W33L31 UK…](https://kitanesque.co.uk/product/ca-womens-bootcut-flare-mid-high-10rise-blue-jeans-w33l31-uk-12-14-embroidered/) — rise 10″ · waistband 33″ round · listed as UK 12–14 · £21.50
@@ -199,15 +202,15 @@ The era is the tag on the listing (Y2K, 90s and so on); pairs without a decade o
 
 ### Is an 8-inch rise low-rise?
 
-Yes, on our tape. Our low band is everything under 8.5″, so on a tape read to the half inch an 8″ front rise is the top of it: of the 169 pairs of jeans we have measured flat, 74 sit at 8″ or under and go into our Low-rise jeans category. At 8.5″ a pair reads as mid-rise here, mid runs to 10.5″, and over 10.5″ is high. The median across everything we have measured is 8.5″. Brands name the same measurement differently on the label, so we go by the tape, not the chart.
+Yes, on our tape. Our low band is everything under 8.5″, so on a tape read to the half inch an 8″ front rise is the top of it: of the 172 pairs of jeans we have measured flat, 75 sit at 8″ or under and go into our Low-rise jeans category. At 8.5″ a pair reads as mid-rise here, mid runs to 10.5″, and over 10.5″ is high. The median across everything we have measured is 8.5″. Brands name the same measurement differently on the label, so we go by the tape, not the chart.
 
 ### Is a 7-inch rise low-rise?
 
-Yes. A 7″ front rise sits in our low band, which runs from 7″ to under 8.5″; ultra-low is everything under 7″, so a 7″ pair is just above it. Of the 169 pairs of jeans we have measured flat, 7 are ultra-low and 67 fall between 7″ and under 8.5″. Measured the same way as every number on this page: flat, from the crotch seam to the top of the waistband.
+Yes. A 7″ front rise sits in our low band, which runs from 7″ to under 8.5″; ultra-low is everything under 7″, so a 7″ pair is just above it. Of the 172 pairs of jeans we have measured flat, 7 are ultra-low and 68 fall between 7″ and under 8.5″. Measured the same way as every number on this page: flat, from the crotch seam to the top of the waistband.
 
 ### What rise did Y2K jeans have?
 
-On the 110 pairs tagged Y2K that we have measured, the median front rise is 8.5″; 51 of them sit at 8″ or under and the lowest is 6″. The 3 pairs tagged 90s on our rail sit higher, with a median of 11.5″, though that is too few to call a rule. Our tape, laid flat, not the brand's chart.
+On the 112 pairs tagged Y2K that we have measured, the median front rise is 8.5″; 52 of them sit at 8″ or under and the lowest is 6″. The 3 pairs tagged 90s on our rail sit higher, with a median of 11.5″, though that is too few to call a rule. Our tape, laid flat, not the brand's chart.
 
 ### How do I measure the rise?
 
@@ -219,16 +222,16 @@ No. A low rise puts the waistband lower, on the hips, where the body is wider, s
 
 ### Are low-rise jeans back?
 
-We cannot speak for fashion, but we can count. Of the 169 pairs of jeans we have measured, 74 sit at 8″ or under, and 42 of those are in stock right now. Most of them date from the Y2K years: 51 of the 110 Y2K pairs we have measured are low or ultra-low. Every pair on this page links to its listing, with the full measurements.
+We cannot speak for fashion, but we can count. Of the 172 pairs of jeans we have measured, 75 sit at 8″ or under, and 42 of those are in stock right now. Most of them date from the Y2K years: 52 of the 112 Y2K pairs we have measured are low or ultra-low. Every pair on this page links to its listing, with the full measurements.
 
 ## Download the data
 
 Every pair on this page, one line each, as a plain CSV file: brand, label waist, era, the front rise measured flat and the band it falls in (ultra-low, low, mid or high), waistband measured round, inside leg, the UK size we listed it as, women’s or men’s cut, in stock or sold, the date it was listed and a link to the listing. The file is generated from the live catalogue, so it is as current as the numbers above.
 
-[kitanesque-rise-measurements.csv](https://kitanesque.co.uk/kitanesque-rise-measurements.csv) · 169 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-rise-measurements.csv](https://kitanesque.co.uk/kitanesque-rise-measurements.csv) · 172 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 Dated snapshot of 7 December 2026, citable: [Zenodo (DOI 10.5281/zenodo.24923721)](https://doi.org/10.5281/zenodo.24923721) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). New versions every few months; the file above is always current.
 
 **Related:** [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [How we measure jeans: waist, rise, inseam](https://kitanesque.co.uk/how-to-measure-jeans-waist-rise-inseam/) · [Low-rise jeans in stock](https://kitanesque.co.uk/product-category/women/low-rise-jeans/) · [Y2K low-rise jeans brands](https://kitanesque.co.uk/y2k-low-rise-jeans-brands/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/)
 
-Built from the measurements on our own listings and rebuilt as pieces come and go; jeans only, in stock and sold, trousers and shorts left out. Updated 6 December 2026.
+Built from the measurements on our own listings and rebuilt as pieces come and go; jeans only, in stock and sold, trousers and shorts left out. Updated 7 December 2026.
