@@ -4,7 +4,7 @@ description: "How to check cashmere, with the labels from our own stock."
 canonical_url: https://kitanesque.co.uk/is-it-real-cashmere/
 ---
 
-> Text copy of a Kitanesque page, taken on 8 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 9 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Is It Real Cashmere? What the Labels and the Fabric Tell You
 
@@ -93,7 +93,7 @@ Composition tag: 100% cashmere · care: wash at 30°, dry clean only, dry flat.
 - [Poetry Womens 100% cashmere grey taupe oversized jumper open b…](https://kitanesque.co.uk/product/poetry-womens-100-cashmere-grey-taupe-oversized-jumper-open-back-uk-14-16/) · UK 14 · £112.5 · 100% cashmere
 - [Repeat Womens 100% Cashmere grey longline fitted button cardig…](https://kitanesque.co.uk/product/repeat-womens-100-cashmere-grey-longline-fitted-button-cardigan-uk-8-10-v-neck/) · UK 10 · £112.5 · 100% cashmere
 - [Jumper 1234 Womens 100% Cashmere Cardigan UK 8 Green Custom Fl…](https://kitanesque.co.uk/product/jumper-1234-womens-100-cashmere-cardigan-uk-8-green-custom-flower-stitch-boho/) · UK 8 · £90 · 100% cashmere
-- [Cocoa Cashmere Womens navy white star 100% cashmere crewneck j…](https://kitanesque.co.uk/product/cocoa-cashmere-womens-navy-white-star-100-cashmere-crewneck-jumper-uk-8-10/) · UK 10 · £76.5 · 100% cashmere
+- [Cocoa Cashmere Womens navy white star 100% cashmere crewneck j…](https://kitanesque.co.uk/product/cocoa-cashmere-womens-navy-white-star-100-cashmere-crewneck-jumper-uk-8-10/) · UK 8 · £76.5 · 100% cashmere
 - [Versus Versace’11 black cashmere wool velvet ribbed fitted min…](https://kitanesque.co.uk/product/versus-versace11-black-cashmere-wool-velvet-ribbed-fitted-mini-dress-uk-8-10/) · UK 10 · £67.5 · 100% silk
 - [Absolut 100% Cashmere Womens blush pink embroidered rainbow fi…](https://kitanesque.co.uk/product/absolut-100-cashmere-womens-blush-pink-embroidered-rainbow-fitted-jumper-uk-6-8/) · UK 4 · £67.5 · 100% cashmere
 - [Frame 100% Cashmere Square Neck Crop Top Taupe Brown UK 8-10 B…](https://kitanesque.co.uk/product/frame-100-cashmere-square-neck-crop-top-taupe-brown-uk-8-10-buckle-fitted-mini-bustiere/) · UK 10 · £63 · 100% cashmere

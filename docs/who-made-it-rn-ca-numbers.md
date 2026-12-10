@@ -4,15 +4,15 @@ description: "RN and CA numbers on our labels checked against the US and Canadia
 canonical_url: https://kitanesque.co.uk/who-made-it-rn-ca-numbers/
 ---
 
-> Text copy of a Kitanesque page, taken on 8 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 9 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Who Made It? RN and CA Numbers on Our Labels, Checked Against the Registers
 
-We looked up the 223 RN and CA numbers printed on 160 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 8 December 2026). For 98 of them, on 73 pieces, the register names the brand on the label or the company that holds that brand's numbers: 56 different numbers from 41 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
+We looked up the 226 RN and CA numbers printed on 163 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 9 December 2026). For 99 of them, on 74 pieces, the register names the brand on the label or the company that holds that brand's numbers: 56 different numbers from 41 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
 
 An RN or CA number on a label tells you which company holds that registration. It can be the maker, the importer, the distributor or the seller, so the tables give the holder as the register names it and say nothing more about the companies.
 
-The numbers are read from our own photos of each label. Updated 8 December 2026.
+The numbers are read from our own photos of each label. Updated 9 December 2026.
 
 ## Brands whose number sits under another name
 
@@ -26,11 +26,11 @@ On these labels the register gives the number to a company whose name is not the
 | **Miss Sixty** | RN 103975 | Sixty USA, Inc. | Miss Sixty Womens Low 9”Rise Cargo Military Trousers… |
 | **Silver** | CA 00508 | Western Glove Works | Silver Womens Bootcut Jeans mid 9”rise blue W32L33 UK 14… Silver womens bootcut low 7”rise blue jeans W29 L30.5 UK… 2 sold |
 | **True Religion** | RN 112790 | Guru Denim, Inc. | True Religion Womens Custom Hand Painted Bootcut Jeans… 1 sold |
-| **Wallflower** | RN 120246 | The Mamiye Group LLC | WallFlower Y2K Flared Low rise 8.5” Bootcut Blue Jeans W27… Wallflower Flare low 8.5”rise blue jeans W34 L30 UK 12-14… +2 more in stock, 2 sold |
+| **Wallflower** | RN 120246 | The Mamiye Group LLC | WallFlower Y2K Flared Low rise 8.5” Bootcut Blue Jeans W27… Wallflower Flare low 8.5”rise blue jeans W34 L30 UK 12-14… +3 more in stock, 2 sold |
 
 ## Every number we listed, brand by brand
 
-56 numbers (36 RN, 20 CA) from 41 brands, on 73 pieces, in stock and sold. A piece is linked while it is in stock.
+56 numbers (36 RN, 20 CA) from 41 brands, on 74 pieces, in stock and sold. A piece is linked while it is in stock.
 
 | Brand | Number | Registered to | Register | Our pieces |
 | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ On these labels the register gives the number to a company whose name is not the
 | **Land Rover** | RN 141280 | Jaguar Land Rover North America, LLC | FTC, USA | Land Rover 100% Scottish Cashmere Scarf Blue Navy Check… |
 | **Miss Sixty** | RN 103975 | Sixty USA, Inc. | FTC, USA | Miss Sixty Womens Low 9”Rise Cargo Military Trousers… |
 | **Newport News** | RN 82631 | Newport News Inc. | FTC, USA | Newport News Womens High Rise Leather Trousers W28L26… |
-| **Newport News** | RN 114261 | Newport News Holdings Corporation | FTC, USA | Newport News Fairycore Y2K Herringbone Tweed Midi Skirt UK… |
+| **Newport News** | RN 114261 | Newport News Holdings Corporation | FTC, USA | 1 sold |
 | **Northern Reflections** | CA 39123 | Northern Reflections Ltd. | Competition Bureau, Canada | Northern Reflections Vintage 90s Snowman crewneck… |
 | **Pendleton** | RN 29685 | Pendleton Woolen Mills | FTC, USA | 1 sold |
 | **Ralph Lauren** | CA 56658 | Ralph Lauren Canada Corporation | Competition Bureau, Canada | Polo Ralph Lauren Callen High 10”Rise Slim Jeans W27 L28 UK… 1 sold |
@@ -89,7 +89,7 @@ On these labels the register gives the number to a company whose name is not the
 | **Tristan** | CA 06796 | Boutique Tristan & Iseut Inc. | Competition Bureau, Canada | 1 sold |
 | **True Religion** | CA 57414 | True Religion Brand Jeans Canada ULC | Competition Bureau, Canada | True Religion Womens Custom Hand Painted Bootcut Jeans… |
 | **True Religion** | RN 112790 | Guru Denim, Inc. | FTC, USA | True Religion Womens Custom Hand Painted Bootcut Jeans… 1 sold |
-| **Wallflower** | RN 120246 | The Mamiye Group LLC | FTC, USA | WallFlower Y2K Flared Low rise 8.5” Bootcut Blue Jeans W27… Wallflower Flare low 8.5”rise blue jeans W34 L30 UK 12-14… +2 more in stock, 2 sold |
+| **Wallflower** | RN 120246 | The Mamiye Group LLC | FTC, USA | WallFlower Y2K Flared Low rise 8.5” Bootcut Blue Jeans W27… Wallflower Flare low 8.5”rise blue jeans W34 L30 UK 12-14… +3 more in stock, 2 sold |
 
 An RN link opens the FTC search for that number. A CA link opens the Competition Bureau search form with the number already filled in; press Search to see the entry.
 
@@ -103,7 +103,7 @@ The holder of a number can be the importer or the shop that sold the garment, an
 
 ## What we left out, and why
 
-Of the 223 numbers we read, 6 returned nothing from the register, 118 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
+Of the 226 numbers we read, 6 returned nothing from the register, 120 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
 
 ## Questions about RN and CA numbers
 
@@ -149,11 +149,11 @@ On the 2 True Religion pieces we checked, CA 57414 is registered with the Compet
 
 ### Whose RN or CA number is on Wallflower labels?
 
-On the 6 Wallflower pieces we checked, RN 120246 is registered with the FTC to The Mamiye Group LLC. That is the register's answer for the number on the label; the register does not say how the companies are connected.
+On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to The Mamiye Group LLC. That is the register's answer for the number on the label; the register does not say how the companies are connected.
 
 ### What if the number on a label belongs to another company?
 
-119 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
+121 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
 
 ## In stock now, with a checked number
 
@@ -189,7 +189,6 @@ On the 6 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 - [Land Rover 100% Scottish Cashmere Scarf Blue Navy Check…](https://kitanesque.co.uk/product/land-rover-100-scottish-cashmere-scarf-blue-navy-check-fringed-unisex-wrap/) · RN 141280 · £31.50
 - [Miss Sixty Womens Low 9”Rise Cargo Military Trousers…](https://kitanesque.co.uk/product/miss-sixty-womens-low-9rise-cargo-military-trousers-w26l31-5-uk-8-10-khaki-knit/) · RN 103975 · £67.50
 - [Newport News Womens High Rise Leather Trousers W28L26…](https://kitanesque.co.uk/product/newport-news-womens-high-rise-leather-trousers-w28l26-petite-uk-10-green-flare/) · RN 82631 · £41
-- [Newport News Fairycore Y2K Herringbone Tweed Midi Skirt UK…](https://kitanesque.co.uk/product/newport-news-fairycore-y2k-herringbone-tweed-midi-skirt-uk-8-w29-embroidered-flared-mermaid-wool/) · RN 114261 · £21.50
 - [Northern Reflections Vintage 90s Snowman crewneck…](https://kitanesque.co.uk/product/northern-reflections-vintage-90s-snowman-crewneck-sweatshirt-m-uk-12-cream-white-christmas/) · CA 39123 · £21.50
 - [Polo Ralph Lauren Callen High 10”Rise Slim Jeans W27 L28 UK…](https://kitanesque.co.uk/product/polo-ralph-lauren-callen-high-10rise-slim-jeans-w27-l28-uk-8-black-chunky-pearl-studded-embellished/) · CA 56658, RN 41381 · £64.50
 - [Rue21 Womens Low 7.5” Rise Bootcut Flare Jeans W31 L32 UK…](https://kitanesque.co.uk/product/rue21-womens-low-7-5-rise-bootcut-flare-jeans-w31-l32-uk-8-10-denim-embroidered/) · RN 70829 · £28.50
@@ -202,11 +201,12 @@ On the 6 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 - [Wallflower Flare low 8.5”rise blue jeans W34 L30 UK 12-14…](https://kitanesque.co.uk/product/wallflower-flare-low-8-5rise-blue-jeans-w34-l30-uk-12-14-embroidered-stitch-pocket-y2k-00s/) · RN 120246 · £29.50
 - [Wallflower y2k mid 9.5”rise blue flared bootcut jeans W33…](https://kitanesque.co.uk/product/wallflower-y2k-mid-9-5rise-blue-flared-bootcut-jeans-w33-l30-uk-12-14-embroidered-stitch-pocket/) · RN 120246 · £24
 - [Wallflower low 8”rise blue bootcut jeans W27 L30.5 UK 10…](https://kitanesque.co.uk/product/wallflower-low-8rise-blue-bootcut-jeans-w27-l30-5-uk-10-stretchy-embroidered-stitch-pocket-y2k/) · RN 120246 · £19.50
+- [Wallflower Y2K Low 8”Rise Bootcut Jeans W29 L30 UK 8-10…](https://kitanesque.co.uk/product/wallflower-y2k-low-8rise-bootcut-jeans-w29-l30-uk-8-10-light-wash-embroidered-pocket-stretch/) · RN 120246 · £16
 
 ## Download the data
 
 Every listed number, one line per piece, as a plain CSV file: brand, RN or CA, the number, the holder as the register prints it, whether the holder’s name carries the brand, the register link, in stock or sold, the date listed and a link. No prices.
 
-[kitanesque-rn-makers.csv](https://kitanesque.co.uk/kitanesque-rn-makers.csv) · 98 lines · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-rn-makers.csv](https://kitanesque.co.uk/kitanesque-rn-makers.csv) · 99 lines · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [Date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [How to tell if vintage designer clothing is real](https://kitanesque.co.uk/authentication/) · [Care labels, read](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/) · [Every guide and data page](https://kitanesque.co.uk/guides/)

@@ -4,17 +4,17 @@ description: "Men's coats against women's: chest, shoulders, sleeve and length m
 canonical_url: https://kitanesque.co.uk/can-women-wear-mens-coats/
 ---
 
-> Text copy of a Kitanesque page, taken on 8 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 9 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Can Women Wear Men’s Coats?
 
-Yes, and on our tape they come out roomy: the 12 men's coats and jackets we have measured have a median chest of 47.5″ round, against 40″ on our 104 women's ones.
+Yes, and on our tape they come out roomy: the 12 men's coats and jackets we have measured have a median chest of 47.5″ round, against 40″ on our 107 women's ones.
 
 Our 5′6″ model, a UK 8, wears 7 of them in our photos. On 6 the shoulder seam sits past her own shoulder, and on 6 the sleeve reaches over her hand.
 
 By the size on the listing, the chest of our men's M coats and jackets (median 45.5″, 4 pieces) matches the women's coats we list as UK 14–16 (45″, 7 coats). The chest of our men's XL coats and jackets (median 50″, 4 pieces) is wider than every women's size we list three or more coats in; the widest, UK 16–18, has a median of 48″ (3 coats). Under ten pieces: too few to call a rule.
 
-Every number is our own tape on our own pieces, in stock and sold, laid flat, in inches. Chest is pit to pit, doubled. Sizes are exactly as listed: we never turn a men’s size into a women’s one. Updated 7 December 2026.
+Every number is our own tape on our own pieces, in stock and sold, laid flat, in inches. Chest is pit to pit, doubled. Sizes are exactly as listed: we never turn a men’s size into a women’s one. Updated 9 December 2026.
 
 ## Men’s coats on our model
 
@@ -41,23 +41,23 @@ Every listed size with 3 or more coats and jackets, men’s and women’s togeth
 | Listed as | Pieces | Chest, median | Range |
 | --- | --- | --- | --- |
 | Women’s UK 8 | 6 | 35.5″ | 33–46″ |
-| Women’s UK 8–10 | 23 | 38″ | 34–42″ |
+| Women’s UK 8–10 | 24 | 38″ | 34–42″ |
 | Women’s UK 10 | 7 | 38″ | 35–42″ |
 | Women’s UK 10–12 | 16 | 39″ | 36–45″ |
-| Women’s UK 12–14 | 14 | 40″ | 35–49″ |
 | Women’s UK 12 | 10 | 40.5″ | 36–43″ |
+| Women’s UK 12–14 | 16 | 41″ | 35–49″ |
 | Women’s UK 14–16 | 7 | 45″ | 42–52″ |
 | **Men’s M** | 4 | 45.5″ | 45–47″ |
 | Women’s UK 16–18 | 3 | 48″ | 44–50″ |
 | **Men’s XL** | 4 | 50″ | 49–52″ |
 | All men’s coats and jackets | 12 | 47.5″ | 45–52″ |
-| All women’s coats and jackets | 104 | 40″ | 32–52″ |
+| All women’s coats and jackets | 107 | 40″ | 32–52″ |
 
 The chest of our men's M coats and jackets (median 45.5″, 4 pieces) matches the women's coats we list as UK 14–16 (45″, 7 coats). The chest of our men's XL coats and jackets (median 50″, 4 pieces) is wider than every women's size we list three or more coats in; the widest, UK 16–18, has a median of 48″ (3 coats). Under ten pieces: too few to call a rule.
 
 Men’s sizes with fewer than 3 coats have no row of their own but count in the total: L (1), L/XL (1), XXXL (1). A range such as UK 8–10 keeps its own row, as listed.
 
-Left out of every figure: waistcoats and gilets (6), knitted and stretch jackets (2 men’s, 10 women’s), which read under the body when measured unstretched, and unisex pieces (21).
+Left out of every figure: waistcoats and gilets (7), knitted and stretch jackets (2 men’s, 10 women’s), which read under the body when measured unstretched, and unisex pieces (21).
 
 ## Shoulders, sleeves and length
 
@@ -65,10 +65,10 @@ A men’s coat is wider in the chest, so we also compare it with the women’s c
 
 | Median | Men’s coats | Women’s coats, all | Women’s, 45″+ chest |
 | --- | --- | --- | --- |
-| Chest, round | 47.5″ (12) | 40″ (104) | 46.5″ (16) |
-| Shoulders | 19.5″ (5) | 17″ (53) | 19″ (6) |
+| Chest, round | 47.5″ (12) | 40″ (107) | 46.5″ (16) |
+| Shoulders | 19.5″ (5) | 17″ (56) | 19″ (6) |
 | Pit to cuff | 17.75″ (8) | 17.5″ (49) | 17″ (7) |
-| Length | 31.5″ (12) | 26″ (103) | 31.5″ (15) |
+| Length | 31.5″ (12) | 26″ (106) | 31.5″ (15) |
 
 Count in brackets: not every listing gives shoulders or pit to cuff. A median needs 3 readings; under ten is too few to call a rule.
 
@@ -80,10 +80,10 @@ The same comparison for tops, knits kept apart from woven pieces: a knit measure
 | --- | --- | --- | --- | --- | --- |
 | **Men’s shirts and woven tops** | 7 | 48″ | 43–53″ | 20″ (3) | 30″ (7) |
 | Women’s woven tops | 33 | 38″ | 26–58″ | 17.5″ (10) | 24″ (30) |
-| **Men’s jumpers and knits** | 12 | 44″ | 38–48″ | 20″ (10) | 27.75″ (12) |
+| **Men’s jumpers and knits** | 13 | 44″ | 38–48″ | 20″ (11) | 27.5″ (13) |
 | Women’s knits and stretch tops | 205 | 38″ | 24–58″ | 18″ (156) | 24″ (205) |
 
-The chest of our men's M jumpers and knits (median 41.5″, 4 pieces) matches the women's knits we list as UK 12–14 (41.5″, 18 knits), UK 12 (41″, 16 knits) and UK 14–16 (42″, 12 knits). The chest of our men's L jumpers and knits (median 46″, 3 pieces) matches the women's knits we list as L (46″, 5 knits). Under ten pieces: too few to call a rule.
+The chest of our men's M jumpers and knits (median 41.5″, 4 pieces) matches the women's knits we list as UK 12–14 (41.5″, 18 knits), UK 12 (41″, 16 knits) and UK 14–16 (42″, 12 knits). The chest of our men's L jumpers and knits (median 44.5″, 4 pieces) has no women's size within an inch of it; the nearest are L (46″, 5 knits) and UK 16 (43″, 4 knits). Under ten pieces: too few to call a rule.
 
 Men’s sizes are as listed; a men’s size with fewer than 3 pieces gets no sentence of its own. 2 men’s tops carry a UK size on the listing, chosen from the tape; they count as men’s here.
 
@@ -100,7 +100,7 @@ Some listings give a sleeve from the shoulder instead of pit to cuff. That is a 
 
 ### Can women wear men's coats?
 
-Yes, and on our tape they come out roomy. The 12 men's coats and jackets we have measured have a median chest of 47.5″ round; our 104 women's ones have 40″. Our 5′6″ model, a UK 8, wears 7 of them in our photos; on 6 the shoulder seam sits past her own shoulder. Go by the chest in inches, not by the letter on the label.
+Yes, and on our tape they come out roomy. The 12 men's coats and jackets we have measured have a median chest of 47.5″ round; our 107 women's ones have 40″. Our 5′6″ model, a UK 8, wears 7 of them in our photos; on 6 the shoulder seam sits past her own shoulder. Go by the chest in inches, not by the letter on the label.
 
 ### What women's size is a men's medium coat?
 
@@ -108,7 +108,7 @@ We never convert sizes: the size on each listing is the one we chose from its me
 
 ### Are men's coats wider in the shoulders?
 
-Than our women's coats overall, yes. Shoulders measure a median 19.5″ on 5 men's coats and 17″ on 53 women's coats. Women's coats with as much chest (45″ or more) measure 19″ across the shoulders (6 coats), about the same as the men's. Under ten pieces: too few to call a rule.
+Than our women's coats overall, yes. Shoulders measure a median 19.5″ on 5 men's coats and 17″ on 56 women's coats. Women's coats with as much chest (45″ or more) measure 19″ across the shoulders (6 coats), about the same as the men's. Under ten pieces: too few to call a rule.
 
 ### Are the sleeves on men's coats longer?
 
@@ -116,11 +116,11 @@ Not on our tape: pit to cuff measures a median 17.75″ on 8 men's coats and 17.
 
 ### Are men's coats longer than women's?
 
-Our men's coats and jackets measure a median 31.5″ from the highest point of the shoulder to the hem (12 pieces), against 26″ on our women's (103). Women's coats with as much chest (45″ or more) measure 31.5″ (15). On our 5′6″ model the ones in our photos end between the hip and mid-thigh.
+Our men's coats and jackets measure a median 31.5″ from the highest point of the shoulder to the hem (12 pieces), against 26″ on our women's (106). Women's coats with as much chest (45″ or more) measure 31.5″ (15). On our 5′6″ model the ones in our photos end between the hip and mid-thigh.
 
 ### Do men's shirts and jumpers fit women the same way?
 
-They run wider too: our 7 men's shirts and other non-stretch tops measure a median 48″ round the chest, against 38″ on 33 women's; our 12 men's jumpers and knits 44″, against 38″ on 205 women's knits and stretch tops. Knits are measured unstretched, so they read under the body they fit. Under ten pieces: too few to call a rule.
+They run wider too: our 7 men's shirts and other non-stretch tops measure a median 48″ round the chest, against 38″ on 33 women's; our 13 men's jumpers and knits 44″, against 38″ on 205 women's knits and stretch tops. Knits are measured unstretched, so they read under the body they fit. Under ten pieces: too few to call a rule.
 
 ### How do I know if a men's coat will fit me?
 
@@ -153,4 +153,4 @@ To match our figures, leave out pieces whose give is stretch, waistcoats and gil
 
 **Related:** [Vintage coat lengths, measured](https://kitanesque.co.uk/vintage-coat-lengths-measured/) · [Which vintage coat is warmest?](https://kitanesque.co.uk/which-vintage-coat-is-warmest/) · [Do vintage clothes run small?](https://kitanesque.co.uk/do-vintage-clothes-run-small/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) · [Men’s jackets and coats](https://kitanesque.co.uk/product-category/men/mens-jackets-coats/) · [Every guide and data page](https://kitanesque.co.uk/guides/)
 
-Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 7 December 2026 (the newest piece in the figures).
+Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 9 December 2026 (the newest piece in the figures).
