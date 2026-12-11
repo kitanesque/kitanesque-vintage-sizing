@@ -4,7 +4,7 @@ description: "Flare, bootcut and straight jeans: hem and thigh measured, cut by 
 canonical_url: https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 9 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 10 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Flare vs Bootcut vs Straight Jeans: What’s the Difference? The Hem Measured
 
@@ -23,7 +23,7 @@ Medians are the middle pair of each group. “Middle half” is where half the p
 | Skinny & slim | 12 | 5.5″ (11″ round) | 5″–6″ | 4″–6.5″ | 9.5″ | 58 % | 6 |
 | Mom, boyfriend & tapered | 4 (too few to call a rule) | – | – | 5.5″–7.5″ | – | – | 1 |
 | Straight | 3 (too few to call a rule) | – | – | 6.5″–7.5″ | – | – | 3 |
-| Bootcut | 56 | 8.5″ (17″ round) | 7.5″–9″ | 6″–10.5″ | 11″ | 76 % | 40 |
+| Bootcut | 56 | 8.5″ (17″ round) | 7.5″–9″ | 6″–10.5″ | 11″ | 76 % | 39 |
 | Bootcut flare (both words) | 29 | 9″ (18″ round) | 9″–9.5″ | 4.5″–11″ | 11″ | 82 % | 18 |
 | Flare | 54 | 9.5″ (19″ round) | 9″–10″ | 7″–14″ | 10.5″ | 88 % | 34 |
 | Wide leg & baggy | 6 | 10″ (20″ round) | 7.5″–11″ | 7.5″–13.5″ | 12.5″ | 85 % | 5 |
@@ -106,7 +106,7 @@ More in [Women's skinny jeans](https://kitanesque.co.uk/product-category/women/w
 
 More in [Women's straight jeans](https://kitanesque.co.uk/product-category/women/womens-straight-jeans/)
 
-### Bootcut: 40 in stock
+### Bootcut: 39 in stock
 
 - [Roberto Cavalli Womens leopard print slim bootcut jeans low…](https://kitanesque.co.uk/product/roberto-cavalli-womens-leopard-print-slim-bootcut-jeans-low-rise-7-5-w29l34-uk8/) — hem 6″ · thigh 9.5″ · listed as UK 8 · £85.50
 - [Miss Me Y2K Womens low rise 7”embellished embroidered bootcut…](https://kitanesque.co.uk/product/miss-me-y2k-womens-low-rise-7embellished-embroidered-bootcut-jeans-w26l32-5-uk8/) — hem 6.5″ · thigh 10″ · listed as UK 8 · £45
@@ -147,7 +147,6 @@ More in [Women's straight jeans](https://kitanesque.co.uk/product-category/women
 - [Style & Co Y2K Mid 10.5”Rise Bootcut Jeans UK 14 W33 L33 Dark…](https://kitanesque.co.uk/product/style-co-y2k-mid-10-5rise-bootcut-jeans-uk-14-w33-l33-dark-wash-embroidered-pocket-stretch-denim/) — hem 9.5″ · thigh 12.5″ · listed as UK 14 · £21.50
 - [Sonoma Life+Style Y2K Mid 10”Rise Bootcut Jeans W34 L32 UK 16…](https://kitanesque.co.uk/product/sonoma-lifestyle-y2k-mid-10rise-bootcut-jeans-w34-l32-uk-16-embroidered-stitch-pocket-denim/) — hem 9.5″ · thigh 12.5″ · listed as UK 16 · £16
 - [U.S. Polo Assn Womens mid 9” rise bootcut jeans dark UK 16-18…](https://kitanesque.co.uk/product/u-s-polo-assn-womens-mid-9-rise-bootcut-jeans-dark-uk-16-18-w37l31-embroidered/) — hem 10″ · thigh 12.5″ · listed as UK 16–18 · £18
-- [Kut from the Kloth Womens Y2K Mid 10”Rise Bootcut Jeans W36…](https://kitanesque.co.uk/product/kut-from-the-kloth-womens-y2k-mid-10rise-bootcut-jeans-w36-l33-5-uk-16-18/) — hem 10″ · thigh 13″ · listed as UK 16–18 · £24
 
 More in [Women's flare jeans](https://kitanesque.co.uk/product-category/women/womens-flare-jeans/)
 

@@ -4,13 +4,13 @@ description: "EU, US and other sizes printed next to the UK size on real labels.
 canonical_url: https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/
 ---
 
-> Text copy of a Kitanesque page, taken on 9 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 10 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # EU 38 in UK Size? What Real Clothing Labels Say
 
-On the labels of our own pieces, EU 38 sat next to UK 10 on 4 and UK 12 on 2. Those are 6 of the 20 labels here that print an EU size beside a UK one. Across all 20, 13 follow the French scale (UK = EU − 28) and 7 the German scale (UK = EU − 26).
+On the labels of our own pieces, EU 38 sat next to UK 10 on 4 and UK 12 on 2. Those are 6 of the 21 labels here that print an EU size beside a UK one. Across all 21, 14 follow the French scale (UK = EU − 28) and 7 the German scale (UK = EU − 26).
 
-Counted from 48 size labels on our own pieces, in stock and sold, that print a size in two or more systems. All 27 labels with numbers are on women's pieces; our one men's label in the set prints letters only. Shoes are left out. A label seen on two listings of one brand with the same numbers counts once. Updated 7 December 2026; stock and prices are live.
+Counted from 49 size labels on our own pieces, in stock and sold, that print a size in two or more systems. All 28 labels with numbers are on women's pieces; our one men's label in the set prints letters only. Shoes are left out. A label seen on two listings of one brand with the same numbers counts once. Updated 10 December 2026; stock and prices are live.
 
 ## EU sizes and the UK number printed beside them
 
@@ -22,7 +22,7 @@ Each row is one EU number. The right-hand column is what the same tab printed fo
 | EU 36 | UK 8 ×2 · UK 10 ×1 | 3 | French scale / German scale |
 | EU 38 | UK 10 ×4 · UK 12 ×2 | 6 | French scale / German scale |
 | EU 40 | UK 14 ×1 · UK 12 ×1 | 2 | German scale / French scale |
-| EU 42 | UK 14 ×2 · UK 16 ×1 | 3 | French scale / German scale |
+| EU 42 | UK 14 ×3 · UK 16 ×1 | 4 | French scale / German scale |
 | EU 44 | UK 16 ×2 | 2 | French scale |
 | EU 46 | UK 20 ×2 | 2 | German scale |
 | EU 48 | UK 20 | 1 | French scale |
@@ -45,9 +45,9 @@ A label that says "EU" does not name the country. Brands use different scales un
 
 So the UK number gives the scale away. EU 38 beside UK 10 is French. EU 38 beside UK 12 is German.
 
-On our 20 labels: 13 French, 7 German. None followed the Italian scale (UK = IT − 32).
+On our 21 labels: 14 French, 7 German. None followed the Italian scale (UK = IT − 32).
 
-Andra's journal guide, [Italian, French and German sizes to UK, against the tape](https://kitanesque.co.uk/italian-french-german-sizes-to-uk/), reads a plain EU number the French way and then checks the tape. Read that way, 13 of our 20 labels agree with the UK number they print. The other 7 print the next UK size up. That is why the tape check matters.
+Andra's journal guide, [Italian, French and German sizes to UK, against the tape](https://kitanesque.co.uk/italian-french-german-sizes-to-uk/), reads a plain EU number the French way and then checks the tape. Read that way, 14 of our 21 labels agree with the UK number they print. The other 7 print the next UK size up. That is why the tape check matters.
 
 2 of our labels name the countries instead: Poetry (UK 16 · FR 44 · DE 42 · US 12); Louis Feraud (FR 40 · DE 38). French sits two above German on each, as on Sandro's chart.
 
@@ -67,6 +67,7 @@ Andra's journal guide, [Italian, French and German sizes to UK, against the tape
 | 38 | 12 | German scale | – | Pure Collection sold | UK 12 / US B / EU 38 | UK 10–12 |
 | 40 | 12 | French scale | – | Marks & Spencer sold | UK - 12 / EUR - 40 | UK 12 |
 | 40 | 14 | German scale | 10 | Clements Ribeiro sold | UK:14 / EURO:40 / USA:10 | UK 12–14 |
+| 42 | 14 | French scale | – | 4Th & Reckless | UK 14 · EU 42 (stored reading) | UK 14 |
 | 42 | 14 | French scale | – | St Michael sold | UK • 14 / EURO - 42 | UK 14 |
 | 42 | 14 | French scale | 10 | Whistles | UK14 EU42 US10 | UK 14 |
 | 42 | 16 | German scale | 14 | InWear sold | EUR 42 / USA 14 / UK 16 | UK 14–16 |
@@ -163,7 +164,7 @@ Our label reader works from photos. Small woven type can come out wrong. We keep
 
 Photos of the size tabs, with what we read on them. Each links to the piece.
 
-[Clements Ribeiro UK 12 · EU 38 · US 8 · listed as UK 8](https://kitanesque.co.uk/product/clements-ribeiro-custom-100-merino-knit-maxi-fitted-dress-uk-8-organza-flared/) [Whistles UK 14 · EU 42 · US 10 · listed as UK 14](https://kitanesque.co.uk/product/whistles-simone-flippy-dress-orange-red-uk-14-fit-flare-ruched-puff-sleeve/) [Poetry UK 16 · FR 44 · DE 42 · US 12 · listed as UK 14–16](https://kitanesque.co.uk/product/poetry-womens-100-cashmere-grey-taupe-oversized-jumper-open-back-uk-14-16/) [Cynthia Rowley · sold UK 20 · EU 46 · US 1X · AU 20 · CA 1X · listed as XL](https://kitanesque.co.uk/product/cynthia-rowley-womens-grey-oversized-wool-speckled-cowl-neck-chunky-jumper-xl/) [Seasalt UK 16 · EU 44 · listed as UK 16](https://kitanesque.co.uk/product/seasalt-cornwall-button-cardigan-uk-16-lavender-purple-wool-blend-cropped-crewneck-knit-jumper/) [Karen Millen EU 36 · US 4 · listed as UK 8](https://kitanesque.co.uk/product/karen-millen-100-silk-off-shoulder-asymmetrical-floral-ruffle-mini-dress-fitflare-s-uk8-romantic/) [InWear · sold UK 16 · EU 42 · US 14 · listed as UK 14–16](https://kitanesque.co.uk/product/inwear-womens-white-prairie-cotton-silk-lace-button-blouse-uk-14-16-sheer-shirt/) [Marks & Spencer UK 16 · EU 44 · listed as UK 14–16](https://kitanesque.co.uk/product/ms-womens-100-cashmere-fuchsia-boat-neck-back-zip-jumper-uk-14-16-luxury-knit/)
+[Clements Ribeiro UK 12 · EU 38 · US 8 · listed as UK 8](https://kitanesque.co.uk/product/clements-ribeiro-custom-100-merino-knit-maxi-fitted-dress-uk-8-organza-flared/) [Whistles UK 14 · EU 42 · US 10 · listed as UK 14](https://kitanesque.co.uk/product/whistles-simone-flippy-dress-orange-red-uk-14-fit-flare-ruched-puff-sleeve/) [Poetry UK 16 · FR 44 · DE 42 · US 12 · listed as UK 14–16](https://kitanesque.co.uk/product/poetry-womens-100-cashmere-grey-taupe-oversized-jumper-open-back-uk-14-16/) [Cynthia Rowley · sold UK 20 · EU 46 · US 1X · AU 20 · CA 1X · listed as XL](https://kitanesque.co.uk/product/cynthia-rowley-womens-grey-oversized-wool-speckled-cowl-neck-chunky-jumper-xl/) [4Th & Reckless UK 14 · EU 42 · listed as UK 14](https://kitanesque.co.uk/product/4th-reckless-camel-ribbed-knit-open-back-cropped-fitted-jumper-uk-14-split-cuff-flared-sleeve-top/) [Karen Millen EU 36 · US 4 · listed as UK 8](https://kitanesque.co.uk/product/karen-millen-100-silk-off-shoulder-asymmetrical-floral-ruffle-mini-dress-fitflare-s-uk8-romantic/) [InWear · sold UK 16 · EU 42 · US 14 · listed as UK 14–16](https://kitanesque.co.uk/product/inwear-womens-white-prairie-cotton-silk-lace-button-blouse-uk-14-16-sheer-shirt/) [Seasalt UK 16 · EU 44 · listed as UK 16](https://kitanesque.co.uk/product/seasalt-cornwall-button-cardigan-uk-16-lavender-purple-wool-blend-cropped-crewneck-knit-jumper/)
 
 ## In stock now, with an EU size on the label
 
@@ -174,6 +175,7 @@ Photos of the size tabs, with what we read on them. Each links to the piece.
 - [Clements Ribeiro Custom 100% Merino Knit Maxi Fitted Dress UK 8…](https://kitanesque.co.uk/product/clements-ribeiro-custom-100-merino-knit-maxi-fitted-dress-uk-8-organza-flared/) — label: UK:12 | EURO:38 | USA:8 · listed as UK 8 · £95
 - [Savida Blush Pink High Rise 12” Wide Leg Tailored Trousers UK…](https://kitanesque.co.uk/product/savida-blush-pink-high-rise-12-wide-leg-tailored-trousers-uk-10-w30-l29-soft-girl-y2k/) — label: EUR 38 · listed as UK 10 · £16
 - [Dorothy Perkins rose liquid metal strapless maxi fitted dress back train…](https://kitanesque.co.uk/product/dorothy-perkins-rose-liquid-metal-strapless-maxi-fitted-dress-back-train-uk-12/) — label: EURO 40 · listed as UK 12 · £22.50
+- [4th & Reckless Camel Ribbed Knit Open Back Cropped Fitted Jumper…](https://kitanesque.co.uk/product/4th-reckless-camel-ribbed-knit-open-back-cropped-fitted-jumper-uk-14-split-cuff-flared-sleeve-top/) — label: UK 14 · EU 42 · listed as UK 14 · £14
 - [C&A Womens Bootcut Flare Mid-High 10”rise blue jeans W33L31 UK 12-14…](https://kitanesque.co.uk/product/ca-womens-bootcut-flare-mid-high-10rise-blue-jeans-w33l31-uk-12-14-embroidered/) — label: EUR 42 · listed as UK 12–14 · £21.50
 - [Whistles Simone Flippy dress orange red UK 14 Fit& Flare Ruched…](https://kitanesque.co.uk/product/whistles-simone-flippy-dress-orange-red-uk-14-fit-flare-ruched-puff-sleeve/) — label: UK14 EU42 US10 · listed as UK 14 · £22.50
 - [M&S Womens 100% Cashmere Fuchsia Boat neck Back Zip Jumper UK…](https://kitanesque.co.uk/product/ms-womens-100-cashmere-fuchsia-boat-neck-back-zip-jumper-uk-14-16-luxury-knit/) — label: UK • 16 | EUR • 44 · listed as UK 14–16 · £34
@@ -200,11 +202,11 @@ UK 12 sat next to US 8 on 1 of our labels. Across all 13 labels of ours that pri
 
 ### What is EU 42 in UK size?
 
-On our labels, EU 42 sat next to UK 14 on 2 and UK 16 on 1. UK 14 is the French reading, UK 16 the German one. A label that names the countries settles it: one of ours prints UK 16 · FR 44 · DE 42 · US 12.
+On our labels, EU 42 sat next to UK 14 on 3 and UK 16 on 1. UK 14 is the French reading, UK 16 the German one. A label that names the countries settles it: one of ours prints UK 16 · FR 44 · DE 42 · US 12.
 
 ### Why do two labels give different UK sizes for the same EU number?
 
-Because "EU" is not one scale. Of our 20 labels that print a plain EU number beside a UK one, 13 follow the French scale and 7 the German one. A French 38 is a UK 10; a German 38 is a UK 12. None followed the Italian scale (UK = IT − 32). Within a brand the labels agreed: 5 of 5 brands with two or more labels used one scale every time.
+Because "EU" is not one scale. Of our 21 labels that print a plain EU number beside a UK one, 14 follow the French scale and 7 the German one. A French 38 is a UK 10; a German 38 is a UK 12. None followed the Italian scale (UK = IT − 32). Within a brand the labels agreed: 5 of 5 brands with two or more labels used one scale every time.
 
 ### Do labels convert S, M and L between countries?
 
@@ -218,7 +220,7 @@ It is the Mexican column, printed beside the letter. On our Zara and Bershka lab
 
 Every label on this page, one line each: brand, the line as read, each system's number, the EU scale, what we left out, the size we listed it as, in stock or sold, and a link. The wider label data (country, fibres, care, RN) is on the label-dating page.
 
-[kitanesque-label-size-systems.csv](https://kitanesque.co.uk/kitanesque-label-size-systems.csv) · 60 labels · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-label-size-systems.csv](https://kitanesque.co.uk/kitanesque-label-size-systems.csv) · 61 labels · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [Italian, French and German sizes to UK](https://kitanesque.co.uk/italian-french-german-sizes-to-uk/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/)
 

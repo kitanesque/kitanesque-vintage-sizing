@@ -4,7 +4,7 @@ description: "Vintage jeans by brand: label waist against the tape."
 canonical_url: https://kitanesque.co.uk/jeans-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 9 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-sizing-by-brand/](https://kitanesque.co.uk/jeans-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 10 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-sizing-by-brand/](https://kitanesque.co.uk/jeans-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Jeans Sizing by Brand
 
@@ -58,7 +58,7 @@ Shop jeans by cut: [Low-rise jeans](https://kitanesque.co.uk/product-category/wo
 
 ## Questions people ask
 
-**Do all jeans labels size the same?** No. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16. This page compares 169 pairs from 103 labels, each one measured flat on the table with the label in hand. 70 of them carry a W on the label and 58 a US, junior or European size; for the other 41 the label size is not on record, so they count for their tape measurements only.
+**Do all jeans labels size the same?** No. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16. This page compares 169 pairs from 103 labels, each one measured flat on the table with the label in hand. 70 of them carry a W on the label and 59 a US, junior or European size; for the other 40 the label size is not on record, so they count for their tape measurements only.
 
 **What UK size is a Miss Sixty W28?** On the 3 Miss Sixty W28 pairs we measured, the waistband was 30–32″ round, with a rise of 6–8.5″. We listed them as a UK 8–10. Jeans sit on the hips, so the waistband measures more than the natural waist it is made for.
 

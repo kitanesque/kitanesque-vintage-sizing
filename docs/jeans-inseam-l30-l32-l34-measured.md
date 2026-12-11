@@ -4,7 +4,7 @@ description: "What L30, L32 and L34 mean: the inside leg measured on our jeans."
 canonical_url: https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 9 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 10 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Do L30, L32 and L34 Mean on Jeans? Inseam Measured
 
@@ -55,7 +55,7 @@ Our bands take [New Look](https://help-uk.newlook.com/hc/en-gb/articles/44076862
 | Petite | 28″ (L28) | under 29″ | 23 | 13 % | 13 |
 | Short | 30″ (L30) | 29–30½″ | 69 | 40 % | 45 |
 | Regular | 32″ (L32) | 31–32½″ | 55 | 32 % | 35 |
-| Long | 34″ (L34) | 33–34½″ | 24 | 14 % | 15 |
+| Long | 34″ (L34) | 33–34½″ | 24 | 14 % | 14 |
 | Tall | 36″ (L36) | 35″ and over | 2 | 1 % | 1 |
 
 ## The label against the tape
@@ -252,7 +252,7 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 - [Cato Womens Y2K Mid 9.5”Rise Bootcut Jeans W32 L32.5 UK 10…](https://kitanesque.co.uk/product/cato-womens-y2k-mid-9-5rise-bootcut-jeans-w32-l32-5-uk-10-stretch-waist-denim/) — inside leg 32.5″ · listed as UK 10 · £21.50
 - [Unionbay Y2K Low 8.5”Rise Flare Jeans UK 10 W32 L32.5 Flap…](https://kitanesque.co.uk/product/unionbay-y2k-low-8-5rise-flare-jeans-uk-10-w32-l32-5-flap-button-pocket-tab-waistband-stretch-denim/) — inside leg 32.5″ · listed as UK 10 · £28.50
 
-### Long (33–34½″): 15 in stock
+### Long (33–34½″): 14 in stock
 
 - [Royalty Womens low rise 9.5” grey bootcut flared jeans W33 L33…](https://kitanesque.co.uk/product/royalty-womens-low-rise-9-5-grey-bootcut-flared-jeans-w33-l33-uk-14-embroidered/) — inside leg 33″ · listed as UK 14 · £31.50
 - [Kookai Womens embellished low rise 7.5” flare jeans blue 36/UK…](https://kitanesque.co.uk/product/kookai-womens-embellished-low-rise-7-5-flare-jeans-blue-36-uk-8-w29-l33-y2k/) — inside leg 33″ · listed as UK 8 · £38.50
@@ -262,7 +262,6 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 - [L.e.i. Y2K Low 9”Rise Flare Jeans W33 L33 UK 12 Koi Fish…](https://kitanesque.co.uk/product/l-e-i-y2k-low-9rise-flare-jeans-w33-l33-uk-12-koi-fish-studded-embroidered-pocket-dark-wash/) — inside leg 33″ · listed as UK 12 · £26
 - [L.E.I. Y2K Low 9”Rise Bootcut Flare Jeans W36 L33 UK 14 Light…](https://kitanesque.co.uk/product/l-e-i-y2k-low-9rise-bootcut-flare-jeans-w36-l33-uk-14-light-wash-embroidered-pocket-rhinestone/) — inside leg 33″ · listed as UK 14 · £25
 - [Miss Me Womens Low 7”Rise Straight Jeans W27 L33.5 UK 8 Y2K…](https://kitanesque.co.uk/product/miss-me-womens-low-7rise-straight-jeans-w27-l33-5-uk-8-y2k-embellished-pocket/) — inside leg 33.5″ · listed as UK 8 · £39.50
-- [Kut from the Kloth Womens Y2K Mid 10”Rise Bootcut Jeans W36…](https://kitanesque.co.uk/product/kut-from-the-kloth-womens-y2k-mid-10rise-bootcut-jeans-w36-l33-5-uk-16-18/) — inside leg 33.5″ · listed as UK 16–18 · £24
 - [John Galliano Y2K Low 7.5”Rise Bootcut Jeans UK 8 W27 L33.5…](https://kitanesque.co.uk/product/john-galliano-y2k-low-7-5rise-bootcut-jeans-uk-8-w27-l33-5-tall-blood-pearls-embroidered-daisy/) — inside leg 33.5″ · listed as UK 8 · £99
 - [Cruel Girl womens low rise 9” bootcut side slit flare jeans…](https://kitanesque.co.uk/product/cruel-girl-womens-low-rise-9-bootcut-side-slit-flare-jeans-tall-w35l34-uk-14-16/) — inside leg 34″ · listed as UK 14–16 · £37.50
 - [True Religion Womens Custom Hand Painted Bootcut Jeans W29L34…](https://kitanesque.co.uk/product/true-religion-womens-custom-hand-painted-bootcut-jeans-w29l34-uk-10-low-8-5rise/) — inside leg 34″ · listed as UK 10 · £55

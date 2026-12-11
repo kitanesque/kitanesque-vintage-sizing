@@ -4,15 +4,15 @@ description: "RN and CA numbers on our labels checked against the US and Canadia
 canonical_url: https://kitanesque.co.uk/who-made-it-rn-ca-numbers/
 ---
 
-> Text copy of a Kitanesque page, taken on 9 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 10 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Who Made It? RN and CA Numbers on Our Labels, Checked Against the Registers
 
-We looked up the 226 RN and CA numbers printed on 163 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 9 December 2026). For 99 of them, on 74 pieces, the register names the brand on the label or the company that holds that brand's numbers: 56 different numbers from 41 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
+We looked up the 228 RN and CA numbers printed on 164 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 10 December 2026). For 101 of them, on 75 pieces, the register names the brand on the label or the company that holds that brand's numbers: 58 different numbers from 42 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
 
 An RN or CA number on a label tells you which company holds that registration. It can be the maker, the importer, the distributor or the seller, so the tables give the holder as the register names it and say nothing more about the companies.
 
-The numbers are read from our own photos of each label. Updated 9 December 2026.
+The numbers are read from our own photos of each label. Updated 10 December 2026.
 
 ## Brands whose number sits under another name
 
@@ -30,7 +30,7 @@ On these labels the register gives the number to a company whose name is not the
 
 ## Every number we listed, brand by brand
 
-56 numbers (36 RN, 20 CA) from 41 brands, on 74 pieces, in stock and sold. A piece is linked while it is in stock.
+58 numbers (37 RN, 21 CA) from 42 brands, on 75 pieces, in stock and sold. A piece is linked while it is in stock.
 
 | Brand | Number | Registered to | Register | Our pieces |
 | --- | --- | --- | --- | --- |
@@ -74,6 +74,8 @@ On these labels the register gives the number to a company whose name is not the
 | **Jordan** | RN 56323 | Nike, Inc. | FTC, USA | Jordan Womens Faux Leather Cargo Trousers W34 L30.5 UK… |
 | **Karen Millen** | CA 58901 | Karen Millen Fashions Limited | Competition Bureau, Canada | Karen Millen Womens black lamb leather studded fitted biker… |
 | **Land Rover** | RN 141280 | Jaguar Land Rover North America, LLC | FTC, USA | Land Rover 100% Scottish Cashmere Scarf Blue Navy Check… |
+| **Liz Claiborne** | CA 16396 | Liz Claiborne Canada Inc. | Competition Bureau, Canada | Liz Claiborne Y2K Faux Suede Maxi Skirt UK 16-18 W35 Olive… |
+| **Liz Claiborne** | RN 52002 | Liz Claiborne Inc | FTC, USA | Liz Claiborne Y2K Faux Suede Maxi Skirt UK 16-18 W35 Olive… |
 | **Miss Sixty** | RN 103975 | Sixty USA, Inc. | FTC, USA | Miss Sixty Womens Low 9”Rise Cargo Military Trousers… |
 | **Newport News** | RN 82631 | Newport News Inc. | FTC, USA | Newport News Womens High Rise Leather Trousers W28L26… |
 | **Newport News** | RN 114261 | Newport News Holdings Corporation | FTC, USA | 1 sold |
@@ -103,17 +105,17 @@ The holder of a number can be the importer or the shop that sold the garment, an
 
 ## What we left out, and why
 
-Of the 226 numbers we read, 6 returned nothing from the register, 120 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
+Of the 228 numbers we read, 6 returned nothing from the register, 120 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
 
 ## Questions about RN and CA numbers
 
 ### What is an RN number on a clothing label?
 
-A Registered Identification Number, issued by the US Federal Trade Commission to US businesses that make, import, distribute or sell textile, wool or fur products. A business can print it on its labels instead of its company name. On our own labels, 36 RN numbers from 35 brands are registered to the brand or to the company that holds that brand's numbers.
+A Registered Identification Number, issued by the US Federal Trade Commission to US businesses that make, import, distribute or sell textile, wool or fur products. A business can print it on its labels instead of its company name. On our own labels, 37 RN numbers from 36 brands are registered to the brand or to the company that holds that brand's numbers.
 
 ### What is a CA number on a label?
 
-The Canadian equivalent: CA followed by five digits, issued by the Competition Bureau to Canadian makers, processors, finishers, importers and sellers of textile products, and used on the label in place of the company's name and postal address. Under the FTC rules a CA number cannot replace an RN or a company name on a US label. On our labels, 20 CA numbers from 20 brands are registered to the brand or to the company that holds its numbers.
+The Canadian equivalent: CA followed by five digits, issued by the Competition Bureau to Canadian makers, processors, finishers, importers and sellers of textile products, and used on the label in place of the company's name and postal address. Under the FTC rules a CA number cannot replace an RN or a company name on a US label. On our labels, 21 CA numbers from 21 brands are registered to the brand or to the company that holds its numbers.
 
 ### Does the RN number tell you who made the garment?
 
@@ -157,7 +159,7 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 
 ## In stock now, with a checked number
 
-43 pieces in stock with a listed number · show ▾
+44 pieces in stock with a listed number · show ▾
 
 - [Abercrombie&Fitch Womens Grey Cable Knit Mini Flare Knit…](https://kitanesque.co.uk/product/abercrombiefitch-womens-grey-cable-knit-mini-flare-knit-dress-rabbit-uk-10-12/) · CA 50316, RN 75654 · £40.50
 - [Abercrombie & Fitch Vintage 90s Cable Knit Cricket Jumper L…](https://kitanesque.co.uk/product/abercrombie-fitch-vintage-90s-cable-knit-cricket-jumper-l-yellow-cotton-v-neck-tennis-sweater/) · RN 75654 · £48.50
@@ -187,6 +189,7 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 - [Jordan Womens Faux Leather Cargo Trousers W34 L30.5 UK…](https://kitanesque.co.uk/product/jordan-womens-faux-leather-cargo-trousers-w34-l30-5-uk-14-16-black-purple-wide/) · CA 05553, RN 56323 · £42
 - [Karen Millen Womens black lamb leather studded fitted biker…](https://kitanesque.co.uk/product/karen-millen-womens-black-lamb-leather-studded-fitted-biker-buckle-jacket-uk-8/) · CA 58901 · £85.50
 - [Land Rover 100% Scottish Cashmere Scarf Blue Navy Check…](https://kitanesque.co.uk/product/land-rover-100-scottish-cashmere-scarf-blue-navy-check-fringed-unisex-wrap/) · RN 141280 · £31.50
+- [Liz Claiborne Y2K Faux Suede Maxi Skirt UK 16-18 W35 Olive…](https://kitanesque.co.uk/product/liz-claiborne-y2k-faux-suede-maxi-skirt-uk-16-18-w35-olive-khaki-panelled-flared-boho-fishtail/) · CA 16396, RN 52002 · £16
 - [Miss Sixty Womens Low 9”Rise Cargo Military Trousers…](https://kitanesque.co.uk/product/miss-sixty-womens-low-9rise-cargo-military-trousers-w26l31-5-uk-8-10-khaki-knit/) · RN 103975 · £67.50
 - [Newport News Womens High Rise Leather Trousers W28L26…](https://kitanesque.co.uk/product/newport-news-womens-high-rise-leather-trousers-w28l26-petite-uk-10-green-flare/) · RN 82631 · £41
 - [Northern Reflections Vintage 90s Snowman crewneck…](https://kitanesque.co.uk/product/northern-reflections-vintage-90s-snowman-crewneck-sweatshirt-m-uk-12-cream-white-christmas/) · CA 39123 · £21.50
@@ -207,6 +210,6 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 
 Every listed number, one line per piece, as a plain CSV file: brand, RN or CA, the number, the holder as the register prints it, whether the holder’s name carries the brand, the register link, in stock or sold, the date listed and a link. No prices.
 
-[kitanesque-rn-makers.csv](https://kitanesque.co.uk/kitanesque-rn-makers.csv) · 99 lines · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-rn-makers.csv](https://kitanesque.co.uk/kitanesque-rn-makers.csv) · 101 lines · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [Date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [How to tell if vintage designer clothing is real](https://kitanesque.co.uk/authentication/) · [Care labels, read](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/) · [Every guide and data page](https://kitanesque.co.uk/guides/)

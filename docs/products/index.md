@@ -6,9 +6,9 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 # Pieces in stock at Kitanesque
 
-439 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 9 December 2026.
+443 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 10 December 2026.
 
-## Jeans (109)
+## Jeans (108)
 
 - [7 For All Mankind Y2K Low 8.5”Rise Flare Jeans W30 L29 Petite UK 10-12 Embroidered Rhinestone Denim](7-for-all-mankind-y2k-low-8-5rise-flare-jeans-w30-l29-petite-uk-10-12-embroidered-rhinestone-denim.md) - UK10 · £39.50
 - [9th&Main womens low-mid rise 9” flare jeans petite W27 L28 UK 8-10 dark stitch](9thmain-womens-low-mid-rise-9-flare-jeans-petite-w27-l28-uk-8-10-dark-stitch.md) - UK10 · £19.50
@@ -54,7 +54,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [John Galliano Y2K Low 7”Rise Straight Jeans W27 L29.5 UK 8 Chunky Studded Zip Leather Embroidered](john-galliano-y2k-low-7rise-straight-jeans-w27-l29-5-uk-8-chunky-studded-zip-leather-embroidered.md) - UK8 · £86
 - [Jordache Womens Mid Rise 9” Bootcut Flare Jeans W32/36 L31.5 UK14-16 Flap Pocket](jordache-womens-mid-rise-9-bootcut-flare-jeans-w32-36-l31-5-uk14-16-flap-pocket.md) - UK14 · £27
 - [Kookai Womens embellished low rise 7.5” flare jeans blue 36/UK 8 W29 L33 Y2K](kookai-womens-embellished-low-rise-7-5-flare-jeans-blue-36-uk-8-w29-l33-y2k.md) - UK8 · £38.50
-- [Kut from the Kloth Womens Y2K Mid 10”Rise Bootcut Jeans W36 L33.5 UK 16-18](kut-from-the-kloth-womens-y2k-mid-10rise-bootcut-jeans-w36-l33-5-uk-16-18.md) - UK16 · £24
 - [L.A. Idol womens bootcut jeans Low rise 9.5” W37 L30.5 UK 18-20 embellished y2k](l-a-idol-womens-bootcut-jeans-low-rise-9-5-w37-l30-5-uk-18-20-embellished-y2k.md) - UK18 · £40.50
 - [L.E.I. Y2K Low 9”Rise Bootcut Flare Jeans W36 L33 UK 14 Light Wash Embroidered Pocket Rhinestone](l-e-i-y2k-low-9rise-bootcut-flare-jeans-w36-l33-uk-14-light-wash-embroidered-pocket-rhinestone.md) - UK14 · £25
 - [L.e.i. Y2K Low 8”Rise Flare Jeans W28 L34 UK 10 Tall Embroidered Light Acid Wash Hiphugger](l-e-i-y2k-low-8rise-flare-jeans-w28-l34-uk-10-tall-embroidered-light-acid-wash-hiphugger.md) - UK10 · £23
@@ -120,8 +119,9 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Wrangler Y2K Low 8.5”Rise Bootcut Jeans W28 L34.5 Tall UK 10 Tall Western W Pocket Contrast Stitch](wrangler-y2k-low-8-5rise-bootcut-jeans-w28-l34-5-tall-uk-10-tall-western-w-pocket-contrast-stitch.md) - UK10 · £21.50
 - [XFN Y2K Low 8.5”Rise Flare Jeans UK 8-10 Petite W29 L28.5 Embroidered Pocket Western Stretch 2008](xfn-y2k-low-8-5rise-flare-jeans-uk-8-10-petite-w29-l28-5-embroidered-pocket-western-stretch-2008.md) - UK10 · £21.50
 
-## Jumpers (36)
+## Jumpers (38)
 
+- [4th & Reckless Camel Ribbed Knit Open Back Cropped Fitted Jumper UK 14 Split Cuff Flared Sleeve Top](4th-reckless-camel-ribbed-knit-open-back-cropped-fitted-jumper-uk-14-split-cuff-flared-sleeve-top.md) - UK14 · £14
 - [Abercrombie & Fitch Vintage 90s Cable Knit Cricket Jumper L Yellow Cotton V Neck Tennis Sweater](abercrombie-fitch-vintage-90s-cable-knit-cricket-jumper-l-yellow-cotton-v-neck-tennis-sweater.md) - L · £48.50
 - [Absolut 100% Cashmere Womens blush pink embroidered rainbow fitted jumper UK 4-6-8](absolut-100-cashmere-womens-blush-pink-embroidered-rainbow-fitted-jumper-uk-6-8.md) - UK4 · £67.50
 - [Banana Republic Cotton V Neck Jumper S UK 8/10 Navy Blue Fitted Fine Knit Long Sleeve Top](banana-republic-cotton-v-neck-jumper-s-uk-8-10-navy-blue-fitted-fine-knit-long-sleeve-top.md) - UK10 · £10.50
@@ -150,6 +150,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Poetry Womens 100% cashmere grey taupe oversized jumper open back UK 14-16](poetry-womens-100-cashmere-grey-taupe-oversized-jumper-open-back-uk-14-16.md) - UK14 · £112.50
 - [Pure Collection Womens 100% Cashmere V Neck Jumper UK 12 Blue Relaxed Sweater](pure-collection-womens-100-cashmere-v-neck-jumper-uk-12-blue-relaxed-sweater.md) - UK12 · £30.50
 - [Repeat Womens Cashmere Silk V-Neck Slouchy Jumper Blush Pink UK 8-10 Luxury Knit](repeat-womens-cashmere-silk-v-neck-slouchy-jumper-blush-pink-uk-8-10-luxury-knit.md) - UK10 · £45
+- [River Island Grey Cable Knit Embellished Jumper UK 14/16 Pearl Rhinestone High Neck Chunky Knit](river-island-grey-cable-knit-embellished-jumper-uk-14-16-pearl-rhinestone-high-neck-chunky-knit.md) - UK14 · £16
 - [SOCCX Womens Shiny Black Hooded Pullover Windbreaker UK 8–12 Oversized Henley](soccx-womens-shiny-black-hooded-pullover-windbreaker-uk-8-12-oversized-henley.md) - UK8 · £31.50
 - [Sandwich Floral Print Grey Gradient Ombre Knit jumper Silk-Wool slouchy boat neck top UK 10-12](sandwich-womens-y2k-knit-floral-top-grey-cotton-silk-wool-long-sleeve-slouchy-m.md) - UK10 · £25
 - [Star Wars Darth Vader Christmas Jumper S/M I'm Your Father Red Knit Sweater](star-wars-darth-vader-christmas-jumper-s-m-im-your-father-red-knit-sweater.md) - M · £16
@@ -195,6 +196,42 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Zapa Paris teal ribbed maxi dress square neck minimalist bodycon Y2K 00s sheer summer](zapa-paris-teal-ribbed-maxi-dress-square-neck-minimalist-bodycon-y2k-00s-sheer-s.md) - S · £26.50
 - [Zara rust orange asymmetric zip one shoulder midi dress UK 8-10 grunge fitted](zara-rust-orange-asymmetric-zip-one-shoulder-midi-dress-uk-8-10-grunge-fitted.md) - UK10 · £18.50
 
+## Skirts (33)
+
+- [2000 Jeans Y2K Embroidered Denim Midi Fitted Pencil Skirt UK 6-8 W26 Floral Paisley Frayed Tinted](2000-jeans-y2k-embroidered-denim-midi-fitted-pencil-skirt-uk-6-8-w26-floral-paisley-frayed-tinted.md) - UK6 · £25
+- [Acne Studios Pacific Mix dark navy mini skirt S W26 Panelled Runway Preppy Sculptural party layer](acne-studios-pacific-mix-dark-navy-mini-skirt-s-w26-panelled-runway-preppy-sculptural-party-layer.md) - S · £130.50
+- [Braemar Womens Vintage Dog Print Wool Blend Pleated Mini Skirt Red UK10/S W29](braemar-womens-vintage-dog-print-wool-blend-pleated-mini-skirt-red-uk10-s-w29.md) - UK10 · £18
+- [Collection B Y2K Tan Suede Leather Midi Straight Skirt UK 16-18 W36 Boho Western](collection-b-y2k-tan-suede-leather-midi-straight-skirt-uk-16-18-w36-boho-western.md) - UK16 · £28.50
+- [Dolce&Gabbana custom floral paint embellished denim black mini skirt W26/29 UK 8](dolcegabbana-custom-floral-paint-embellished-denim-black-mini-skirt-w26-29-uk-8.md) - UK8 · £95
+- [Emotions Y2K Tweed A-Line Midi Skirt UK 8-10 W30 Brown Bird's Eye Wool Blend Dark Academia](emotions-y2k-tweed-a-line-midi-skirt-uk-8-10-w30-brown-birds-eye-wool-blend-dark-academia.md) - UK10 · £16
+- [Esprit y2k Low rise Denim Mini Skirt UK 8-10 W30 Zip Pockets Cargo grunge casual festival](esprit-jeans-womens-low-rise-denim-cargo-mini-skirt-uk10-w30-zip-pockets.md) - UK10 · £20.50
+- [Eve Y2K Denim Maxi Skirt W35 UK 16-18 Mermaid Fishtail Sequin Embroidered Embellished Taffeta Flare](eve-y2k-denim-maxi-skirt-w35-uk-16-18-mermaid-fishtail-sequin-embroidered-embellished-taffeta-flare.md) - UK16 · £48.50
+- [FDJ French Dressing Y2K Denim Midi Pencil Skirt Low Rise Jean Uk12 W31 street](fdj-french-dressing-y2k-denim-midi-pencil-skirt-low-rise-jean-uk12-w31-street-2.md) - UK12 · £27
+- [For Joseph Vintage Y2K Denim Trumpet Maxi Skirt UK 8-10 W29 Sweet Flare Godet Fishtail Light Wash](for-joseph-vintage-y2k-denim-trumpet-maxi-skirt-uk-8-10-w29-sweet-flare-godet-fishtail-light-wash.md) - UK10 · £41
+- [H.E Y2K Tiered Midi Skirt UK 8-10 W29 Ruffle Crochet Lace Boho Fairycore Taupe Flared Knit](h-e-y2k-tiered-midi-skirt-uk-8-10-w29-ruffle-crochet-lace-boho-fairycore-taupe-flared-knit.md) - UK10 · £30.50
+- [Hirsch Vintage White Linen Maxi Fishtail Skirt UK14-16 W32 Mermaid Flare Boho](hirsch-vintage-white-linen-maxi-fishtail-skirt-uk14-16-w32-mermaid-flare-boho.md) - UK14 · £25
+- [Isabel Marant W25 UK 8 Parma Blush Nude suede mini Ruffled Pleats flared skirt](isabel-marant-w25-uk-8-parma-blush-nude-suede-mini-ruffled-pleats-flared-skirt.md) - UK8 · £49.50
+- [Jacqui E Brown Boucle Wool Blend Midi Skirt UK 12 W32 Fishtail Flared Velvet Trim Y2K 2000s](jacqui-e-brown-boucle-wool-blend-midi-skirt-uk-12-w32-fishtail-flared-velvet-trim-y2k-2000s.md) - UK12 · £16
+- [Jalate Y2K Denim Maxi Skirt W33 UK 14 Frayed Raw Hem Front Split Whiskered Long Jean Skirt](jalate-y2k-denim-maxi-skirt-w33-uk-14-frayed-raw-hem-front-split-whiskered-long-jean-skirt.md) - UK14 · £19.50
+- [Jeanology Y2K Denim Maxi Skirt UK 10-12 W31 Mermaid Fishtail Panelled Godet Blue](jeanology-y2k-denim-maxi-skirt-uk-10-12-w31-mermaid-fishtail-panelled-godet-blue.md) - UK10 · £39.50
+- [Jigsaw Y2K Embroidered Corduroy Midi Skirt UK 8-10 W30 Lace Up A-Line Floral Boho Fairycore Grey](jigsaw-y2k-embroidered-corduroy-midi-skirt-uk-8-10-w30-lace-up-a-line-floral-boho-fairycore-grey.md) - UK10 · £32
+- [Lady Sansabelt Vintage 100% Wool Tartan Pleated Midi Skirt UK 6 W25 Burgundy Plaid 90s Flare Check](lady-sansabelt-vintage-100-wool-tartan-pleated-midi-skirt-uk-6-w25-burgundy-plaid-90s-flare-check.md) - UK6 · £33
+- [Liz Claiborne Y2K Faux Suede Maxi Skirt UK 16-18 W35 Olive Khaki Panelled Flared Boho Fishtail](liz-claiborne-y2k-faux-suede-maxi-skirt-uk-16-18-w35-olive-khaki-panelled-flared-boho-fishtail.md) - UK16 · £16
+- [Love Moschino Dark Denim Low Rise Ruffle Mini Fitted Skirt UK 8-10 W28 Y2K Preppy](love-moschino-dark-denim-low-rise-ruffle-mini-fitted-skirt-uk-8-10-w28-y2k-preppy.md) - UK10 · £22.50
+- [Love Moschino Womens Low Rise Black Cargo Mini Fitted Skirt Gold Logo UK8-10 W29](love-moschino-womens-low-rise-black-cargo-mini-fitted-skirt-gold-logo-uk8-10-w29.md) - UK10 · £25
+- [No Boundaries Womens Y2K Denim Low Rise Maxi Bleach Skirt UK16-18 W37 Stitch](no-boundaries-womens-y2k-denim-low-rise-maxi-bleach-skirt-uk16-18-w37-stitch.md) - UK16 · £22.50
+- [No Fuze Y2K Denim Low rise Maxi Skirt UK 12-14 W31 Fleur De Lis Embroidered Pocket Whiskered](no-fuze-y2k-denim-low-rise-maxi-skirt-uk-12-14-w31-fleur-de-lis-embroidered-pocket-whiskered.md) - UK12 · £19.50
+- [Odille Anthropologie Plaid A-Line Midi Flare Skirt UK 10 W31 Wool Blend Floral Trim Y2K Check](odille-anthropologie-plaid-a-line-midi-flare-skirt-uk-10-w31-wool-blend-floral-trim-y2k-check.md) - UK10 · £32
+- [Phaze Gothic Lolita Red Satin Black Lace Midi Skirt UK 14 W32 Bow Ruffle Hem](phaze-gothic-lolita-red-satin-black-lace-midi-skirt-uk-14-w32-bow-ruffle-hem.md) - UK14 · £21.50
+- [Point Zero Y2K Embroidered Denim Maxi Skirt UK 10/12 W31 Floral Slit Long Jean](point-zero-y2k-embroidered-denim-maxi-skirt-uk-10-12-w31-floral-slit-long-jean.md) - UK10 · £27
+- [Preppy Schoolgirl Tennis Flare black grey tartan pleated mini skirt UK 8 W26](preppy-schoolgirl-tennis-flare-black-grey-tartan-pleated-mini-skirt-uk-8-w26.md) - UK8 · £13.50
+- [Summit Sportwear Vintage 70s Plaid A-Line Midi Tartan Skirt W31 UK 10-12 Rope Bead Belt Boho](summit-sportwear-vintage-70s-plaid-a-line-midi-tartan-skirt-w31-uk-10-12-rope-bead-belt-boho.md) - UK10 · £30.50
+- [Suzy Shier Y2K Tweed Maxi Skirt UK 8-10 W30 Brown Herringbone Asymmetric Raw Boho Wooden Bead](suzy-shier-y2k-tweed-maxi-skirt-uk-8-10-w30-brown-herringbone-asymmetric-raw-boho-wooden-bead.md) - UK10 · £28.50
+- [Très You Y2K Tweed Chunky Bouclé Midi Trumpet Skirt UK 8 W29 Flared Pink Purple Brown Check Preppy](tres-you-y2k-tweed-chunky-boucle-midi-trumpet-skirt-uk-8-w29-flared-pink-purple-brown-check-preppy.md) - UK8 · £16
+- [Vintage Houndstooth Check Woolen A-Line Midi Skirt W31 UK 10-12 Burgundy Navy 90s Preppy](vintage-houndstooth-check-woolen-a-line-midi-skirt-w31-uk-10-12-burgundy-navy-90s-preppy.md) - UK10 · £16
+- [Vintage Wallis Womens Floral Full Midi Pleated Skirt UK8/S W26 100% Viscose](vintage-wallis-womens-floral-full-midi-pleated-skirt-uk8-s-w26-100-viscose.md) - UK8 · £22.50
+- [Zoe Womens Low Rise Embellished Denim Mini Skirt UK 8-10 W30 Beaded Sequin Raw](zoe-womens-low-rise-embellished-denim-mini-skirt-uk-8-10-w30-beaded-sequin-raw.md) - UK10 · £18
+
 ## Tops (31)
 
 - [ASOS womens Metallic Knit Cropped Cami Top Bronze Shimmer Y2K UK10 clubwear glam](asos-womens-metallic-knit-cropped-cami-top-bronze-shimmer-y2k-uk10-clubwear-glam-2.md) - UK10 · £11.50
@@ -228,39 +265,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Y2K womens Off Shoulder Ruched Stretch Fitted Draped Top Blue UK6-8 summer glam](y2k-womens-off-shoulder-ruched-stretch-fitted-draped-top-blue-uk6-8-summer-glam-2.md) - UK6 · £15
 - [Zara womens Asymmetric Drape Cowl Neck Sleeveless Top Nude UK 8-10 Y2K indie](zara-womens-asymmetric-drape-cowl-neck-sleeveless-top-nude-uk-8-10-y2k-indie-2.md) - UK10 · £15
 - [Zuiki womens Y2K Metallic Glitter Fitted Crop tank Top Silver Sparkle UK 6-8](zuiki-womens-y2k-metallic-glitter-fitted-crop-tank-top-silver-sparkle-uk-6-8.md) - UK6 · £13.50
-
-## Skirts (30)
-
-- [Acne Studios Pacific Mix dark navy mini skirt S W26 Panelled Runway Preppy Sculptural party layer](acne-studios-pacific-mix-dark-navy-mini-skirt-s-w26-panelled-runway-preppy-sculptural-party-layer.md) - S · £130.50
-- [Braemar Womens Vintage Dog Print Wool Blend Pleated Mini Skirt Red UK10/S W29](braemar-womens-vintage-dog-print-wool-blend-pleated-mini-skirt-red-uk10-s-w29.md) - UK10 · £18
-- [Collection B Y2K Tan Suede Leather Midi Straight Skirt UK 16-18 W36 Boho Western](collection-b-y2k-tan-suede-leather-midi-straight-skirt-uk-16-18-w36-boho-western.md) - UK16 · £28.50
-- [Dolce&Gabbana custom floral paint embellished denim black mini skirt W26/29 UK 8](dolcegabbana-custom-floral-paint-embellished-denim-black-mini-skirt-w26-29-uk-8.md) - UK8 · £95
-- [Emotions Y2K Tweed A-Line Midi Skirt UK 8-10 W30 Brown Bird's Eye Wool Blend Dark Academia](emotions-y2k-tweed-a-line-midi-skirt-uk-8-10-w30-brown-birds-eye-wool-blend-dark-academia.md) - UK10 · £16
-- [Esprit y2k Low rise Denim Mini Skirt UK 8-10 W30 Zip Pockets Cargo grunge casual festival](esprit-jeans-womens-low-rise-denim-cargo-mini-skirt-uk10-w30-zip-pockets.md) - UK10 · £20.50
-- [Eve Y2K Denim Maxi Skirt W35 UK 16-18 Mermaid Fishtail Sequin Embroidered Embellished Taffeta Flare](eve-y2k-denim-maxi-skirt-w35-uk-16-18-mermaid-fishtail-sequin-embroidered-embellished-taffeta-flare.md) - UK16 · £48.50
-- [FDJ French Dressing Y2K Denim Midi Pencil Skirt Low Rise Jean Uk12 W31 street](fdj-french-dressing-y2k-denim-midi-pencil-skirt-low-rise-jean-uk12-w31-street-2.md) - UK12 · £27
-- [For Joseph Vintage Y2K Denim Trumpet Maxi Skirt UK 8-10 W29 Sweet Flare Godet Fishtail Light Wash](for-joseph-vintage-y2k-denim-trumpet-maxi-skirt-uk-8-10-w29-sweet-flare-godet-fishtail-light-wash.md) - UK10 · £41
-- [H.E Y2K Tiered Midi Skirt UK 8-10 W29 Ruffle Crochet Lace Boho Fairycore Taupe Flared Knit](h-e-y2k-tiered-midi-skirt-uk-8-10-w29-ruffle-crochet-lace-boho-fairycore-taupe-flared-knit.md) - UK10 · £30.50
-- [Hirsch Vintage White Linen Maxi Fishtail Skirt UK14-16 W32 Mermaid Flare Boho](hirsch-vintage-white-linen-maxi-fishtail-skirt-uk14-16-w32-mermaid-flare-boho.md) - UK14 · £25
-- [Isabel Marant W25 UK 8 Parma Blush Nude suede mini Ruffled Pleats flared skirt](isabel-marant-w25-uk-8-parma-blush-nude-suede-mini-ruffled-pleats-flared-skirt.md) - UK8 · £49.50
-- [Jacqui E Brown Boucle Wool Blend Midi Skirt UK 12 W32 Fishtail Flared Velvet Trim Y2K 2000s](jacqui-e-brown-boucle-wool-blend-midi-skirt-uk-12-w32-fishtail-flared-velvet-trim-y2k-2000s.md) - UK12 · £16
-- [Jalate Y2K Denim Maxi Skirt W33 UK 14 Frayed Raw Hem Front Split Whiskered Long Jean Skirt](jalate-y2k-denim-maxi-skirt-w33-uk-14-frayed-raw-hem-front-split-whiskered-long-jean-skirt.md) - UK14 · £19.50
-- [Jeanology Y2K Denim Maxi Skirt UK 10-12 W31 Mermaid Fishtail Panelled Godet Blue](jeanology-y2k-denim-maxi-skirt-uk-10-12-w31-mermaid-fishtail-panelled-godet-blue.md) - UK10 · £39.50
-- [Jigsaw Y2K Embroidered Corduroy Midi Skirt UK 8-10 W30 Lace Up A-Line Floral Boho Fairycore Grey](jigsaw-y2k-embroidered-corduroy-midi-skirt-uk-8-10-w30-lace-up-a-line-floral-boho-fairycore-grey.md) - UK10 · £32
-- [Lady Sansabelt Vintage 100% Wool Tartan Pleated Midi Skirt UK 6 W25 Burgundy Plaid 90s Flare Check](lady-sansabelt-vintage-100-wool-tartan-pleated-midi-skirt-uk-6-w25-burgundy-plaid-90s-flare-check.md) - UK6 · £33
-- [Love Moschino Dark Denim Low Rise Ruffle Mini Fitted Skirt UK 8-10 W28 Y2K Preppy](love-moschino-dark-denim-low-rise-ruffle-mini-fitted-skirt-uk-8-10-w28-y2k-preppy.md) - UK10 · £22.50
-- [Love Moschino Womens Low Rise Black Cargo Mini Fitted Skirt Gold Logo UK8-10 W29](love-moschino-womens-low-rise-black-cargo-mini-fitted-skirt-gold-logo-uk8-10-w29.md) - UK10 · £25
-- [No Boundaries Womens Y2K Denim Low Rise Maxi Bleach Skirt UK16-18 W37 Stitch](no-boundaries-womens-y2k-denim-low-rise-maxi-bleach-skirt-uk16-18-w37-stitch.md) - UK16 · £22.50
-- [Odille Anthropologie Plaid A-Line Midi Flare Skirt UK 10 W31 Wool Blend Floral Trim Y2K Check](odille-anthropologie-plaid-a-line-midi-flare-skirt-uk-10-w31-wool-blend-floral-trim-y2k-check.md) - UK10 · £32
-- [Phaze Gothic Lolita Red Satin Black Lace Midi Skirt UK 14 W32 Bow Ruffle Hem](phaze-gothic-lolita-red-satin-black-lace-midi-skirt-uk-14-w32-bow-ruffle-hem.md) - UK14 · £21.50
-- [Point Zero Y2K Embroidered Denim Maxi Skirt UK 10/12 W31 Floral Slit Long Jean](point-zero-y2k-embroidered-denim-maxi-skirt-uk-10-12-w31-floral-slit-long-jean.md) - UK10 · £27
-- [Preppy Schoolgirl Tennis Flare black grey tartan pleated mini skirt UK 8 W26](preppy-schoolgirl-tennis-flare-black-grey-tartan-pleated-mini-skirt-uk-8-w26.md) - UK8 · £13.50
-- [Summit Sportwear Vintage 70s Plaid A-Line Midi Tartan Skirt W31 UK 10-12 Rope Bead Belt Boho](summit-sportwear-vintage-70s-plaid-a-line-midi-tartan-skirt-w31-uk-10-12-rope-bead-belt-boho.md) - UK10 · £30.50
-- [Suzy Shier Y2K Tweed Maxi Skirt UK 8-10 W30 Brown Herringbone Asymmetric Raw Boho Wooden Bead](suzy-shier-y2k-tweed-maxi-skirt-uk-8-10-w30-brown-herringbone-asymmetric-raw-boho-wooden-bead.md) - UK10 · £28.50
-- [Très You Y2K Tweed Chunky Bouclé Midi Trumpet Skirt UK 8 W29 Flared Pink Purple Brown Check Preppy](tres-you-y2k-tweed-chunky-boucle-midi-trumpet-skirt-uk-8-w29-flared-pink-purple-brown-check-preppy.md) - UK8 · £16
-- [Vintage Houndstooth Check Woolen A-Line Midi Skirt W31 UK 10-12 Burgundy Navy 90s Preppy](vintage-houndstooth-check-woolen-a-line-midi-skirt-w31-uk-10-12-burgundy-navy-90s-preppy.md) - UK10 · £16
-- [Vintage Wallis Womens Floral Full Midi Pleated Skirt UK8/S W26 100% Viscose](vintage-wallis-womens-floral-full-midi-pleated-skirt-uk8-s-w26-100-viscose.md) - UK8 · £22.50
-- [Zoe Womens Low Rise Embellished Denim Mini Skirt UK 8-10 W30 Beaded Sequin Raw](zoe-womens-low-rise-embellished-denim-mini-skirt-uk-8-10-w30-beaded-sequin-raw.md) - UK10 · £18
 
 ## Sweatshirts (24)
 
@@ -353,6 +357,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Fabbri Vintage Toscana Shearling Coat Penny Lane Suede Sheepskin Oversized UK 12-16 Beige](fabbri-vintage-toscana-shearling-coat-penny-lane-suede-sheepskin-oversized-uk-12-16-beige.md) - UK12 · £198
 - [Illusion Vintage 90s Olive Green Genuine Leather Longline Fitted Blazer Coat UK 12-14](illusion-vintage-90s-olive-green-genuine-leather-longline-fitted-blazer-coat-uk-12-14.md) - UK12 · £49.50
 - [Jonathan Michael Vintage 80s Wool Swing Coat Black Velvet Braid Trim Double Breasted UK 16-18](jonathan-michael-vintage-80s-wool-swing-coat-black-velvet-braid-trim-double-breasted-uk-16-18.md) - UK16 · £43
+- [KBNE Beige Faux Shearling Chunky Aviator Jacket UK 8-10 Curly Sherpa Cropped Suede Effect Coat](kbne-beige-faux-shearling-chunky-aviator-jacket-uk-8-10-curly-sherpa-cropped-suede-effect-coat.md) - UK8 · £30.50
 - [Kesta London womens wool cashmere oversized coat UK 16-18 raspberry red jacket](kesta-london-womens-wool-cashmere-oversized-coat-uk-16-18-raspberry-red-jacket.md) - UK16 · £34
 - [Laguna Y2K Chunky Faux Shearling Hooded Penny Lane Fitted Midi Coat UK 8/10 Brown Fur Afghan Boho](laguna-y2k-chunky-faux-shearling-hooded-penny-lane-fitted-midi-coat-uk-8-10-brown-fur-afghan-boho.md) - UK10 · £31.50
 - [Marithé+François Girbaud Womens black wool ruffle fitted coat UK 8-10 jacket](marithefrancois-girbaud-womens-black-wool-ruffle-fitted-coat-uk-8-10-jacket.md) - UK10 · £171
@@ -360,12 +365,11 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Pink Jeans Womens button denim fitted trench coat belted long jacket UK 10-12](pink-jeans-womens-button-denim-fitted-trench-coat-belted-long-jacket-uk-10-12.md) - UK10 · £25
 - [Rolf Schulte Reversible Oversized Blue Arctic Fox Fur Trim Sheared Rabbit Fur Coat UK 14-16 Black Brown](rolf-schulte-reversible-oversized-blue-arctic-fox-fur-trim-sheared-rabbit-fur-coat-uk-14-16-black-brown.md) - UK14 · £225
 - [Thomas Jeans Womens Blue Denim Belted Midi Button Trench Coat belt UK 10-12](thomas-jeans-womens-blue-denim-belted-midi-button-trench-coat-belt-uk-10-12.md) - UK10 · £25
-- [Utex Design Y2K Faux Suede Shaggy Shearling Coat Faux Fur Trim Penny Lane Afghan Brown UK 12-14](utex-design-y2k-faux-suede-shaggy-shearling-coat-faux-fur-trim-penny-lane-afghan-brown-uk-12-14.md) - UK12 · £39.50
 - [Vintage Y2K Faux Suede Shaggy Fur Afghan Penny Lane Long Coat UK 12 Floral Cut Boho Beige](vintage-y2k-faux-suede-shaggy-fur-afghan-penny-lane-long-coat-uk-12-floral-cut-boho-beige.md) - UK12 · £57.50
 - [Womens Brown Merino Wool Knit Fitted Coat Fur Penny Lane Afghan Cardigan UK 8-10](womens-brown-merino-wool-knit-fitted-coat-fur-penny-lane-afghan-cardigan-uk-8-10.md) - UK10 · £67.50
 - [Y2K Cream Blue Fox & Rabbit Fur Lambskin Leather Patchwork Button Jacket UK 8-10 Penny Lane Boho Coat](y2k-cream-blue-fox-rabbit-fur-lambskin-leather-patchwork-button-jacket-uk-8-10-penny-lane-boho-coat.md) - UK10 · £99
 
-## Jackets (20)
+## Jackets (21)
 
 - [Atelier Lila Womens 100% wool multicolour paisley open front jacket UK 8-12](atelier-lila-womens-100-wool-multicolour-paisley-open-front-jacket-uk-8-12.md) - UK12 · £58.50
 - [Atlas Mens Vintage Denim Button Trucker Outdoor Oversized Embroidered Jacket M](atlas-mens-vintage-denim-button-trucker-outdoor-oversized-embroidered-jacket-m.md) - M · £27
@@ -379,6 +383,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Frooty Beauty Womens White Leather Biker Zip Fitted Jacket UK 12-14 Moto Racer](frooty-beauty-womens-white-leather-biker-zip-fitted-jacket-uk-12-14-moto-racer.md) - UK12 · £112.50
 - [George n Martha Y2K Red Burgundy Buffalo Leather Jacket UK 12 Fitted Moto Racer Mandarin Vintage](george-n-martha-y2k-red-burgundy-buffalo-leather-jacket-uk-12-fitted-moto-racer-mandarin-vintage.md) - UK12 · £48.50
 - [Karen Millen Womens black lamb leather studded fitted biker buckle jacket UK 8](karen-millen-womens-black-lamb-leather-studded-fitted-biker-buckle-jacket-uk-8.md) - UK8 · £85.50
+- [Lady Hathaway Y2K Brown Chunky Cable Knit Faux Suede Fitted Jacket UK 6-8 Fleece Oversized Collar](lady-hathaway-y2k-brown-chunky-cable-knit-faux-suede-fitted-jacket-uk-6-8-fleece-oversized-collar.md) - UK6 · £22.50
 - [M.O.D Miracle of Denim Leather Biker Fitted Zip Jacket UK 8-10 Dark Grey Distressed Lambskin Moto](m-o-d-miracle-of-denim-leather-biker-fitted-zip-jacket-uk-8-10-dark-grey-distressed-lambskin-moto.md) - UK10 · £58.50
 - [Mango MNG Brown Leather Biker Jacket Size S UK 8-10 Genuine Leather Moto Asymmetric Zip Y2K](mango-mng-brown-leather-biker-jacket-size-s-uk-8-10-genuine-leather-moto-asymmetric-zip-y2k.md) - UK10 · £39.50
 - [Mathilde Womens Cropped Cape Sleeve Biker Jacket Red Rose Embroidered M y2k](mathilde-womens-cropped-cape-sleeve-biker-jacket-red-rose-embroidered-m-y2k.md) - M · £153
@@ -406,7 +411,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Vintage Wool Blend Fair Isle Bucket Hat Cream Knit Winter Nordic Y2K Unisex](vintage-wool-blend-fair-isle-bucket-hat-cream-knit-winter-nordic-y2k-unisex.md) - £16
 - [Vintage black genuine leather gloves UK 8-10 classic fitted wrist buckle flare slit gloves](vintage-womens-black-genuine-leather-gloves-s-fitted-wrist-buckle-flare-slit.md) - UK10 · £21.50
 
-## Shirts & blouses (15)
+## Shirts & blouses (14)
 
 - [Hollister Womens Boxy Crochet Button Shirt S UK 8/10 Pink White Open Knit Cami](hollister-womens-boxy-crochet-button-shirt-s-uk-8-10-pink-white-open-knit-cami.md) - UK10 · £16
 - [Indian Summer Womens 90s pink floral button shirt UK 12–14 oversized boho blouse](indian-summer-womens-90s-pink-floral-button-shirt-uk-12-14-oversized-boho-blouse.md) - UK12 · £11
@@ -415,7 +420,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Oscar de la Renta Mens 90s Cotton Short Sleeve Button Shirt White Monogram L](oscar-de-la-renta-mens-90s-cotton-short-sleeve-button-shirt-white-monogram-l.md) - L · £22.50
 - [Paradise Coves 90s mens lime green silk cotton camp collar button shirt XL](paradise-coves-90s-mens-lime-green-silk-cotton-camp-collar-button-shirt-xl.md) - XL · £16
 - [Rip Surf 90s mens Hawaiian button shirt L mauve tropical cameleon print cuban](rip-surf-90s-mens-hawaiian-button-shirt-l-mauve-tropical-cameleon-print-cuban.md) - L · £13.50
-- [Sandro Paris Womens red 100% silk blouse UK 8-10 oversized puff ruffle floral](sandro-paris-womens-red-100-silk-blouse-uk-8-10-oversized-puff-ruffle-floral.md) - UK10 · £18.50
 - [St Michael Womens 90s Pastel Blue Cotton Oversized Button Shirt UK 14 Soft girl](st-michael-womens-90s-pastel-blue-cotton-oversized-button-shirt-uk-14-soft-girl.md) - UK14 · £13.50
 - [TOG24 Mens Red Navy Check Flannel Button Shirt M Oversized Tartan Streetwear](tog24-mens-red-navy-check-flannel-button-shirt-m-oversized-tartan-streetwear-2.md) - M · £13.50
 - [Transformazioni Tessili floral rust print cotton shirt UK 10-12 Made in Italy retro 90s boho](transformazioni-tessili-floral-rusty-orange-100-cotton-button-shirt-blouse-uk-12-14.md) - UK10 · £11
@@ -423,22 +427,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Walt Disney Mickey’s Splashers J.G. Hook 90s mens blue yellow oversized shirt M](walt-disney-mickeys-splashers-j-c-hook-90s-mens-blue-yellow-oversized-shirt-m.md) - M · £22.50
 - [Womens Abstract Floral Sheer Button Shirt Blouse UK12-14 Cottagecore Boho Pink](womens-abstract-floral-sheer-button-shirt-blouse-uk12-14-cottagecore-boho-pink.md) - UK12 · £15
 - [Womens Botanical Floral Fitted Button Shirt Sleeveless Top Blouse Green UK 12-14](womens-botanical-floral-fitted-button-shirt-sleeveless-top-blouse-green-uk-12-14.md) - UK12 · £18.50
-
-## Bags (13)
-
-- [Alexander McQueen Cream Leather Fold Over Clutch Bag Gold Hardware Ivory Envelope with Dust Bag](alexander-mcqueen-cream-leather-fold-over-clutch-bag-gold-hardware-ivory-envelope-with-dust-bag.md) - £112.50
-- [Alexander McQueen Flapper Novak Leather Shoulder large Handbag Black Gold 2008](alexander-mcqueen-flapper-novak-leather-shoulder-large-handbag-black-gold-2008.md) - £252
-- [Coach Hadley Exotic Python Leather Tote Duffle Extra Large Shoulder Bag Beige](coach-hadley-exotic-python-leather-tote-duffle-extra-large-shoulder-bag-beige.md) - £76.50
-- [Coach Legacy Mini Hamptons Market Tote 9846 tan leather bag Satchel Bag Purse](coach-legacy-mini-hamptons-market-tote-9846-tan-leather-bag-satchel-bag-purse.md) - £72
-- [Coach Madison 17016 Ivory Leather Drawstring Shoulder Hobo Bag Slouchy Logo](coach-madison-17016-ivory-leather-drawstring-shoulder-hobo-bag-slouchy-logo.md) - £121.50
-- [Coach Metro Horse & Carriage Large Tote Bag Beige Crossgrain Leather Shopper](coach-metro-horse-carriage-large-tote-bag-beige-crossgrain-leather-shopper.md) - £67.50
-- [Coach Vintage 1998 Tribeca Shopper Tote J8E-9098 Brown Leather Shoulder Bag 90s Y2K](coach-vintage-1998-tribeca-shopper-tote-j8e-9098-brown-leather-shoulder-bag-90s-y2k.md) - £70
-- [Coach Vintage 2001 Canvas Chunky Buckle Leather Saddle Flap Messenger Crossbody Bag Cream](coach-vintage-2001-canvas-chunky-buckle-leather-saddle-flap-messenger-crossbody-bag-cream.md) - £94.50
-- [Coach Voyager Signature Jacquard Large Tote Khaki Tan Leather Monogram Y2K Shoulder Bag Shopper](coach-voyager-signature-jacquard-large-tote-khaki-tan-leather-monogram-y2k-shoulder-bag-shopper.md) - £61
-- [Custom Suede leather Utility Belt Festival Pocket Waist Bag Burning Man W27-31 UK8-10 Biker](custom-womens-suede-leather-utility-belt-festival-pocket-waist-bag-adjustable.md) - UK10 · £75
-- [Moyna vintage silver beaded evening clutch bag hand embellished occasion purse](moyna-vintage-silver-beaded-evening-clutch-bag-hand-embellished-occasion-purse.md) - £40.50
-- [Vintage 90s Furla Y2K Brown Pebbled Leather Slouchy Hobo Shoulder Bag O-Ring](vintage-90s-furla-y2k-brown-pebbled-leather-slouchy-hobo-shoulder-bag-o-ring.md) - £130.50
-- [Vivienne Westwood Jasmin Dusty Pink Pebble Leather Orb Handbag Shoulder Bag](vivienne-westwood-jasmin-dusty-pink-pebble-leather-orb-handbag-shoulder-bag.md) - £292.50
 
 ## Trousers (13)
 
@@ -455,6 +443,21 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Sahara Vintage Real Leather Trousers Mid 10.5”Rise W31 L28.5 UK 12 Black Straight Leg Y2K Biker](sahara-vintage-real-leather-trousers-mid-10-5rise-w31-l28-5-uk-12-black-straight-leg-y2k-biker.md) - UK12 · £34
 - [Savida Blush Pink High Rise 12” Wide Leg Tailored Trousers UK 10 W30 L29 Soft girl Y2K](savida-blush-pink-high-rise-12-wide-leg-tailored-trousers-uk-10-w30-l29-soft-girl-y2k.md) - UK10 · £16
 - [Sutton Studio Womens Gold Leather Trousers W31 L31 UK 14 High 11.5”Rise Straight](sutton-studio-womens-gold-leather-trousers-w31-l31-uk-14-high-11-5rise-straight.md) - UK14 · £41
+
+## Bags (12)
+
+- [Alexander McQueen Cream Leather Fold Over Clutch Bag Gold Hardware Ivory Envelope with Dust Bag](alexander-mcqueen-cream-leather-fold-over-clutch-bag-gold-hardware-ivory-envelope-with-dust-bag.md) - £112.50
+- [Alexander McQueen Flapper Novak Leather Shoulder large Handbag Black Gold 2008](alexander-mcqueen-flapper-novak-leather-shoulder-large-handbag-black-gold-2008.md) - £252
+- [Coach Hadley Exotic Python Leather Tote Duffle Extra Large Shoulder Bag Beige](coach-hadley-exotic-python-leather-tote-duffle-extra-large-shoulder-bag-beige.md) - £76.50
+- [Coach Legacy Mini Hamptons Market Tote 9846 tan leather bag Satchel Bag Purse](coach-legacy-mini-hamptons-market-tote-9846-tan-leather-bag-satchel-bag-purse.md) - £72
+- [Coach Madison 17016 Ivory Leather Drawstring Shoulder Hobo Bag Slouchy Logo](coach-madison-17016-ivory-leather-drawstring-shoulder-hobo-bag-slouchy-logo.md) - £121.50
+- [Coach Metro Horse & Carriage Large Tote Bag Beige Crossgrain Leather Shopper](coach-metro-horse-carriage-large-tote-bag-beige-crossgrain-leather-shopper.md) - £67.50
+- [Coach Vintage 1998 Tribeca Shopper Tote J8E-9098 Brown Leather Shoulder Bag 90s Y2K](coach-vintage-1998-tribeca-shopper-tote-j8e-9098-brown-leather-shoulder-bag-90s-y2k.md) - £70
+- [Coach Vintage 2001 Canvas Chunky Buckle Leather Saddle Flap Messenger Crossbody Bag Cream](coach-vintage-2001-canvas-chunky-buckle-leather-saddle-flap-messenger-crossbody-bag-cream.md) - £94.50
+- [Coach Voyager Signature Jacquard Large Tote Khaki Tan Leather Monogram Y2K Shoulder Bag Shopper](coach-voyager-signature-jacquard-large-tote-khaki-tan-leather-monogram-y2k-shoulder-bag-shopper.md) - £61
+- [Custom Suede leather Utility Belt Festival Pocket Waist Bag Burning Man W27-31 UK8-10 Biker](custom-womens-suede-leather-utility-belt-festival-pocket-waist-bag-adjustable.md) - UK10 · £75
+- [Vintage 90s Furla Y2K Brown Pebbled Leather Slouchy Hobo Shoulder Bag O-Ring](vintage-90s-furla-y2k-brown-pebbled-leather-slouchy-hobo-shoulder-bag-o-ring.md) - £130.50
+- [Vivienne Westwood Jasmin Dusty Pink Pebble Leather Orb Handbag Shoulder Bag](vivienne-westwood-jasmin-dusty-pink-pebble-leather-orb-handbag-shoulder-bag.md) - £292.50
 
 ## Blazers (12)
 
@@ -486,12 +489,13 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Strategia Leather Over Knee High Biker Pull On Slouch Boots UK 6 Gold Military Patch Embroidered](strategia-leather-over-knee-high-biker-pull-on-slouch-boots-uk-6-gold-military-patch-embroidered.md) - UK6 · £135
 - [UST Black Soft Grain Leather Knee High Riding Boots EU 40.5 UK 7.5 Buckle Biker Block Heel](ust-black-soft-grain-leather-knee-high-riding-boots-eu-40-5-uk-7-5-buckle-biker-block-heel.md) - UK7 · £45
 
-## Waistcoats (9)
+## Waistcoats (10)
 
 - [Casucci Womens Ferrari Marlboro Custom Black Denim Biker Button Vest UK 8-10](casucci-womens-ferrari-marlboro-custom-black-denim-biker-button-vest-uk-8-10.md) - UK10 · £21
 - [Claire France Womens Vintage 90s Brown Suede Leather Waistcoat 1X UK 18 Gilet](claire-france-womens-vintage-90s-brown-suede-leather-waistcoat-1x-uk-18-gilet.md) - UK18 · £31.50
 - [G-Star RAW unisex Long Vest Knit Wool Coatigan Black M UK 10-12 zip cardigan](g-star-raw-unisex-long-vest-knit-wool-coatigan-black-m-uk-10-12-zip-cardigan.md) - UK10 · £27
 - [Glenbrae Mens Blue 100% fine merino wool golf sweater vest jumper L Golf Club](glenbrae-mens-blue-100-fine-merino-wool-golf-sweater-vest-jumper-l-golf-club.md) - L · £22.50
+- [MS Mode Y2K Faux Shearling Gilet UK 16-18 Beige Faux Suede Fur Trim Toggle Penny Lane Vest](ms-mode-y2k-faux-shearling-gilet-uk-16-18-beige-faux-suede-fur-trim-toggle-penny-lane-vest.md) - UK16 · £19.50
 - [Paul Smith Paul x Pink 100% Baby Alpaca Cropped Knit Waistcoat UK 8-10 Y2K Button Cardigan Vest](paul-smith-paul-x-pink-100-baby-alpaca-cropped-knit-waistcoat-uk-8-10-y2k-button-cardigan-vest.md) - UK10 · £25
 - [Pugs Gear Mens Vintage Patchwork Leather Biker Vest L-XL Black Waistcoat Eagle](pugs-gear-mens-vintage-patchwork-leather-biker-vest-l-xl-black-waistcoat-eagle-2.md) - L · £27
 - [Shaggy Knit Long Gilet Cream UK 8-10 Open Front Fringe Vest Y2K Boho Penny Lane 70s Style](shaggy-knit-long-gilet-cream-uk-8-10-open-front-fringe-vest-y2k-boho-penny-lane-70s-style.md) - UK10 · £21.50
