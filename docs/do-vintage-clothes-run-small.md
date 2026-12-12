@@ -4,33 +4,33 @@ description: "The size on the label against the size we listed after measuring, 
 canonical_url: https://kitanesque.co.uk/do-vintage-clothes-run-small/
 ---
 
-> Text copy of a Kitanesque page, taken on 10 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/do-vintage-clothes-run-small/](https://kitanesque.co.uk/do-vintage-clothes-run-small/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 11 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/do-vintage-clothes-run-small/](https://kitanesque.co.uk/do-vintage-clothes-run-small/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Do Vintage Clothes Run Small?
 
-By the label, few run a full size small, and many more sit between the label size and the one below: of the 55 pieces in our catalogue whose label prints a UK size, we listed 7 (13%) wholly below that size after measuring them. 20 (36%) went as a range from one size under up to the label size. 26 (47%) we listed at the label size and 2 (4%) from the label size up.
+By the label, few run a full size small, and many more sit between the label size and the one below: of the 58 pieces in our catalogue whose label prints a UK size, we listed 7 (12%) wholly below that size after measuring them. 20 (34%) went as a range from one size under up to the label size. 28 (48%) we listed at the label size and 3 (5%) above it or from it up.
 
-Jeans read differently: on 40 pairs with a W on the label, the waistband measured a median 2.5″ over that W. Not one measured more than an inch smaller than the label. A waistband worn below the natural waist is cut wider than the W, so a wider reading is the cut and not a pair running large. We list by the tape, so our sizes are the guide: the 440 non-stretch pieces we listed by UK size measured a median 1″ over the UK standard body for that size.
+Jeans read differently: on 40 pairs with a W on the label, the waistband measured a median 2.5″ over that W. Not one measured more than an inch smaller than the label. A waistband worn below the natural waist is cut wider than the W, so a wider reading is the cut and not a pair running large. We list by the tape, so our sizes are the guide: the 449 non-stretch pieces we listed by UK size measured a median 1″ over the UK standard body for that size.
 
-Everything here comes from our own listings, in stock and sold. “Label” is the size printed on the label, as written in the listing. “Listed as” is the UK size on the listing, judged from the piece’s flat measurements. Inches throughout, measured flat and doubled. Knitwear and other stretch pieces stay out of every tape figure. Updated 10 December 2026.
+Everything here comes from our own listings, in stock and sold. “Label” is the size printed on the label, as written in the listing. “Listed as” is the UK size on the listing, judged from the piece’s flat measurements. Inches throughout, measured flat and doubled. Knitwear and other stretch pieces stay out of every tape figure. Updated 11 December 2026.
 
 ## The size on the label against the size we listed
 
-When a label prints a UK size, the listing says so. We still size every piece by the tape. These are the 55 women’s and unisex pieces where both are on record.
+When a label prints a UK size, the listing says so. We still size every piece by the tape. These are the 58 women’s and unisex pieces where both are on record.
 
 “Under the label” means the whole listing sits below it (a UK 12 label listed as UK 8–10), or a range starts a size under it (a UK 12 label listed as UK 10–12). “Over” works the same way upwards (a UK 8 label listed as UK 8–10).
 
 | Kind | With a UK label | Listed under the label | At the label size | Listed over the label |
 | --- | --- | --- | --- | --- |
 | Tops and shirts | 21 | 11 (52%) | 10 | 0 |
-| Dresses and jumpsuits | 12 | 5 (42%) | 7 | 0 |
-| Jeans, trousers, skirts, shorts | 11 | 5 (45%) | 5 | 1 |
+| Dresses and jumpsuits | 13 | 5 (38%) | 8 | 0 |
+| Jeans, trousers, skirts, shorts | 13 | 5 (38%) | 6 | 2 |
 | Coats and jackets | 11 | 6 (55%) | 4 | 1 |
-| Non-stretch pieces | 27 | 10 (37%) | 15 | 2 |
+| Non-stretch pieces | 30 | 10 (33%) | 17 | 3 |
 | Stretch pieces | 28 | 17 (61%) | 11 | 0 |
-| All | 55 | 27 (49%) | 26 (47%) | 2 (4%) |
+| All | 58 | 27 (47%) | 28 (48%) | 3 (5%) |
 
-Of the 27 listed under the label, 7 sit wholly below it and 20 start a size under it. Of the 2 over it, none sit wholly above. Kinds with fewer than 5 pieces have no row of their own but count in the total. Only labels printed with a UK size count here; US, European and letter sizes are another system.
+Of the 27 listed under the label, 7 sit wholly below it and 20 start a size under it. Of the 3 over it, 1 sits wholly above. Kinds with fewer than 5 pieces have no row of their own but count in the total. Only labels printed with a UK size count here; US, European and letter sizes are another system.
 
 ## Jeans: the W on the label against the tape
 
@@ -59,11 +59,11 @@ Tops, dresses and coats: the bust against the standard body bust for the listed 
 
 | Kind | Pieces | Median vs UK standard | Fitted | Standard | Relaxed | Stretch, left out |
 | --- | --- | --- | --- | --- | --- | --- |
-| Tops and shirts | 33 | +2″ | 8 | 9 | 16 | 191 |
-| Dresses and jumpsuits | 34 | 0″ | 7 | 21 | 6 | 35 |
-| Jeans, trousers, skirts, shorts | 261 | +1″ | 21 | 215 | 25 | 35 |
-| Coats and jackets | 112 | +3″ | 2 | 44 | 66 | 12 |
-| All non-stretch pieces | 440 | +1″ | 38 (9%) | 289 (66%) | 113 (26%) | 273 |
+| Tops and shirts | 33 | +2″ | 8 | 9 | 16 | 193 |
+| Dresses and jumpsuits | 37 | 0″ | 9 | 22 | 6 | 35 |
+| Jeans, trousers, skirts, shorts | 265 | +1″ | 21 | 219 | 25 | 36 |
+| Coats and jackets | 114 | +3″ | 2 | 45 | 67 | 12 |
+| All non-stretch pieces | 449 | +1″ | 40 (9%) | 295 (66%) | 114 (25%) | 276 |
 
 Fitted: more than 1.5″ under the standard body measurement for the size we listed. Relaxed: more than 2.5″ over it. Standard: anything between. The allowance for bottoms is the one [Will it fit?](https://kitanesque.co.uk/will-it-fit/) uses: 3″ for a low rise, 2″ mid, 1″ high, 0.75″ when the rise is not known, an inch less when the fabric gives. The standard is the women’s table on our [size guide](https://kitanesque.co.uk/size-guide/). Women’s and unisex pieces only.
 
@@ -73,21 +73,21 @@ The same comparison, for pieces tagged with one decade. Read each column on its 
 
 | Decade | Pieces | All kinds | Tops | Dresses | Bottoms | Coats and jackets |
 | --- | --- | --- | --- | --- | --- | --- |
-| Y2K | 203 | +1″ | 0″ (8) | 0″ (5) | +1″ (148) | +3″ (42) |
+| Y2K | 211 | +1″ | 0″ (8) | −1″ (8) | +1″ (152) | +3″ (43) |
 | 90s | 33 | +1.5″ | +5″ (6) | – | −1″ (12) | +2.5″ (12) |
-| 70s | 12 | +4″ | – | – | – | +4″ (11) |
+| 70s | 13 | +4″ | – | – | – | +4″ (12) |
 
 Median gap to the UK standard body for the listed size, count in brackets. Cells with fewer than 5 pieces show a dash. Decades with fewer than 8 pieces, and pieces tagged with two decades, are left out of this table.
 
 ## Knitwear and stretch pieces
 
-273 pieces with a UK size are knitted, jersey or stretchy (ribbed, bodycon, elasticated), or wrap styles with no fixed bust. Measured unstretched, a stretch piece reads well under the body it is made to fit.
+276 pieces with a UK size are knitted, jersey or stretchy (ribbed, bodycon, elasticated), or wrap styles with no fixed bust. Measured unstretched, a stretch piece reads well under the body it is made to fit.
 
 So they are out of every tape figure above. They do count in the label table, as their own row. Knitwear, size by size: [knitwear sizing by brand](https://kitanesque.co.uk/knitwear-sizing-by-brand/).
 
 ## In stock now, with the label size on record
 
-Pieces you can buy today whose listing records the size on the label. Smallest listed size first. The first 40 of 51.
+Pieces you can buy today whose listing records the size on the label. Smallest listed size first. The first 40 of 54.
 
 | Piece | Label | Listed as | Tape | Price |
 | --- | --- | --- | --- | --- |
@@ -123,14 +123,14 @@ Pieces you can buy today whose listing records the size on the label. Smallest l
 | Vanity Womens Jeans Y2K Low 7.5”Rise Flared W30 L31 UK 12… | W30 | UK 12 | waist 33″ | £31.50 |
 | Silver Jeans Aiko Womens Low 8”Rise Flare Jeans W33 L31.5… | W33 | UK 12–14 | waist 35″ | £25 |
 | Sahara Vintage Real Leather Trousers Mid 10.5”Rise W31… | W31 | UK 12 | waist 33″ | £34 |
+| Liverpool Los Angeles Denim Maxi Skirt UK 12 W32 Godet… | UK 10 | UK 12 | waist 32″ | £31.50 |
+| Next Y2K Wool Midi Skirt UK 12 W31 Layered Satin… | UK 12 | UK 12 | waist 31″ | £13.50 |
 | Coast Baby Blue silk blend ruffle textured mini dress… | UK 12 | UK 12 | bust 39″ | £15 |
 | Lady Be Good vintage 80s knitted 2 piece dress & jacket set… stretch | UK 16 | UK 12–14 | bust 38″ | £58.50 |
 | Droopy&Browns Angela Holmes Red Linen Dress UK 12 Puff… | UK 12 | UK 12 | bust 37″ | £49.50 |
+| Chelsea Nites Y2K Red Beaded Chiffon Maxi Dress UK 12… | UK 12 | UK 12 | bust 35″ | £40.50 |
 | Vintage Y2K Faux Suede Shaggy Fur Afghan Penny Lane Long… | UK 12 | UK 12 | bust 41″ | £57.50 |
 | Vintage M&S Beige Wool Floral Embroidery Knit Short Sleeve… stretch | UK 18 | UK 12–14 | bust 43″ | £13.50 |
-| Pure Collection Womens 100% Cashmere V Neck Jumper UK 12… stretch | UK 14 | UK 12 | bust 41″ | £30.50 |
-| F&F womens 100% Cashmere V Neck Jumper UK 12-14 Blue Puff… stretch | UK 14 | UK 12–14 | bust 36″ | £25 |
-| Cotton Traders Ribbed Knit Cardigan UK 12 Blue V Neck… stretch | UK 12 | UK 12 | bust 41″ | £10.50 |
 
 Tape = measured flat and doubled. Every listing carries the full set, and [Will it fit?](https://kitanesque.co.uk/will-it-fit/) checks them against yours.
 
@@ -145,11 +145,11 @@ Tape = measured flat and doubled. Every listing carries the full set, and [Will 
 
 ### Do vintage clothes run small?
 
-By the label, few run a full size small, and many more sit between the label size and the one below. Of the 55 pieces we have measured whose label prints a UK size, we listed 7 (13%) wholly below it once the tape was on them (a UK 12 label listed as UK 8–10, for example), 20 (36%) as a range from one size under up to the label size, 26 (47%) at the label size and 2 from the label size up. Jeans read differently: on 40 pairs the waistband measured a median 2.5″ over the W on the label, because a waistband worn below the waist is cut wider than the W.
+By the label, few run a full size small, and many more sit between the label size and the one below. Of the 58 pieces we have measured whose label prints a UK size, we listed 7 (12%) wholly below it once the tape was on them (a UK 12 label listed as UK 8–10, for example), 20 (34%) as a range from one size under up to the label size, 28 (48%) at the label size and 3 above it or from it up. Jeans read differently: on 40 pairs the waistband measured a median 2.5″ over the W on the label, because a waistband worn below the waist is cut wider than the W.
 
 ### Should I size up when buying vintage?
 
-Not on our listings. We list every piece at the UK size its flat measurements fit, not at the size on the label. Of the 440 non-stretch pieces we listed by UK size, 289 (66%) measured within the standard band for that size (from 1.5″ under to 2.5″ over the UK standard body), 113 came out roomier and 38 closer-cut. If you buy by the label elsewhere, compare the bust or waist in inches first. On our pieces, 7 of 55 UK labels were listed wholly below the label size and 20 more as a range reaching one size under it.
+Not on our listings. We list every piece at the UK size its flat measurements fit, not at the size on the label. Of the 449 non-stretch pieces we listed by UK size, 295 (66%) measured within the standard band for that size (from 1.5″ under to 2.5″ over the UK standard body), 114 came out roomier and 40 closer-cut. If you buy by the label elsewhere, compare the bust or waist in inches first. On our pieces, 7 of 58 UK labels were listed wholly below the label size and 20 more as a range reaching one size under it.
 
 ### Do vintage jeans run small?
 
@@ -157,26 +157,26 @@ Not at the waist, by our tape. On the 40 pairs whose label prints a W, the waist
 
 ### Do vintage coats run small?
 
-For the size we listed, no: the 112 coats and jackets we measured came out a median 3″ over the UK standard bust for the size we listed, which leaves room for a layer underneath. By the label it is less clear-cut: of the 11 with a UK size on the label, we listed 6 below it or as a range reaching one size under it.
+For the size we listed, no: the 114 coats and jackets we measured came out a median 3″ over the UK standard bust for the size we listed, which leaves room for a layer underneath. By the label it is less clear-cut: of the 11 with a UK size on the label, we listed 6 below it or as a range reaching one size under it.
 
 ### Do Y2K and 90s clothes run small?
 
-Measured against the UK standard body for the size we listed, median by decade: Y2K pieces +1″ (203); 90s pieces +1.5″ (33); 70s pieces +4″ (12). Those medians mix tops, bottoms and coats, which measure differently against the standard, so the decade table on this page splits them by garment. The size on each listing is judged from its own tape, so it is the one to go by.
+Measured against the UK standard body for the size we listed, median by decade: Y2K pieces +1″ (211); 90s pieces +1.5″ (33); 70s pieces +4″ (13). Those medians mix tops, bottoms and coats, which measure differently against the standard, so the decade table on this page splits them by garment. The size on each listing is judged from its own tape, so it is the one to go by.
 
 ### Why are knitwear and stretch pieces left out?
 
-Because a stretch piece measured unstretched reads well under the body it is made to fit, and a wrap has no fixed bust. 273 knitted, jersey, stretch or wrap pieces are out of every tape figure here; they are in the label table as their own row, since that compares two sizes and no tape. Knitwear has its own page, with the bust against the standard size by size.
+Because a stretch piece measured unstretched reads well under the body it is made to fit, and a wrap has no fixed bust. 276 knitted, jersey, stretch or wrap pieces are out of every tape figure here; they are in the label table as their own row, since that compares two sizes and no tape. Knitwear has its own page, with the bust against the standard size by size.
 
 ### Where do these numbers come from?
 
-From our own listings. Every piece is measured flat in inches before it goes online, and the label size is written in the listing when the label prints one. This page reads both straight from the catalogue, sold pieces included, and rebuilds itself as pieces come and go. The newest piece in it was listed on 10 December 2026. The UK standard is the women's size table our size guide and Will it fit? use.
+From our own listings. Every piece is measured flat in inches before it goes online, and the label size is written in the listing when the label prints one. This page reads both straight from the catalogue, sold pieces included, and rebuilds itself as pieces come and go. The newest piece in it was listed on 11 December 2026. The UK standard is the women's size table our size guide and Will it fit? use.
 
 ## Download the data
 
 Every piece in these figures, one line each, as a plain CSV file. It holds the listed UK size, the label size, how they compare, and the tape against the standard for the listed size. Generated from the live catalogue, so it matches the tables above.
 
-[kitanesque-vintage-runs-small.csv](https://kitanesque.co.uk/kitanesque-vintage-runs-small.csv) · 714 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-vintage-runs-small.csv](https://kitanesque.co.uk/kitanesque-vintage-runs-small.csv) · 726 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 Related: [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) · [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [Knitwear sizing by brand](https://kitanesque.co.uk/knitwear-sizing-by-brand/) · [Dress sizing by brand](https://kitanesque.co.uk/dress-sizing-by-brand/) · [Silver jeans sizing](https://kitanesque.co.uk/silver-jeans-sizing/)
 
-Built from the measurements and label sizes on our own listings, 826 measured pieces in all. Rebuilt as pieces come and go. Updated 10 December 2026 (the newest piece in the figures).
+Built from the measurements and label sizes on our own listings, 839 measured pieces in all. Rebuilt as pieces come and go. Updated 11 December 2026 (the newest piece in the figures).

@@ -4,7 +4,7 @@ description: "What L30, L32 and L34 mean: the inside leg measured on our jeans."
 canonical_url: https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 10 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 11 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Do L30, L32 and L34 Mean on Jeans? Inseam Measured
 
@@ -52,7 +52,7 @@ Our bands take [New Look](https://help-uk.newlook.com/hc/en-gb/articles/44076862
 
 | Length | New Look’s leg | Our tape | Pairs | Share | In stock |
 | --- | --- | --- | --- | --- | --- |
-| Petite | 28″ (L28) | under 29″ | 23 | 13 % | 13 |
+| Petite | 28″ (L28) | under 29″ | 23 | 13 % | 12 |
 | Short | 30″ (L30) | 29–30½″ | 69 | 40 % | 45 |
 | Regular | 32″ (L32) | 31–32½″ | 55 | 32 % | 35 |
 | Long | 34″ (L34) | 33–34½″ | 24 | 14 % | 14 |
@@ -150,13 +150,12 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 
 ## Jeans in stock now, by inside leg
 
-### Petite (under 29″): 13 in stock
+### Petite (under 29″): 12 in stock
 
 - [Boogie Jeans Vintage 80s High 12”Rise Tapered Mom W24 L25.5 UK…](https://kitanesque.co.uk/product/boogie-jeans-vintage-80s-high-12rise-tapered-mom-w24-l25-5-uk-4-6-black-stonewash-ankle-zip/) — inside leg 25.5″ · listed as UK 4–6 · £18.50
 - [L.e.i. womens low rise 9” petite flare blue jeans UK 16-18 W36…](https://kitanesque.co.uk/product/l-e-i-womens-low-rise-9-petite-flare-blue-jeans-uk-16-18-w36-l26-5-embroidered/) — inside leg 26.5″ · listed as UK 16–18 · £21.50
 - [Miss Sixty Womens Petite Low Rise 8.5” Off-White Bootcut Jeans…](https://kitanesque.co.uk/product/miss-sixty-womens-petite-low-rise-8-5-off-white-bootcut-jeans-w28-l27-5-uk-8/) — inside leg 27.5″ · listed as UK 8 · £36
 - [Trussardi Womens White Low Rise 9” Bootcut Jeans W28 L28 UK8-10…](https://kitanesque.co.uk/product/trussardi-womens-white-low-rise-9-bootcut-jeans-w28-l28-uk8-10-y2k-leather-logo/) — inside leg 28″ · listed as UK 8–10 · £34
-- [Cinch Womens Y2K Mid 9”Rise Bootcut Jeans W28L28 UK 8 Stitched…](https://kitanesque.co.uk/product/cinch-womens-y2k-mid-9rise-bootcut-jeans-w28l28-uk-8-stitched-embroidery-pocket/) — inside leg 28″ · listed as UK 8 · £18
 - [9th&Main womens low-mid rise 9” flare jeans petite W27 L28 UK…](https://kitanesque.co.uk/product/9thmain-womens-low-mid-rise-9-flare-jeans-petite-w27-l28-uk-8-10-dark-stitch/) — inside leg 28″ · listed as UK 8–10 · £19.50
 - [Arya Womens Bootcut Flare low 8”rise blue jeans W34 L28 UK…](https://kitanesque.co.uk/product/arya-womens-bootcut-flare-low-8rise-blue-jeans-w34-l28-uk-12-14-embroidered-y2k/) — inside leg 28″ · listed as UK 12–14 · £18
 - [Polo Ralph Lauren Callen High 10”Rise Slim Jeans W27 L28 UK 8…](https://kitanesque.co.uk/product/polo-ralph-lauren-callen-high-10rise-slim-jeans-w27-l28-uk-8-black-chunky-pearl-studded-embellished/) — inside leg 28″ · listed as UK 8 · £64.50

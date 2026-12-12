@@ -4,7 +4,7 @@ description: "Vintage jeans by brand: label waist against the tape."
 canonical_url: https://kitanesque.co.uk/jeans-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 10 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-sizing-by-brand/](https://kitanesque.co.uk/jeans-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 11 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-sizing-by-brand/](https://kitanesque.co.uk/jeans-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Jeans Sizing by Brand
 

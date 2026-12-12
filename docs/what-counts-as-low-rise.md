@@ -4,7 +4,7 @@ description: "Front rise measured on our vintage jeans: where low-rise starts an
 canonical_url: https://kitanesque.co.uk/what-counts-as-low-rise/
 ---
 
-> Text copy of a Kitanesque page, taken on 10 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/what-counts-as-low-rise/](https://kitanesque.co.uk/what-counts-as-low-rise/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 11 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/what-counts-as-low-rise/](https://kitanesque.co.uk/what-counts-as-low-rise/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Counts as Low-Rise? Rise Measured on Vintage Jeans
 
@@ -126,7 +126,7 @@ The era is the tag on the listing (Y2K, 90s and so on); pairs without a decade o
 - [L.e.i. Y2K Low 8”Rise Flare Jeans W28 L34 UK 10 Tall…](https://kitanesque.co.uk/product/l-e-i-y2k-low-8rise-flare-jeans-w28-l34-uk-10-tall-embroidered-light-acid-wash-hiphugger/) — rise 8″ · waistband 28″ round · listed as UK 10 · £23
 - [Wallflower Y2K Low 8”Rise Bootcut Jeans W29 L30 UK 8-10 Light…](https://kitanesque.co.uk/product/wallflower-y2k-low-8rise-bootcut-jeans-w29-l30-uk-8-10-light-wash-embroidered-pocket-stretch/) — rise 8″ · waistband 29″ round · listed as UK 8–10 · £16
 
-### Mid (8.5–10.5″): 60 in stock
+### Mid (8.5–10.5″): 59 in stock
 
 - [WallFlower Y2K Flared Low rise 8.5” Bootcut Blue Jeans W27 L30…](https://kitanesque.co.uk/product/wallflower-womens-low-rise-8-5-bootcut-flared-jeans-w27-l30-uk8-stitch-pocket/) — rise 8.5″ · waistband 27″ round · listed as UK 8–10 · £22.50
 - [Axcess Liz Claiborne Womens Low Rise 8.5” Bootcut Flare Jeans…](https://kitanesque.co.uk/product/axcess-liz-claiborne-womens-low-rise-8-5-bootcut-flare-jeans-uk10-s-w29-stitch/) — rise 8.5″ · waistband 29″ round · listed as UK 10 · £25
@@ -149,7 +149,6 @@ The era is the tag on the listing (Y2K, 90s and so on); pairs without a decade o
 - [Cato Womens Y2K low rise 9” bootcut flare jeans W29 L32 UK 10…](https://kitanesque.co.uk/product/cato-womens-y2k-low-rise-9-bootcut-flare-jeans-w29-l32-uk-10-indigo-stitch/) — rise 9″ · waistband 29″ round · listed as UK 10 · £25
 - [U.S. Polo Assn Womens mid 9” rise bootcut jeans dark UK 16-18…](https://kitanesque.co.uk/product/u-s-polo-assn-womens-mid-9-rise-bootcut-jeans-dark-uk-16-18-w37l31-embroidered/) — rise 9″ · waistband 37″ round · listed as UK 16–18 · £18
 - [Cruel Girl womens low rise 9” bootcut side slit flare jeans…](https://kitanesque.co.uk/product/cruel-girl-womens-low-rise-9-bootcut-side-slit-flare-jeans-tall-w35l34-uk-14-16/) — rise 9″ · waistband 35″ round · listed as UK 14–16 · £37.50
-- [Cinch Womens Y2K Mid 9”Rise Bootcut Jeans W28L28 UK 8 Stitched…](https://kitanesque.co.uk/product/cinch-womens-y2k-mid-9rise-bootcut-jeans-w28l28-uk-8-stitched-embroidery-pocket/) — rise 9″ · waistband 28″ round · listed as UK 8 · £18
 - [Mavi Womens Y2K Mid 9”Rise Bootcut Jeans W32L30 UK10 Stitched…](https://kitanesque.co.uk/product/mavi-womens-y2k-mid-9rise-bootcut-jeans-w32l30-uk10-stitched-embroidered-pocket/) — rise 9″ · waistband 32″ round · listed as UK 10 · £25
 - [L.e.i. womens low rise 9” petite flare blue jeans UK 16-18 W36…](https://kitanesque.co.uk/product/l-e-i-womens-low-rise-9-petite-flare-blue-jeans-uk-16-18-w36-l26-5-embroidered/) — rise 9″ · waistband 36″ round · listed as UK 16–18 · £21.50
 - [9th&Main womens low-mid rise 9” flare jeans petite W27 L28 UK…](https://kitanesque.co.uk/product/9thmain-womens-low-mid-rise-9-flare-jeans-petite-w27-l28-uk-8-10-dark-stitch/) — rise 9″ · waistband 27″ round · listed as UK 8–10 · £19.50
