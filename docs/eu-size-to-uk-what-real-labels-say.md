@@ -4,13 +4,13 @@ description: "EU, US and other sizes printed next to the UK size on real labels.
 canonical_url: https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/
 ---
 
-> Text copy of a Kitanesque page, taken on 11 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 12 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # EU 38 in UK Size? What Real Clothing Labels Say
 
 On the labels of our own pieces, EU 38 sat next to UK 10 on 4 and UK 12 on 2. Those are 6 of the 21 labels here that print an EU size beside a UK one. Across all 21, 14 follow the French scale (UK = EU − 28) and 7 the German scale (UK = EU − 26).
 
-Counted from 49 size labels on our own pieces, in stock and sold, that print a size in two or more systems. All 28 labels with numbers are on women's pieces; our one men's label in the set prints letters only. Shoes are left out. A label seen on two listings of one brand with the same numbers counts once. Updated 11 December 2026; stock and prices are live.
+Counted from 49 size labels on our own pieces, in stock and sold, that print a size in two or more systems. All 28 labels with numbers are on women's pieces; our one men's label in the set prints letters only. Shoes are left out. A label seen on two listings of one brand with the same numbers counts once. Updated 12 December 2026; stock and prices are live.
 
 ## EU sizes and the UK number printed beside them
 
@@ -174,13 +174,12 @@ Photos of the size tabs, with what we read on them. Each links to the piece.
 - [Karen Millen 100% silk off shoulder asymmetrical floral ruffle mini dress…](https://kitanesque.co.uk/product/karen-millen-100-silk-off-shoulder-asymmetrical-floral-ruffle-mini-dress-fitflare-s-uk8-romantic/) — label: UK & | US 4 | EU 36 · listed as UK 8 · £26.50
 - [Clements Ribeiro Custom 100% Merino Knit Maxi Fitted Dress UK 8…](https://kitanesque.co.uk/product/clements-ribeiro-custom-100-merino-knit-maxi-fitted-dress-uk-8-organza-flared/) — label: UK:12 | EURO:38 | USA:8 · listed as UK 8 · £95
 - [Savida Blush Pink High Rise 12” Wide Leg Tailored Trousers UK…](https://kitanesque.co.uk/product/savida-blush-pink-high-rise-12-wide-leg-tailored-trousers-uk-10-w30-l29-soft-girl-y2k/) — label: EUR 38 · listed as UK 10 · £16
-- [Dorothy Perkins rose liquid metal strapless maxi fitted dress back train…](https://kitanesque.co.uk/product/dorothy-perkins-rose-liquid-metal-strapless-maxi-fitted-dress-back-train-uk-12/) — label: EURO 40 · listed as UK 12 · £22.50
-- [Next Y2K Wool Midi Skirt UK 12 W31 Layered Satin Asymmetrical…](https://kitanesque.co.uk/product/next-y2k-wool-midi-skirt-uk-12-w31-layered-satin-asymmetrical-chevron-tweed-brown-pink-fairycore/) — label: EU 40 · listed as UK 12 · £13.50
 - [4th & Reckless Camel Ribbed Knit Open Back Cropped Fitted Jumper…](https://kitanesque.co.uk/product/4th-reckless-camel-ribbed-knit-open-back-cropped-fitted-jumper-uk-14-split-cuff-flared-sleeve-top/) — label: UK 14 · EU 42 · listed as UK 14 · £14
 - [C&A Womens Bootcut Flare Mid-High 10”rise blue jeans W33L31 UK 12-14…](https://kitanesque.co.uk/product/ca-womens-bootcut-flare-mid-high-10rise-blue-jeans-w33l31-uk-12-14-embroidered/) — label: EUR 42 · listed as UK 12–14 · £21.50
 - [Whistles Simone Flippy dress orange red UK 14 Fit& Flare Ruched…](https://kitanesque.co.uk/product/whistles-simone-flippy-dress-orange-red-uk-14-fit-flare-ruched-puff-sleeve/) — label: UK14 EU42 US10 · listed as UK 14 · £22.50
 - [M&S Womens 100% Cashmere Fuchsia Boat neck Back Zip Jumper UK…](https://kitanesque.co.uk/product/ms-womens-100-cashmere-fuchsia-boat-neck-back-zip-jumper-uk-14-16-luxury-knit/) — label: UK • 16 | EUR • 44 · listed as UK 14–16 · £34
 - [Seasalt Cornwall Button Cardigan UK 16 Lavender Purple Wool Blend Cropped…](https://kitanesque.co.uk/product/seasalt-cornwall-button-cardigan-uk-16-lavender-purple-wool-blend-cropped-crewneck-knit-jumper/) — label: UK 16 · EU 44 · listed as UK 16 · £30.50
+- [BHS Purple Cotton Knit Jumper UK 14-16 Button Funnel Neck Chunky…](https://kitanesque.co.uk/product/bhs-purple-cotton-knit-jumper-uk-14-16-button-funnel-neck-chunky-collar-oversized-magenta-sweater/) — label: EU 46 · listed as UK 14–16 · £13.50
 - [Wallis Womens Linen Cotton Green Rainbow Stripe Oversized Asymmetrical Top XL…](https://kitanesque.co.uk/product/wallis-linen-cotton-green-rainbow-stripe-oversized-asymmetrical-top-xl-uk18-20-lightweight-jumper/) — label: EURO 48 · listed as XL · £13.50
 - [H&M womens black white striped off shoulder fitted top UK 10–12…](https://kitanesque.co.uk/product/hm-womens-black-white-striped-off-shoulder-fitted-top-uk-10-12-minimal-bardot/) — label: EUR M | US M | MX M · listed as UK 10–12 · £6
 - [Mango MNG Brown Leather Biker Jacket Size S UK 8-10 Genuine…](https://kitanesque.co.uk/product/mango-mng-brown-leather-biker-jacket-size-s-uk-8-10-genuine-leather-moto-asymmetric-zip-y2k/) — label: EUR S | USA XS | MEX CH · listed as UK 8–10 · £39.50
@@ -221,7 +220,7 @@ It is the Mexican column, printed beside the letter. On our Zara and Bershka lab
 
 Every label on this page, one line each: brand, the line as read, each system's number, the EU scale, what we left out, the size we listed it as, in stock or sold, and a link. The wider label data (country, fibres, care, RN) is on the label-dating page.
 
-[kitanesque-label-size-systems.csv](https://kitanesque.co.uk/kitanesque-label-size-systems.csv) · 62 labels · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-label-size-systems.csv](https://kitanesque.co.uk/kitanesque-label-size-systems.csv) · 61 labels · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [Italian, French and German sizes to UK](https://kitanesque.co.uk/italian-french-german-sizes-to-uk/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/)
 
