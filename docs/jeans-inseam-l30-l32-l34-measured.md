@@ -4,7 +4,7 @@ description: "What L30, L32 and L34 mean: the inside leg measured on our jeans."
 canonical_url: https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 12 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 13 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Do L30, L32 and L34 Mean on Jeans? Inseam Measured
 
@@ -146,7 +146,7 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 | Short | 29–30½″ | 8 | 3 |
 | Regular | 31–32½″ | 6 | 4 |
 | Long | 33–34½″ | 3 | 1 |
-| Tall | 35″ and over | 1 | 1 |
+| Tall | 35″ and over | 1 | 0 |
 
 ## Jeans in stock now, by inside leg
 
