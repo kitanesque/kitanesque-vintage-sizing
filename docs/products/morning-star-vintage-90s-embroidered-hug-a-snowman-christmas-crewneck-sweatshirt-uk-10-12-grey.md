@@ -1,6 +1,6 @@
 ---
 title: "Morning Star Vintage 90s Embroidered Hug a Snowman Christmas Crewneck Sweatshirt UK 10-12 Grey"
-description: "Morning Star · UK10 · £19.50 - in stock at Kitanesque, UK"
+description: "Morning Star · UK10 · £13.65 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/morning-star-vintage-90s-embroidered-hug-a-snowman-christmas-crewneck-sweatshirt-uk-10-12-grey/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/morning-star-vintage-90s-embroid
 
 # Morning Star Vintage 90s Embroidered Hug a Snowman Christmas Crewneck Sweatshirt UK 10-12 Grey
 
-- **Price:** £19.50
+- **Price:** £13.65 (was £19.50)
 - **Size:** UK10
 - **Brand:** Morning Star
 - **Colour:** Grey

@@ -1,6 +1,6 @@
 ---
 title: "Top Stitch 90s Christmas Sweatshirt Cat Santa Glitter Oversized Crewneck Black"
-description: "Top Stitch · £21.50 - in stock at Kitanesque, UK"
+description: "Top Stitch · £15.05 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/top-stitch-90s-christmas-sweatshirt-cat-santa-glitter-oversized-crewneck-black/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/top-stitch-90s-christmas-sweatsh
 
 # Top Stitch 90s Christmas Sweatshirt Cat Santa Glitter Oversized Crewneck Black
 
-- **Price:** £21.50
+- **Price:** £15.05 (was £21.50)
 - **Brand:** Top Stitch
 - **Colour:** Black
 - **Material:** Blend/Cotton

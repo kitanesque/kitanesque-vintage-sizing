@@ -1,6 +1,6 @@
 ---
 title: "Star Wars Darth Vader Christmas Jumper Sweatshirt M UK 12 Sithmas Red Xmas"
-description: "Star Wars · UK12 · £15 - in stock at Kitanesque, UK"
+description: "Star Wars · UK12 · £10.50 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/star-wars-darth-vader-christmas-jumper-sweatshirt-m-uk-12-sithmas-red-xmas/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/star-wars-darth-vader-christmas-
 
 # Star Wars Darth Vader Christmas Jumper Sweatshirt M UK 12 Sithmas Red Xmas
 
-- **Price:** £15
+- **Price:** £10.50 (was £15)
 - **Size:** UK12
 - **Brand:** Star Wars
 - **Colour:** Red

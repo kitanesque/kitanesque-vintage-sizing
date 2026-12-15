@@ -1,6 +1,6 @@
 ---
 title: "Valories Folk Art Applique Vintage 90s Christmas Sweatshirt XL Green Santa"
-description: "Valorie's Folk Art · XL · £30.50 - in stock at Kitanesque, UK"
+description: "Valorie's Folk Art · XL · £21.35 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/valories-folk-art-applique-vintage-90s-christmas-sweatshirt-xl-green-santa/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/valories-folk-art-applique-vinta
 
 # Valories Folk Art Applique Vintage 90s Christmas Sweatshirt XL Green Santa
 
-- **Price:** £30.50
+- **Price:** £21.35 (was £30.50)
 - **Size:** XL
 - **Brand:** Valorie's Folk Art
 - **Colour:** Gold

@@ -1,6 +1,6 @@
 ---
 title: "Star Wars Christmas Jumper L Grey Darth Vader Stormtrooper Fair Isle Print Sweatshirt Gildan Unisex"
-description: "Star Wars · L · £19.50 - in stock at Kitanesque, UK"
+description: "Star Wars · L · £13.65 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/star-wars-christmas-jumper-l-grey-darth-vader-stormtrooper-fair-isle-print-sweatshirt-gildan-unisex/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/star-wars-christmas-jumper-l-gre
 
 # Star Wars Christmas Jumper L Grey Darth Vader Stormtrooper Fair Isle Print Sweatshirt Gildan Unisex
 
-- **Price:** £19.50
+- **Price:** £13.65 (was £19.50)
 - **Size:** L
 - **Brand:** Star Wars
 - **Colour:** Black

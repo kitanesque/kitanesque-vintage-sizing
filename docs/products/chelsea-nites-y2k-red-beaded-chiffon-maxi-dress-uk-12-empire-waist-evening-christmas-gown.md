@@ -1,6 +1,6 @@
 ---
 title: "Chelsea Nites Y2K Red Beaded Chiffon Maxi Dress UK 12 Empire Waist Evening Christmas Gown"
-description: "Chelsea Nites · UK12 · £40.50 - in stock at Kitanesque, UK"
+description: "Chelsea Nites · UK12 · £28.35 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/chelsea-nites-y2k-red-beaded-chiffon-maxi-dress-uk-12-empire-waist-evening-christmas-gown/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/chelsea-nites-y2k-red-beaded-chi
 
 # Chelsea Nites Y2K Red Beaded Chiffon Maxi Dress UK 12 Empire Waist Evening Christmas Gown
 
-- **Price:** £40.50
+- **Price:** £28.35 (was £40.50)
 - **Size:** UK12
 - **Brand:** Chelsea Nites
 - **Colour:** Red

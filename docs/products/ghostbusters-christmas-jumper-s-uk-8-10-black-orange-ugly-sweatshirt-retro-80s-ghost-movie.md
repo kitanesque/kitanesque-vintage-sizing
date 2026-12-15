@@ -1,6 +1,6 @@
 ---
 title: "Ghostbusters Christmas Jumper S UK 8-10 Black Orange Ugly Sweatshirt Retro 80s Ghost Movie"
-description: "Ghostbusters · UK10 · £10.50 - in stock at Kitanesque, UK"
+description: "Ghostbusters · UK10 · £7.35 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/ghostbusters-christmas-jumper-s-uk-8-10-black-orange-ugly-sweatshirt-retro-80s-ghost-movie/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/ghostbusters-christmas-jumper-s-
 
 # Ghostbusters Christmas Jumper S UK 8-10 Black Orange Ugly Sweatshirt Retro 80s Ghost Movie
 
-- **Price:** £10.50
+- **Price:** £7.35 (was £10.50)
 - **Size:** UK10
 - **Brand:** Ghostbusters
 - **Colour:** Black

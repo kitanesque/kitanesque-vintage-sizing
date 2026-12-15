@@ -1,6 +1,6 @@
 ---
 title: "Fruit of the Loom Vintage 1998 Jingle Bell Run Crewneck Sweatshirt XL Grey Christmas 90s"
-description: "Fruit of the Loom · XL · £21.50 - in stock at Kitanesque, UK"
+description: "Fruit of the Loom · XL · £15.05 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/fruit-of-the-loom-vintage-1998-jingle-bell-run-crewneck-sweatshirt-xl-grey-christmas-90s/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/fruit-of-the-loom-vintage-1998-j
 
 # Fruit of the Loom Vintage 1998 Jingle Bell Run Crewneck Sweatshirt XL Grey Christmas 90s
 
-- **Price:** £21.50
+- **Price:** £15.05 (was £21.50)
 - **Size:** XL
 - **Brand:** Fruit of the Loom
 - **Colour:** Grey

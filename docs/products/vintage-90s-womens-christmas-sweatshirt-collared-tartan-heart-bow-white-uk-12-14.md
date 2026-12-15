@@ -1,6 +1,6 @@
 ---
 title: "Vintage 90s Womens Christmas Sweatshirt Collared Tartan Heart Bow White UK 12-14"
-description: "UK12 · £28.50 - in stock at Kitanesque, UK"
+description: "UK12 · £19.95 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/vintage-90s-womens-christmas-sweatshirt-collared-tartan-heart-bow-white-uk-12-14/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/vintage-90s-womens-christmas-swe
 
 # Vintage 90s Womens Christmas Sweatshirt Collared Tartan Heart Bow White UK 12-14
 
-- **Price:** £28.50
+- **Price:** £19.95 (was £28.50)
 - **Size:** UK12
 - **Colour:** Red
 - **Material:** Fleece/Ribbed

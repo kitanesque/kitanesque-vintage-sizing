@@ -1,6 +1,6 @@
 ---
 title: "Freeze Light Up Christmas Black Sweatshirt UK 10-12 Black Jingle All The Way Xmas Lights Led"
-description: "Freeze · UK10 · £13.50 - in stock at Kitanesque, UK"
+description: "Freeze · UK10 · £9.45 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/freeze-light-up-christmas-black-sweatshirt-uk-10-12-black-jingle-all-the-way-xmas-lights-led/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/freeze-light-up-christmas-black-
 
 # Freeze Light Up Christmas Black Sweatshirt UK 10-12 Black Jingle All The Way Xmas Lights Led
 
-- **Price:** £13.50
+- **Price:** £9.45 (was £13.50)
 - **Size:** UK10
 - **Brand:** Freeze
 - **Colour:** Black

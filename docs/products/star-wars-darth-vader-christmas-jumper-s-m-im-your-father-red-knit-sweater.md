@@ -1,6 +1,6 @@
 ---
 title: "Star Wars Darth Vader Christmas Jumper S/M I'm Your Father Red Knit Sweater"
-description: "Star Wars · M · £16 - in stock at Kitanesque, UK"
+description: "Star Wars · M · £11.20 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/star-wars-darth-vader-christmas-jumper-s-m-im-your-father-red-knit-sweater/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/star-wars-darth-vader-christmas-
 
 # Star Wars Darth Vader Christmas Jumper S/M I'm Your Father Red Knit Sweater
 
-- **Price:** £16
+- **Price:** £11.20 (was £16)
 - **Size:** M
 - **Brand:** Star Wars
 - **Colour:** Red

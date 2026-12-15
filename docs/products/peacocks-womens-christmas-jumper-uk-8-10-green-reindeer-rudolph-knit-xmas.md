@@ -1,6 +1,6 @@
 ---
 title: "Peacocks Womens Christmas Jumper UK 8-10 Green Reindeer Rudolph Knit Xmas"
-description: "Peacocks · UK10 · £9 - in stock at Kitanesque, UK"
+description: "Peacocks · UK10 · £6.30 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/peacocks-womens-christmas-jumper-uk-8-10-green-reindeer-rudolph-knit-xmas/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/peacocks-womens-christmas-jumper
 
 # Peacocks Womens Christmas Jumper UK 8-10 Green Reindeer Rudolph Knit Xmas
 
-- **Price:** £9
+- **Price:** £6.30 (was £9)
 - **Size:** UK10
 - **Brand:** Peacocks
 - **Colour:** Green

@@ -1,6 +1,6 @@
 ---
 title: "The Simpsons womens Team Santa Graphic fitted Tee Y2K Cartoon Grey T-Shirt uk12 M grunge street"
-description: "The Simpsons · UK10 · £13.50 - in stock at Kitanesque, UK"
+description: "The Simpsons · UK10 · £9.45 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/the-simpsons-womens-team-santa-graphic-fitted-tee-cartoon-grey-t-shirt-uk-10-12/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/the-simpsons-womens-team-santa-g
 
 # The Simpsons womens Team Santa Graphic fitted Tee Y2K Cartoon Grey T-Shirt uk12 M grunge street
 
-- **Price:** £13.50
+- **Price:** £9.45 (was £13.50)
 - **Size:** UK10
 - **Brand:** The Simpsons
 - **Colour:** Grey

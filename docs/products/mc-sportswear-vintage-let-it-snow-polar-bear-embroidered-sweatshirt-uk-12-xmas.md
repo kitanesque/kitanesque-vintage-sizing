@@ -1,6 +1,6 @@
 ---
 title: "M&C Sportswear Vintage Let It Snow Polar Bear Embroidered Sweatshirt UK 12 Xmas"
-description: "M&C Sportswear · UK12 · £21.50 - in stock at Kitanesque, UK"
+description: "M&C Sportswear · UK12 · £15.05 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/mc-sportswear-vintage-let-it-snow-polar-bear-embroidered-sweatshirt-uk-12-xmas/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/mc-sportswear-vintage-let-it-sno
 
 # M&C Sportswear Vintage Let It Snow Polar Bear Embroidered Sweatshirt UK 12 Xmas
 
-- **Price:** £21.50
+- **Price:** £15.05 (was £21.50)
 - **Size:** UK12
 - **Brand:** M&C Sportswear
 - **Colour:** Blue

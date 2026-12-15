@@ -4,15 +4,15 @@ description: "RN and CA numbers on our labels checked against the US and Canadia
 canonical_url: https://kitanesque.co.uk/who-made-it-rn-ca-numbers/
 ---
 
-> Text copy of a Kitanesque page, taken on 13 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 14 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Who Made It? RN and CA Numbers on Our Labels, Checked Against the Registers
 
-We looked up the 237 RN and CA numbers printed on 172 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 13 December 2026). For 102 of them, on 76 pieces, the register names the brand on the label or the company that holds that brand's numbers: 58 different numbers from 42 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
+We looked up the 241 RN and CA numbers printed on 174 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 14 December 2026). For 102 of them, on 76 pieces, the register names the brand on the label or the company that holds that brand's numbers: 58 different numbers from 42 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
 
 An RN or CA number on a label tells you which company holds that registration. It can be the maker, the importer, the distributor or the seller, so the tables give the holder as the register names it and say nothing more about the companies.
 
-The numbers are read from our own photos of each label. Updated 13 December 2026.
+The numbers are read from our own photos of each label. Updated 14 December 2026.
 
 ## Brands whose number sits under another name
 
@@ -105,7 +105,7 @@ The holder of a number can be the importer or the shop that sold the garment, an
 
 ## What we left out, and why
 
-Of the 237 numbers we read, 6 returned nothing from the register, 128 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
+Of the 241 numbers we read, 6 returned nothing from the register, 132 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
 
 ## Questions about RN and CA numbers
 
@@ -155,7 +155,7 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 
 ### What if the number on a label belongs to another company?
 
-129 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
+133 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
 
 ## In stock now, with a checked number
 
@@ -191,12 +191,12 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 - [Liz Claiborne Y2K Faux Suede Maxi Skirt UK 16-18 W35 Olive…](https://kitanesque.co.uk/product/liz-claiborne-y2k-faux-suede-maxi-skirt-uk-16-18-w35-olive-khaki-panelled-flared-boho-fishtail/) · CA 16396, RN 52002 · £16
 - [Miss Sixty Womens Low 9”Rise Cargo Military Trousers…](https://kitanesque.co.uk/product/miss-sixty-womens-low-9rise-cargo-military-trousers-w26l31-5-uk-8-10-khaki-knit/) · RN 103975 · £67.50
 - [Newport News Womens High Rise Leather Trousers W28L26…](https://kitanesque.co.uk/product/newport-news-womens-high-rise-leather-trousers-w28l26-petite-uk-10-green-flare/) · RN 82631 · £41
-- [Northern Reflections Vintage 90s Snowman crewneck…](https://kitanesque.co.uk/product/northern-reflections-vintage-90s-snowman-crewneck-sweatshirt-m-uk-12-cream-white-christmas/) · CA 39123 · £21.50
+- [Northern Reflections Vintage 90s Snowman crewneck…](https://kitanesque.co.uk/product/northern-reflections-vintage-90s-snowman-crewneck-sweatshirt-m-uk-12-cream-white-christmas/) · CA 39123 · £15
 - [Polo Ralph Lauren Callen High 10”Rise Slim Jeans W27 L28 UK…](https://kitanesque.co.uk/product/polo-ralph-lauren-callen-high-10rise-slim-jeans-w27-l28-uk-8-black-chunky-pearl-studded-embellished/) · CA 56658, RN 41381 · £64.50
 - [Rue21 Womens Low 7.5” Rise Bootcut Flare Jeans W31 L32 UK…](https://kitanesque.co.uk/product/rue21-womens-low-7-5-rise-bootcut-flare-jeans-w31-l32-uk-8-10-denim-embroidered/) · RN 70829 · £28.50
 - [Silver Womens Bootcut Jeans mid 9”rise blue W32L33 UK 14…](https://kitanesque.co.uk/product/silver-womens-bootcut-jeans-mid-9rise-blue-w32l33-uk-14-embroidered-flap-pocket/) · CA 00508 · £16
 - [Silver womens bootcut low 7”rise blue jeans W29 L30.5 UK…](https://kitanesque.co.uk/product/silver-womens-bootcut-low-7rise-blue-jeans-w29-l30-5-uk-8-10-embroidered-pocket/) · CA 00508 · £28.50
-- [Spencer's Ho Ho Hammered Christmas Sweatshirt M Green…](https://kitanesque.co.uk/product/spencers-ho-ho-hammered-christmas-sweatshirt-m-green-glitter-santa-reindeer/) · CA 51857, RN 61978 · £13.50
+- [Spencer's Ho Ho Hammered Christmas Sweatshirt M Green…](https://kitanesque.co.uk/product/spencers-ho-ho-hammered-christmas-sweatshirt-m-green-glitter-santa-reindeer/) · CA 51857, RN 61978 · £9
 - [Theory Y2K Pure Soft 100% Alpaca Wrap V-neck Belted…](https://kitanesque.co.uk/product/theory-y2k-pure-soft-100-alpaca-wrap-v-neck-belted-cardigan-uk-8-10-dye-rust-beige-striped-knit/) · CA 39862 · £58.50
 - [True Religion Womens Custom Hand Painted Bootcut Jeans…](https://kitanesque.co.uk/product/true-religion-womens-custom-hand-painted-bootcut-jeans-w29l34-uk-10-low-8-5rise/) · CA 57414, RN 112790 · £55
 - [WallFlower Y2K Flared Low rise 8.5” Bootcut Blue Jeans W27…](https://kitanesque.co.uk/product/wallflower-womens-low-rise-8-5-bootcut-flared-jeans-w27-l30-uk8-stitch-pocket/) · RN 120246 · £22.50

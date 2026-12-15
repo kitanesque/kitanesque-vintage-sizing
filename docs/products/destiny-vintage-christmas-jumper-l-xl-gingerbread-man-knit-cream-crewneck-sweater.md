@@ -1,6 +1,6 @@
 ---
 title: "Destiny Vintage Christmas Jumper L-XL Gingerbread Man Knit Cream Crewneck Sweater"
-description: "Destiny · L · £18.50 - in stock at Kitanesque, UK"
+description: "Destiny · L · £12.95 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/destiny-vintage-christmas-jumper-l-xl-gingerbread-man-knit-cream-crewneck-sweater/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/destiny-vintage-christmas-jumper
 
 # Destiny Vintage Christmas Jumper L-XL Gingerbread Man Knit Cream Crewneck Sweater
 
-- **Price:** £18.50
+- **Price:** £12.95 (was £18.50)
 - **Size:** L
 - **Brand:** Destiny
 - **Colour:** Cream

@@ -1,6 +1,6 @@
 ---
 title: "Holiday Time World's Tallest Elf Christmas Red Ugly Sweatshirt Funny Xmas Oversized Crewneck Fleece"
-description: "Holiday Time · £10.50 - in stock at Kitanesque, UK"
+description: "Holiday Time · £7.35 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/holiday-time-worlds-tallest-elf-christmas-red-ugly-sweatshirt-funny-xmas-oversized-crewneck-fleece/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/holiday-time-worlds-tallest-elf-
 
 # Holiday Time World's Tallest Elf Christmas Red Ugly Sweatshirt Funny Xmas Oversized Crewneck Fleece
 
-- **Price:** £10.50
+- **Price:** £7.35 (was £10.50)
 - **Brand:** Holiday Time
 - **Colour:** Red
 - **Material:** Fleece

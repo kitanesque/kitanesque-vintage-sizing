@@ -4,13 +4,13 @@ description: "Dresses by brand: measured bust, waist and length against the labe
 canonical_url: https://kitanesque.co.uk/dress-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 13 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/dress-sizing-by-brand/](https://kitanesque.co.uk/dress-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 14 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/dress-sizing-by-brand/](https://kitanesque.co.uk/dress-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Vintage Dress Sizing by Brand: Label vs Tape
 
 On the 33 woven vintage and second-hand dresses we have measured, from 52 labels, the bust on the tape came out −0.5″ below the UK standard for the size on the listing on average: 33% ran small (more than 1″ under), 33% were true to size (within 1″) and 33% ran large (more than 1″ over). Where the waist was measured too (22 dresses), it came out +1″ against the standard. A further 31 stretch or wrap dresses (bodycon, ribbed knit, wrap fronts) are in the in-stock list and the data but not in the comparison: a stretch dress measures well under the body it is made to stretch over and a wrap has no fixed bust, so for those the size on the listing is the guide.
 
-Among the labels we have measured two or more times, Whistles came out roomiest in the bust against the UK standard for the size we listed it as (+3.5″ on average) and Dorothy Perkins tightest (−6″). Labels with two or more measured dresses get their own row. “Listed as” is the UK size on each dress’s own listing, judged from its flat measurements, never a calculation from the old label. “vs UK standard” is how much bigger or smaller the dress measured than the standard body measurement for that listed size; a dress that is meant to skim the body measures a little over it. Women’s dresses, inches throughout, measured flat and doubled. 32 of the 64 are in stock today.
+Among the labels we have measured two or more times, Whistles came out roomiest in the bust against the UK standard for the size we listed it as (+3.5″ on average) and Dorothy Perkins tightest (−6″). Labels with two or more measured dresses get their own row. “Listed as” is the UK size on each dress’s own listing, judged from its flat measurements, never a calculation from the old label. “vs UK standard” is how much bigger or smaller the dress measured than the standard body measurement for that listed size; a dress that is meant to skim the body measures a little over it. Women’s dresses, inches throughout, measured flat and doubled. 31 of the 64 are in stock today.
 
 ## Label by label
 
@@ -63,14 +63,13 @@ The dresses on this page that you can buy today, smallest listed size first. Eac
 | Morgan & Co Y2K Strapless Prom Gown Lavender Embellished Organza | UK 8 | 31″ | 25″ | 51″ | £68 |
 | Pure Collection 100% silk geometric wrap dress blue white stretch | UK 8–16 | 33″ | – | 40″ | £28.5 |
 | Tiffany & Co Tiffany Silk Strapless Maxi Dress Sample Gold | UK 8 | 32″ | 28″ | 51.5″ | £130.5 |
-| Versace Versus ’11 black cashmere wool velvet ribbed stretch | UK 8–10 | 29″ | – | 37.5″ | £67.5 |
 | Zapa Paris teal ribbed maxi dress square neck stretch | UK 8–10 | 34″ | – | 53.5″ | £26.5 |
 | Zara Rust orange asymmetric zip one shoulder midi | UK 8–10 | 32″ | 26″ | 52.5″ | £18.5 |
 | Abercrombie & Fitch Abercrombie&Fitch Grey Cable Knit Mini Flare Knit stretch | UK 10–12 | 33″ | – | 29″ | £40.5 |
 | Diane von Furstenberg DVF Cream Bodycon Fitted Pencil Dress Scoop stretch | UK 10 | 34″ | 28″ | 38.5″ | £28 |
 | Just Cavalli 2014 Floral Orient Graphic Print Relaxed Mini | UK 10 | 38″ | – | 35.5″ | £18.5 |
 | Starburst Vintage Y2K Black Beaded Strapless Mermaid Maxi | UK 10 | 31″ | 30″ | 51″ | £31.5 |
-| Chelsea Nites Y2K Red Beaded Chiffon Maxi Dress Empire | UK 12 | 35″ | 34″ | 55″ | £40.5 |
+| Chelsea Nites Y2K Red Beaded Chiffon Maxi Dress Empire | UK 12 | 35″ | 34″ | 55″ | £28 |
 | Coast Baby Blue silk blend ruffle textured mini | UK 12 | 39″ | – | 35″ | £15 |
 | Dorothy Perkins Y2K Strapless Maxi Dress Lilac Iridescent Shimmer | UK 12 | 31″ | 29″ | 50″ | £31.5 |
 | Droopy & Browns Droopy&Browns Angela Holmes Red Linen Dress Puff | UK 12 | 37″ | 30″ | 39″ | £49.5 |

@@ -1,6 +1,6 @@
 ---
 title: "Mad Engine Christmas Sweatshirt Red Stay Cool Snowman Graphic Festive Jumper Crew Neck"
-description: "Mad Engine · £9 - in stock at Kitanesque, UK"
+description: "Mad Engine · £6.30 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/mad-engine-christmas-sweatshirt-red-stay-cool-snowman-graphic-festive-crew-neck/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/mad-engine-christmas-sweatshirt-
 
 # Mad Engine Christmas Sweatshirt Red Stay Cool Snowman Graphic Festive Jumper Crew Neck
 
-- **Price:** £9
+- **Price:** £6.30 (was £9)
 - **Brand:** Mad Engine
 - **Colour:** Red
 - **Type:** Sweatshirts

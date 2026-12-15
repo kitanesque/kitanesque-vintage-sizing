@@ -1,6 +1,6 @@
 ---
 title: "Northern Reflections Vintage 90s Snowman crewneck Sweatshirt M UK 12 Cream White Christmas"
-description: "Northern Reflections · UK12 · £21.50 - in stock at Kitanesque, UK"
+description: "Northern Reflections · UK12 · £15.05 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/northern-reflections-vintage-90s-snowman-crewneck-sweatshirt-m-uk-12-cream-white-christmas/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/northern-reflections-vintage-90s
 
 # Northern Reflections Vintage 90s Snowman crewneck Sweatshirt M UK 12 Cream White Christmas
 
-- **Price:** £21.50
+- **Price:** £15.05 (was £21.50)
 - **Size:** UK12
 - **Brand:** Northern Reflections
 - **Colour:** Cream

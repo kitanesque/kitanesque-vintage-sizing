@@ -1,6 +1,6 @@
 ---
 title: "Fruit of the Loom Womens 90s Christmas Sweatshirt L Cowboy Snowman Horse Cream"
-description: "Fruit of the Loom · L · £23 - in stock at Kitanesque, UK"
+description: "Fruit of the Loom · L · £16.10 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/fruit-of-the-loom-womens-90s-christmas-sweatshirt-l-cowboy-snowman-horse-cream/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/fruit-of-the-loom-womens-90s-chr
 
 # Fruit of the Loom Womens 90s Christmas Sweatshirt L Cowboy Snowman Horse Cream
 
-- **Price:** £23
+- **Price:** £16.10 (was £23)
 - **Size:** L
 - **Brand:** Fruit of the Loom
 - **Colour:** Cream

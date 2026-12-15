@@ -1,6 +1,6 @@
 ---
 title: "Cotton Traders Christmas Jumper Penguin Santa Hat Red Knit Unisex UK 12 Snowflake Festive Xmas"
-description: "Cotton Traders · UK12 · £10.50 - in stock at Kitanesque, UK"
+description: "Cotton Traders · UK12 · £7.35 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/cotton-traders-christmas-jumper-penguin-santa-hat-red-knit-unisex-uk-12-snowflake-festive-xmas/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/cotton-traders-christmas-jumper-
 
 # Cotton Traders Christmas Jumper Penguin Santa Hat Red Knit Unisex UK 12 Snowflake Festive Xmas
 
-- **Price:** £10.50
+- **Price:** £7.35 (was £10.50)
 - **Size:** UK12
 - **Brand:** Cotton Traders
 - **Colour:** Red

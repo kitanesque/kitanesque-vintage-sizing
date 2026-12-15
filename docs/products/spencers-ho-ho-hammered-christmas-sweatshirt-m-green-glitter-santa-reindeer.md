@@ -1,6 +1,6 @@
 ---
 title: "Spencer's Ho Ho Hammered Christmas Sweatshirt M Green Glitter Santa Reindeer"
-description: "Spencer's · M · £13.50 - in stock at Kitanesque, UK"
+description: "Spencer's · M · £9.45 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/spencers-ho-ho-hammered-christmas-sweatshirt-m-green-glitter-santa-reindeer/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/spencers-ho-ho-hammered-christma
 
 # Spencer's Ho Ho Hammered Christmas Sweatshirt M Green Glitter Santa Reindeer
 
-- **Price:** £13.50
+- **Price:** £9.45 (was £13.50)
 - **Size:** M
 - **Brand:** Spencer's
 - **Colour:** Green

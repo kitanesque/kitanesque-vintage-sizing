@@ -1,6 +1,6 @@
 ---
 title: "Disney Stitch Light Up Christmas Blue Sweatshirt UK 8 Merry Stitchmas Navy Fair Isle Crewneck LED"
-description: "Disney · UK8 · £18 - in stock at Kitanesque, UK"
+description: "Disney · UK8 · £12.60 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/disney-stitch-light-up-christmas-blue-sweatshirt-uk-8-merry-stitchmas-navy-fair-isle-crewneck-led/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/disney-stitch-light-up-christmas
 
 # Disney Stitch Light Up Christmas Blue Sweatshirt UK 8 Merry Stitchmas Navy Fair Isle Crewneck LED
 
-- **Price:** £18
+- **Price:** £12.60 (was £18)
 - **Size:** UK8
 - **Brand:** Disney
 - **Colour:** Blue

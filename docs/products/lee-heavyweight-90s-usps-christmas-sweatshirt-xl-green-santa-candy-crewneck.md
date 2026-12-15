@@ -1,6 +1,6 @@
 ---
 title: "Lee Heavyweight 90s USPS Christmas Sweatshirt XL Green Santa Candy crewneck"
-description: "Lee · XL · £30.50 - in stock at Kitanesque, UK"
+description: "Lee · XL · £21.35 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/lee-heavyweight-90s-usps-christmas-sweatshirt-xl-green-santa-candy-crewneck/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/lee-heavyweight-90s-usps-christm
 
 # Lee Heavyweight 90s USPS Christmas Sweatshirt XL Green Santa Candy crewneck
 
-- **Price:** £30.50
+- **Price:** £21.35 (was £30.50)
 - **Size:** XL
 - **Brand:** Lee
 - **Colour:** Green

@@ -1,6 +1,6 @@
 ---
 title: "Time and Tru Christmas Crewneck Sweatshirt XL Red Bleached Santa Ho Ho Ho Jumper"
-description: "Time and Tru · XL · £9 - in stock at Kitanesque, UK"
+description: "Time and Tru · XL · £6.30 - in stock at Kitanesque, UK"
 canonical_url: https://kitanesque.co.uk/product/time-and-tru-christmas-crewneck-sweatshirt-xl-red-bleached-santa-ho-ho-ho-jumper/
 ---
 
@@ -8,7 +8,7 @@ canonical_url: https://kitanesque.co.uk/product/time-and-tru-christmas-crewneck-
 
 # Time and Tru Christmas Crewneck Sweatshirt XL Red Bleached Santa Ho Ho Ho Jumper
 
-- **Price:** £9
+- **Price:** £6.30 (was £9)
 - **Size:** XL
 - **Brand:** Time and Tru
 - **Colour:** Red
