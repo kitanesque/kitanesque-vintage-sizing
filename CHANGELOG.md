@@ -1,5 +1,57 @@
 # Changelog
 
+## 2026-12-07 — version 5
+
+Same dataset, same concept DOI (10.5281/zenodo.23452245), same Hugging Face repository (`kitanesque/kitanesque-vintage-sizing`), same Kaggle dataset (`andradalcaran/vintage-clothing-sizing-label-vs-tape`), same GitHub repository (`kitanesque/kitanesque-vintage-sizing`). Version DOI on Zenodo: 10.5281/zenodo.24923721. Previous version: 2026-11-29, DOI 10.5281/zenodo.24664334.
+
+**Files: eleven (eleven in the previous version).** No table was added; the eleven tables and their columns are the same as in the previous version. 3095 rows in all (was 2854 on 2026-11-29): 241 rows more than the previous version. Pieces listed, measured and sold since the previous snapshot are added; nothing was renamed or removed.
+
+| File | 2026-11-29 | 2026-12-07 |
+|---|---|---|
+| jeans | 153 rows | 165 rows |
+| knitwear | 134 rows | 146 rows |
+| dress | 57 rows | 57 rows |
+| rise | 157 rows | 169 rows |
+| labels | 546 rows | 574 rows |
+| garments | 710 rows | 778 rows |
+| runs_small | 619 rows | 682 rows |
+| inseam | 157 rows | 169 rows |
+| jeans_cuts | 153 rows | 165 rows |
+| label_sizes | 58 rows | 60 rows |
+| coat_lengths | 110 rows | 130 rows |
+
+**Columns.** The six files carried since 2026-10-26 keep their columns (`label_waist` in the jeans and front-rise files has held a value only when the label prints a W since 2026-11-22; `rise_band` follows the shop's single scale since 2026-11-10; see those entries below). The five files first released on 2026-11-29 are described column by column in `data_dictionary.md`. `make_snapshot.py` checks every live header against the documented one and stops before writing anything when a header changes; a snapshot that needed `--force` has a note about the change written here by hand.
+
+**Collection window.** Listings from 2026-08-29 to 2026-12-06 (previous version: see below).
+
+**Made with** `src/tools/datasets/publish_snapshot.py` (snapshot → Zenodo new version → Hugging Face commit → Kaggle version), package `pr/datasets-2026-12-07/`.
+
+## 2026-11-29 — version 4
+
+Same dataset, same concept DOI (10.5281/zenodo.23452245), same Hugging Face repository (`kitanesque/kitanesque-vintage-sizing`), same Kaggle dataset (`andradalcaran/vintage-clothing-sizing-label-vs-tape`), same GitHub repository (`kitanesque/kitanesque-vintage-sizing`). Version DOI on Zenodo: 10.5281/zenodo.24664334. Previous version: 2026-11-22, DOI 10.5281/zenodo.24443705.
+
+**Files: eleven (six in the previous version).** Five tables are new in this version: label size against listed size (runs_small), inside leg (inseam), jeans cuts (jeans_cuts), label size systems (label_sizes) and coat lengths (coat_lengths). 2854 rows in all (was 1642 on 2026-11-22): 1212 rows more than the previous version (+115 in the six tables carried over, 1097 in the five new ones). Pieces listed, measured and sold since the previous snapshot are added; nothing was renamed or removed.
+
+| File | 2026-11-22 | 2026-11-29 |
+|---|---|---|
+| jeans | 139 rows | 153 rows |
+| knitwear | 123 rows | 134 rows |
+| dress | 56 rows | 57 rows |
+| rise | 143 rows | 157 rows |
+| labels | 517 rows | 546 rows |
+| garments | 664 rows | 710 rows |
+| runs_small | — | 619 rows (new) |
+| inseam | — | 157 rows (new) |
+| jeans_cuts | — | 153 rows (new) |
+| label_sizes | — | 58 rows (new) |
+| coat_lengths | — | 110 rows (new) |
+
+**Columns.** The six files carried since 2026-10-26 keep their columns (`label_waist` in the jeans and front-rise files has held a value only when the label prints a W since 2026-11-22; `rise_band` follows the shop's single scale since 2026-11-10; see those entries below). The five files first released on 2026-11-29 are described column by column in `data_dictionary.md`. `make_snapshot.py` checks every live header against the documented one and stops before writing anything when a header changes; a snapshot that needed `--force` has a note about the change written here by hand.
+
+**Collection window.** Listings from 2026-08-29 to 2026-11-29 (previous version: see below).
+
+**Made with** `src/tools/datasets/publish_snapshot.py` (snapshot → Zenodo new version → Hugging Face commit → Kaggle version), package `pr/datasets-2026-11-29/`.
+
 ## 2026-11-22 — version 3
 
 Same dataset, same concept DOI (10.5281/zenodo.23452245), same Hugging Face repository (`kitanesque/kitanesque-vintage-sizing`), same Kaggle dataset (`andradalcaran/vintage-clothing-sizing-label-vs-tape`), same GitHub repository (`kitanesque/kitanesque-vintage-sizing`). Version DOI on Zenodo: 10.5281/zenodo.24443705. Previous version: 2026-10-26, DOI 10.5281/zenodo.23674846.
