@@ -4,7 +4,7 @@ description: "EU, US and other sizes printed next to the UK size on real labels.
 canonical_url: https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/
 ---
 
-> Text copy of a Kitanesque page, taken on 15 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 16 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # EU 38 in UK Size? What Real Clothing Labels Say
 
@@ -72,7 +72,7 @@ Andra's journal guide, [Italian, French and German sizes to UK, against the tape
 | 42 | 14 | French scale | 10 | Whistles | UK14 EU42 US10 | UK 14 |
 | 42 | 16 | German scale | 14 | InWear sold | EUR 42 / USA 14 / UK 16 | UK 14–16 |
 | 44 | 16 | French scale | – | Marks & Spencer | UK • 16 / EUR • 44 | UK 14–16 |
-| 44 | 16 | French scale | – | Seasalt | UK 16 · EU 44 (stored reading) | UK 16 |
+| 44 | 16 | French scale | – | Seasalt sold | UK 16 · EU 44 (stored reading) | UK 16 |
 | 46 | 20 | German scale | – | Ann Harvey sold | U K. 20 EUR. 46 | UK 20 |
 | 46 | 20 | German scale | 1X | Cynthia Rowley sold | US: 1X / CA: 1X / UK: 20 / EU:46 / AU: 20 | XL |
 | 48 | 20 | French scale | – | Autograph sold | UK -20 / EUR - 48 | UK 20 |
@@ -164,7 +164,7 @@ Our label reader works from photos. Small woven type can come out wrong. We keep
 
 Photos of the size tabs, with what we read on them. Each links to the piece.
 
-[Clements Ribeiro UK 12 · EU 38 · US 8 · listed as UK 8](https://kitanesque.co.uk/product/clements-ribeiro-custom-100-merino-knit-maxi-fitted-dress-uk-8-organza-flared/) [Whistles UK 14 · EU 42 · US 10 · listed as UK 14](https://kitanesque.co.uk/product/whistles-simone-flippy-dress-orange-red-uk-14-fit-flare-ruched-puff-sleeve/) [Poetry UK 16 · FR 44 · DE 42 · US 12 · listed as UK 14–16](https://kitanesque.co.uk/product/poetry-womens-100-cashmere-grey-taupe-oversized-jumper-open-back-uk-14-16/) [Cynthia Rowley · sold UK 20 · EU 46 · US 1X · AU 20 · CA 1X · listed as XL](https://kitanesque.co.uk/product/cynthia-rowley-womens-grey-oversized-wool-speckled-cowl-neck-chunky-jumper-xl/) [4Th & Reckless UK 14 · EU 42 · listed as UK 14](https://kitanesque.co.uk/product/4th-reckless-camel-ribbed-knit-open-back-cropped-fitted-jumper-uk-14-split-cuff-flared-sleeve-top/) [Karen Millen EU 36 · US 4 · listed as UK 8](https://kitanesque.co.uk/product/karen-millen-100-silk-off-shoulder-asymmetrical-floral-ruffle-mini-dress-fitflare-s-uk8-romantic/) [InWear · sold UK 16 · EU 42 · US 14 · listed as UK 14–16](https://kitanesque.co.uk/product/inwear-womens-white-prairie-cotton-silk-lace-button-blouse-uk-14-16-sheer-shirt/) [Seasalt UK 16 · EU 44 · listed as UK 16](https://kitanesque.co.uk/product/seasalt-cornwall-button-cardigan-uk-16-lavender-purple-wool-blend-cropped-crewneck-knit-jumper/)
+[Clements Ribeiro UK 12 · EU 38 · US 8 · listed as UK 8](https://kitanesque.co.uk/product/clements-ribeiro-custom-100-merino-knit-maxi-fitted-dress-uk-8-organza-flared/) [Whistles UK 14 · EU 42 · US 10 · listed as UK 14](https://kitanesque.co.uk/product/whistles-simone-flippy-dress-orange-red-uk-14-fit-flare-ruched-puff-sleeve/) [Poetry UK 16 · FR 44 · DE 42 · US 12 · listed as UK 14–16](https://kitanesque.co.uk/product/poetry-womens-100-cashmere-grey-taupe-oversized-jumper-open-back-uk-14-16/) [Cynthia Rowley · sold UK 20 · EU 46 · US 1X · AU 20 · CA 1X · listed as XL](https://kitanesque.co.uk/product/cynthia-rowley-womens-grey-oversized-wool-speckled-cowl-neck-chunky-jumper-xl/) [4Th & Reckless UK 14 · EU 42 · listed as UK 14](https://kitanesque.co.uk/product/4th-reckless-camel-ribbed-knit-open-back-cropped-fitted-jumper-uk-14-split-cuff-flared-sleeve-top/) [Karen Millen EU 36 · US 4 · listed as UK 8](https://kitanesque.co.uk/product/karen-millen-100-silk-off-shoulder-asymmetrical-floral-ruffle-mini-dress-fitflare-s-uk8-romantic/) [InWear · sold UK 16 · EU 42 · US 14 · listed as UK 14–16](https://kitanesque.co.uk/product/inwear-womens-white-prairie-cotton-silk-lace-button-blouse-uk-14-16-sheer-shirt/) [Marks & Spencer UK 16 · EU 44 · listed as UK 14–16](https://kitanesque.co.uk/product/ms-womens-100-cashmere-fuchsia-boat-neck-back-zip-jumper-uk-14-16-luxury-knit/)
 
 ## In stock now, with an EU size on the label
 
@@ -179,7 +179,6 @@ Photos of the size tabs, with what we read on them. Each links to the piece.
 - [Whistles Simone Flippy dress orange red UK 14 Fit& Flare Ruched…](https://kitanesque.co.uk/product/whistles-simone-flippy-dress-orange-red-uk-14-fit-flare-ruched-puff-sleeve/) — label: UK14 EU42 US10 · listed as UK 14 · £22.50
 - [White Stuff 100% Merino Wool Short Sleeve Fitted Knit Top UK…](https://kitanesque.co.uk/product/white-stuff-100-merino-wool-short-sleeve-fitted-knit-top-uk-10-12-green-pink-yellow-striped-sleeves/) — label: EU 42 · listed as UK 10–12 · £16
 - [M&S Womens 100% Cashmere Fuchsia Boat neck Back Zip Jumper UK…](https://kitanesque.co.uk/product/ms-womens-100-cashmere-fuchsia-boat-neck-back-zip-jumper-uk-14-16-luxury-knit/) — label: UK • 16 | EUR • 44 · listed as UK 14–16 · £34
-- [Seasalt Cornwall Button Cardigan UK 16 Lavender Purple Wool Blend Cropped…](https://kitanesque.co.uk/product/seasalt-cornwall-button-cardigan-uk-16-lavender-purple-wool-blend-cropped-crewneck-knit-jumper/) — label: UK 16 · EU 44 · listed as UK 16 · £30.50
 - [BHS Purple Cotton Knit Jumper UK 14-16 Button Funnel Neck Chunky…](https://kitanesque.co.uk/product/bhs-purple-cotton-knit-jumper-uk-14-16-button-funnel-neck-chunky-collar-oversized-magenta-sweater/) — label: EU 46 · listed as UK 14–16 · £13.50
 - [Wallis Womens Linen Cotton Green Rainbow Stripe Oversized Asymmetrical Top XL…](https://kitanesque.co.uk/product/wallis-linen-cotton-green-rainbow-stripe-oversized-asymmetrical-top-xl-uk18-20-lightweight-jumper/) — label: EURO 48 · listed as XL · £13.50
 - [H&M womens black white striped off shoulder fitted top UK 10–12…](https://kitanesque.co.uk/product/hm-womens-black-white-striped-off-shoulder-fitted-top-uk-10-12-minimal-bardot/) — label: EUR M | US M | MX M · listed as UK 10–12 · £6

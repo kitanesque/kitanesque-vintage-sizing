@@ -4,7 +4,7 @@ description: "The bust behind each UK size, and what our tops, dresses and coats
 canonical_url: https://kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/
 ---
 
-> Text copy of a Kitanesque page, taken on 15 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/](https://kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 16 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/](https://kitanesque.co.uk/what-bust-is-a-uk-8-10-12-14/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Bust Is a UK 8, 10, 12 and 14?
 
@@ -24,12 +24,12 @@ These are the single figures [Will it fit?](https://kitanesque.co.uk/will-it-fit
 
 | UK size | Body bust | In stock now |
 | --- | --- | --- |
-| **UK 6** | 31.5″ | 36 pieces in UK 6 → |
+| **UK 6** | 31.5″ | 35 pieces in UK 6 → |
 | **UK 8** | 33″ | 173 pieces in UK 8 → |
-| **UK 10** | 35″ | 173 pieces in UK 10 → |
-| **UK 12** | 37″ | 116 pieces in UK 12 → |
+| **UK 10** | 35″ | 172 pieces in UK 10 → |
+| **UK 12** | 37″ | 115 pieces in UK 12 → |
 | **UK 14** | 39″ | 70 pieces in UK 14 → |
-| **UK 16** | 41″ | 36 pieces in UK 16 → |
+| **UK 16** | 41″ | 35 pieces in UK 16 → |
 | **UK 18** | 43.5″ | 18 pieces in UK 18 → |
 
 In stock counts every kind of piece listed at that size, as the shop filter shows them. A piece listed across two sizes counts in both.
@@ -61,7 +61,7 @@ A median shows once there are 3 pieces; a grey count has fewer. Under ten pieces
 
 ## Knitwear and stretch pieces
 
-244 women’s pieces with a UK size are knitted, jersey or stretchy, or wrap styles with no fixed bust.
+245 women’s pieces with a UK size are knitted, jersey or stretchy, or wrap styles with no fixed bust.
 
 Measured unstretched, a stretch piece reads under the body it is made to fit, so they are out of every figure above. Knitwear has its own page: [knitwear sizing by brand](https://kitanesque.co.uk/knitwear-sizing-by-brand/).
 
@@ -93,7 +93,7 @@ The size on each listing is judged from the piece's flat measurements, and some 
 
 ### Why are knitwear and stretch tops left out?
 
-Because a stretch piece measured unstretched reads under the body it is made to fit, and a wrap has no fixed bust. 244 knitted, jersey, stretch or wrap pieces with a UK size are out of every tape figure here. Knitwear has its own page, with the bust against the size table, size by size.
+Because a stretch piece measured unstretched reads under the body it is made to fit, and a wrap has no fixed bust. 245 knitted, jersey, stretch or wrap pieces with a UK size are out of every tape figure here. Knitwear has its own page, with the bust against the size table, size by size.
 
 ## Download the data
 

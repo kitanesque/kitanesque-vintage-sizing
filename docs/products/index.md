@@ -6,7 +6,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 # Pieces in stock at Kitanesque
 
-459 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 15 December 2026.
+456 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 16 December 2026.
 
 ## Jeans (105)
 
@@ -116,10 +116,9 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Wrangler Y2K Low 8.5”Rise Bootcut Jeans W28 L34.5 Tall UK 10 Tall Western W Pocket Contrast Stitch](wrangler-y2k-low-8-5rise-bootcut-jeans-w28-l34-5-tall-uk-10-tall-western-w-pocket-contrast-stitch.md) - UK10 · £21.50
 - [XFN Y2K Low 8.5”Rise Flare Jeans UK 8-10 Petite W29 L28.5 Embroidered Pocket Western Stretch 2008](xfn-y2k-low-8-5rise-flare-jeans-uk-8-10-petite-w29-l28-5-embroidered-pocket-western-stretch-2008.md) - UK10 · £21.50
 
-## Skirts (46)
+## Skirts (44)
 
 - [Acne Studios Pacific Mix dark navy mini skirt S W26 Panelled Runway Preppy Sculptural party layer](acne-studios-pacific-mix-dark-navy-mini-skirt-s-w26-panelled-runway-preppy-sculptural-party-layer.md) - S · £130.50
-- [Ann Taylor Y2K Wool Blend A-Line Midi Skirt UK 6-8 W28 Embroidered Floral Hem Boho Beige](ann-taylor-y2k-wool-blend-a-line-midi-skirt-uk-6-8-w28-embroidered-floral-hem-boho-beige.md) - UK6 · £31.50
 - [Blair Y2K Purple Corduroy Maxi Skirt UK 8-10 W25/W33 Panelled Flared Boho Cord Fairycore](blair-y2k-purple-corduroy-maxi-skirt-uk-8-10-w25-w33-panelled-flared-boho-cord-fairycore.md) - UK10 · £28.50
 - [Braemar Womens Vintage Dog Print Wool Blend Pleated Mini Skirt Red UK10/S W29](braemar-womens-vintage-dog-print-wool-blend-pleated-mini-skirt-red-uk10-s-w29.md) - UK10 · £18
 - [Charles Gray Y2K Chunky Boucle Tweed Fluted Midi Skirt UK 12 W33 Black Pink Velvet Mermaid Trumpet](charles-gray-y2k-chunky-boucle-tweed-fluted-midi-skirt-uk-12-w33-black-pink-velvet-mermaid-trumpet.md) - UK12 · £22.50
@@ -162,7 +161,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Villa Mode Y2K Embroidered Floral Corduroy Maxi Skirt UK 18 W37 Brown Olive Floral Fishtail Boho](villa-mode-y2k-embroidered-floral-corduroy-maxi-skirt-uk-18-w37-brown-olive-floral-fishtail-boho.md) - UK18 · £22.50
 - [Vintage Wallis Womens Floral Full Midi Pleated Skirt UK8/S W26 100% Viscose](vintage-wallis-womens-floral-full-midi-pleated-skirt-uk8-s-w26-100-viscose.md) - UK8 · £22.50
 - [Y2K Denim Maxi Skirt W32 UK 12 Low Rise Panelled Mermaid Flare Curved Zip Dark Wash Long Fishtail](y2k-denim-maxi-skirt-w32-uk-12-low-rise-panelled-mermaid-flare-curved-zip-dark-wash-long-fishtail.md) - UK12 · £25
-- [Y2K Floral Embroidered Denim Mermaid Midi Skirt W31 UK 10 12 Ruffle Hem Asymmetric Fishtail Low Rise](y2k-floral-embroidered-denim-mermaid-midi-skirt-w31-uk-10-12-ruffle-hem-asymmetric-fishtail-low-rise.md) - UK10 · £30.50
 - [Zoe Womens Low Rise Embellished Denim Mini Skirt UK 8-10 W30 Beaded Sequin Raw](zoe-womens-low-rise-embellished-denim-mini-skirt-uk-8-10-w30-beaded-sequin-raw.md) - UK10 · £18
 
 ## Jumpers (42)
@@ -194,7 +192,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [M&S Chunky Rib Knit Jumper Baby Blue Crew Neck Relaxed Fit Drop Shoulder UK 10-12 Cosy Winter Knit](ms-chunky-rib-knit-jumper-baby-blue-crew-neck-relaxed-fit-drop-shoulder-uk-10-12-cosy-winter-knit.md) - UK10 · £10.50
 - [M&S Womens 100% Cashmere Fuchsia Boat neck Back Zip Jumper UK 14-16 Luxury Knit](ms-womens-100-cashmere-fuchsia-boat-neck-back-zip-jumper-uk-14-16-luxury-knit.md) - UK14 · £34
 - [Mango MNG Merino Wool Roll Neck Jumper XS UK 6/8 Brown Camel Turtleneck Minimal Knit](mango-mng-merino-wool-roll-neck-jumper-xs-uk-6-8-brown-camel-turtleneck-minimal-knit.md) - UK6 · £13.50
-- [Monsoon Vintage 90s Fair Isle V Neck Jumper UK 12 Pink Navy Wool Blend Oversized Nordic Knit](monsoon-vintage-90s-fair-isle-v-neck-jumper-uk-12-pink-navy-wool-blend-oversized-nordic-knit.md) - UK12 · £16
 - [N.Peal custom womens 100% cashmere V-neck jumper metal chain eyelet grey UK 8-12](n-peal-custom-womens-100-cashmere-v-neck-jumper-metal-chain-eyelet-grey-uk-8-12.md) - UK12 · £135
 - [Nomads Bamboo Cotton Ribbed Knit Fitted Jumper UK 8 10 Raspberry Pink Scoop Neck Soft Knit](nomads-bamboo-cotton-ribbed-knit-fitted-jumper-uk-8-10-raspberry-pink-scoop-neck-soft-knit.md) - UK8 · £13.50
 - [Peacocks Womens Christmas Jumper UK 8-10 Green Reindeer Rudolph Knit Xmas](peacocks-womens-christmas-jumper-uk-8-10-green-reindeer-rudolph-knit-xmas.md) - UK10 · £6.30
@@ -204,6 +201,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [SOCCX Womens Shiny Black Hooded Pullover Windbreaker UK 8–12 Oversized Henley](soccx-womens-shiny-black-hooded-pullover-windbreaker-uk-8-12-oversized-henley.md) - UK8 · £31.50
 - [Sandwich Floral Print Grey Gradient Ombre Knit jumper Silk-Wool slouchy boat neck top UK 10-12](sandwich-womens-y2k-knit-floral-top-grey-cotton-silk-wool-long-sleeve-slouchy-m.md) - UK10 · £25
 - [Star Wars Darth Vader Christmas Jumper S/M I'm Your Father Red Knit Sweater](star-wars-darth-vader-christmas-jumper-s-m-im-your-father-red-knit-sweater.md) - M · £11.20
+- [Stile Benetton Silk Blend Knit Fitted Top UK 8 10 Navy Blue Short Sleeve Longline Minimalist Jumper](stile-benetton-silk-blend-knit-fitted-top-uk-8-10-navy-blue-short-sleeve-longline-minimalist-jumper.md) - UK8 · £14
 - [Tahari Womens Pure 100% Cashmere Jumper Grey UK 12 Stitch Oversized Sweater](tahari-womens-pure-100-cashmere-jumper-grey-uk-12-stitch-oversized-sweater.md) - UK12 · £43
 - [Terre de Marins Men’s Y2K Cotton V Neck Jumper XL Khaki Stripe Oversized Slouch Knit Patch 2000s](terre-de-marins-mens-y2k-cotton-v-neck-jumper-xl-khaki-stripe-oversized-slouch-knit-patch-2000s.md) - XL · £12.50
 - [Tulchan 90s Womens 100% new wool red embroidered chunky boxy knit jumper UK 8-10](tulchan-90s-womens-100-new-wool-red-embroidered-chunky-boxy-knit-jumper-uk-8-10.md) - UK10 · £58.50
@@ -285,33 +283,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Zara womens Asymmetric Drape Cowl Neck Sleeveless Top Nude UK 8-10 Y2K indie](zara-womens-asymmetric-drape-cowl-neck-sleeveless-top-nude-uk-8-10-y2k-indie-2.md) - UK10 · £15
 - [Zuiki womens Y2K Metallic Glitter Fitted Crop tank Top Silver Sparkle UK 6-8](zuiki-womens-y2k-metallic-glitter-fitted-crop-tank-top-silver-sparkle-uk-6-8.md) - UK6 · £13.50
 
-## Cardigans (24)
-
-- [Anna Pure 100% New Wool Floral Embroidered Fair Isle Button Cardigan UK10-12 Crewneck Knit](anna-pure-100-new-wool-floral-embroidered-fair-isle-button-cardigan-uk10-12-crewneck-knit.md) - UK10 · £40.50
-- [Autograph 100% Cashmere Crew Neck Cardigan UK 6-8 Camel Beige Fitted Button Up Minimalist](autograph-100-cashmere-crew-neck-cardigan-uk-6-8-camel-beige-fitted-button-up-minimalist.md) - UK6 · £21.50
-- [Benetton Womens Alpaca Wool Oversized Slouchy Button Cardigan Brown UK8–10/S](benetton-womens-alpaca-wool-oversized-slouchy-button-cardigan-brown-uk8-10-s.md) - UK8 · £25
-- [Carlo Colucci Womens Merino Wool Wrap Chunky Fitted Cardigan Grey UK 8–10 Knit](carlo-colucci-womens-merino-wool-wrap-chunky-fitted-cardigan-grey-uk-8-10-knit.md) - UK8 · £63
-- [Cotton Traders Ribbed Knit Cardigan UK 12 Blue V Neck Button Up 100% Cotton Chunky Slouchy Rib](cotton-traders-ribbed-knit-cardigan-uk-12-blue-v-neck-button-up-100-cotton-chunky-slouchy-rib.md) - UK12 · £10.50
-- [Equipment Femme womens 100% Cashmere Grey Oversized Button V-Neck Cardigan UK12](equipment-femme-womens-100-cashmere-grey-oversized-button-v-neck-cardigan-uk12.md) - UK12 · £121.50
-- [Escada Heavy embellished Hand Beaded Button Cardigan UK 10-12 Turquoise Wool Floral Vintage knit](escada-heavy-embellished-hand-beaded-button-cardigan-uk-10-12-turquoise-wool-floral-vintage-knit.md) - UK10 · £76.50
-- [H&M Embellished Cropped Cardigan S UK 8/10 Taupe Brown Rhinestone Stud Crew Neck Knit](hm-embellished-cropped-cardigan-s-uk-8-10-taupe-brown-rhinestone-stud-crew-neck-knit.md) - UK10 · £9
-- [Jaeger Pure 100% Cashmere Grey Draped Open Front Relaxed Shawl Collar Cardigan UK 10–12](jaeger-womens-100-cashmere-grey-ribbed-tie-front-open-front-cardigan-uk12-14-m.md) - UK10 · £45
-- [Jette Joop Womens Pink 100% cashmere embellished rhinestone cardigan UK 10-12](jette-joop-womens-pink-100-cashmere-embellished-rhinestone-cardigan-uk-10-12.md) - UK10 · £33
-- [Jumper 1234 Womens 100% Cashmere Cardigan UK 8 Green Custom Flower Stitch Boho](jumper-1234-womens-100-cashmere-cardigan-uk-8-green-custom-flower-stitch-boho.md) - UK8 · £90
-- [M&S Collection Navy Speckled Chunky Rib Knit Cardigan XS UK 6-8 V Neck Longline Pockets](ms-collection-navy-speckled-chunky-rib-knit-cardigan-xs-uk-6-8-v-neck-longline-pockets.md) - UK6 · £10.50
-- [Marks & Spencer Y2K Black Pointelle Cotton Button Cardigan UK 12 3/4 Sleeve Empire Waist Knit Top](marks-spencer-y2k-black-pointelle-cotton-button-cardigan-uk-12-3-4-sleeve-empire-waist-knit-top.md) - UK12 · £10.50
-- [Miss Foxy Vintage Red Floral Fair Isle Button Cardigan Folk Chunky Knit UK 8–10](miss-foxy-vintage-red-floral-fair-isle-button-cardigan-folk-chunky-knit-uk-8-10.md) - UK8 · £22.50
-- [Oversized Breton Stripe Cardigan UK 16-18 Cream Navy Striped Knit Chunky Button Up Coastal Slouchy](oversized-breton-stripe-cardigan-uk-16-18-cream-navy-striped-knit-chunky-button-up-coastal-slouchy.md) - UK16 · £13.50
-- [Repeat Womens 100% Cashmere grey longline fitted button cardigan UK 8-10 v-neck](repeat-womens-100-cashmere-grey-longline-fitted-button-cardigan-uk-8-10-v-neck.md) - UK10 · £112.50
-- [Seasalt Cornwall Button Cardigan UK 16 Lavender Purple Wool Blend Cropped Crewneck Knit Jumper](seasalt-cornwall-button-cardigan-uk-16-lavender-purple-wool-blend-cropped-crewneck-knit-jumper.md) - UK16 · £30.50
-- [Theory Y2K Pure Soft 100% Alpaca Wrap V-neck Belted Cardigan UK 8-10 Dye Rust Beige Striped Knit](theory-y2k-pure-soft-100-alpaca-wrap-v-neck-belted-cardigan-uk-8-10-dye-rust-beige-striped-knit.md) - UK10 · £58.50
-- [Tianyuboge womens 100% Cashmere Baby Blue Button Fitted Crewneck Cardigan UK 6-8](tianyuboge-womens-100-cashmere-baby-blue-button-fitted-crewneck-cardigan-uk-6-8.md) - UK6 · £31.50
-- [Toast Suri Alpaca Merino Wool Cardigan UK 10-12 Olive Green Shawl Collar Open Fluffy Oversized Knit](toast-suri-alpaca-merino-wool-cardigan-uk-10-12-olive-green-shawl-collar-open-fluffy-oversized-knit.md) - UK10 · £55.50
-- [Vintage Womens Pure 100% Cashmere Beige Velvet Button Cardigan UK10-12 Beaded](vintage-womens-pure-100-cashmere-beige-velvet-button-cardigan-uk10-12-beaded.md) - UK10 · £58.50
-- [White Stuff Lavender Cotton Cardigan UK 14 V Neck Star Shell Buttons Pockets Y2K Purple Knit](white-stuff-lavender-cotton-cardigan-uk-14-v-neck-star-shell-buttons-pockets-y2k-purple-knit.md) - UK14 · £10.50
-- [White Stuff Organic Cotton Cardigan UK 10 Dark Navy Crew Neck Pointelle Button Up Knit](white-stuff-organic-cotton-cardigan-uk-10-dark-navy-crew-neck-pointelle-button-up-knit.md) - UK10 · £13.50
-- [Y2K Fine Knit V Neck Cardigan Sage Grey Blue Button Up Fitted Long Sleeve UK 8 10 Minimal Basic](y2k-fine-knit-v-neck-cardigan-sage-grey-blue-button-up-fitted-long-sleeve-uk-8-10-minimal-basic.md) - UK8 · £13.50
-
 ## Jackets (24)
 
 - [Atelier Lila Womens 100% wool multicolour paisley open front jacket UK 8-12](atelier-lila-womens-100-wool-multicolour-paisley-open-front-jacket-uk-8-12.md) - UK12 · £58.50
@@ -338,6 +309,32 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Oakwood Y2K Brown Leather Jacket Fur Collar Sherpa Penny Lane Afghan Embroidered Patch UK 8-10](oakwood-y2k-brown-leather-jacket-fur-collar-sherpa-penny-lane-afghan-embroidered-patch-uk-8-10.md) - UK10 · £99
 - [SET womens Denim Moto Zip Fitted Jacket UK12/M Blue Bleached Chunky Quilted](set-womens-denim-moto-zip-fitted-jacket-uk12-m-blue-bleached-chunky-quilted.md) - UK12 · £31.50
 - [SMJE Womens Distressed Cropped Denim Blue Button Fitted Jacket UK12–14 Trucker](smje-womens-distressed-cropped-denim-blue-button-fitted-jacket-uk12-14-trucker.md) - UK12 · £18
+
+## Cardigans (23)
+
+- [Anna Pure 100% New Wool Floral Embroidered Fair Isle Button Cardigan UK10-12 Crewneck Knit](anna-pure-100-new-wool-floral-embroidered-fair-isle-button-cardigan-uk10-12-crewneck-knit.md) - UK10 · £40.50
+- [Autograph 100% Cashmere Crew Neck Cardigan UK 6-8 Camel Beige Fitted Button Up Minimalist](autograph-100-cashmere-crew-neck-cardigan-uk-6-8-camel-beige-fitted-button-up-minimalist.md) - UK6 · £21.50
+- [Benetton Womens Alpaca Wool Oversized Slouchy Button Cardigan Brown UK8–10/S](benetton-womens-alpaca-wool-oversized-slouchy-button-cardigan-brown-uk8-10-s.md) - UK8 · £25
+- [Carlo Colucci Womens Merino Wool Wrap Chunky Fitted Cardigan Grey UK 8–10 Knit](carlo-colucci-womens-merino-wool-wrap-chunky-fitted-cardigan-grey-uk-8-10-knit.md) - UK8 · £63
+- [Cotton Traders Ribbed Knit Cardigan UK 12 Blue V Neck Button Up 100% Cotton Chunky Slouchy Rib](cotton-traders-ribbed-knit-cardigan-uk-12-blue-v-neck-button-up-100-cotton-chunky-slouchy-rib.md) - UK12 · £10.50
+- [Equipment Femme womens 100% Cashmere Grey Oversized Button V-Neck Cardigan UK12](equipment-femme-womens-100-cashmere-grey-oversized-button-v-neck-cardigan-uk12.md) - UK12 · £121.50
+- [Escada Heavy embellished Hand Beaded Button Cardigan UK 10-12 Turquoise Wool Floral Vintage knit](escada-heavy-embellished-hand-beaded-button-cardigan-uk-10-12-turquoise-wool-floral-vintage-knit.md) - UK10 · £76.50
+- [H&M Embellished Cropped Cardigan S UK 8/10 Taupe Brown Rhinestone Stud Crew Neck Knit](hm-embellished-cropped-cardigan-s-uk-8-10-taupe-brown-rhinestone-stud-crew-neck-knit.md) - UK10 · £9
+- [Jaeger Pure 100% Cashmere Grey Draped Open Front Relaxed Shawl Collar Cardigan UK 10–12](jaeger-womens-100-cashmere-grey-ribbed-tie-front-open-front-cardigan-uk12-14-m.md) - UK10 · £45
+- [Jette Joop Womens Pink 100% cashmere embellished rhinestone cardigan UK 10-12](jette-joop-womens-pink-100-cashmere-embellished-rhinestone-cardigan-uk-10-12.md) - UK10 · £33
+- [Jumper 1234 Womens 100% Cashmere Cardigan UK 8 Green Custom Flower Stitch Boho](jumper-1234-womens-100-cashmere-cardigan-uk-8-green-custom-flower-stitch-boho.md) - UK8 · £90
+- [M&S Collection Navy Speckled Chunky Rib Knit Cardigan XS UK 6-8 V Neck Longline Pockets](ms-collection-navy-speckled-chunky-rib-knit-cardigan-xs-uk-6-8-v-neck-longline-pockets.md) - UK6 · £10.50
+- [Marks & Spencer Y2K Black Pointelle Cotton Button Cardigan UK 12 3/4 Sleeve Empire Waist Knit Top](marks-spencer-y2k-black-pointelle-cotton-button-cardigan-uk-12-3-4-sleeve-empire-waist-knit-top.md) - UK12 · £10.50
+- [Miss Foxy Vintage Red Floral Fair Isle Button Cardigan Folk Chunky Knit UK 8–10](miss-foxy-vintage-red-floral-fair-isle-button-cardigan-folk-chunky-knit-uk-8-10.md) - UK8 · £22.50
+- [Oversized Breton Stripe Cardigan UK 16-18 Cream Navy Striped Knit Chunky Button Up Coastal Slouchy](oversized-breton-stripe-cardigan-uk-16-18-cream-navy-striped-knit-chunky-button-up-coastal-slouchy.md) - UK16 · £13.50
+- [Repeat Womens 100% Cashmere grey longline fitted button cardigan UK 8-10 v-neck](repeat-womens-100-cashmere-grey-longline-fitted-button-cardigan-uk-8-10-v-neck.md) - UK10 · £112.50
+- [Theory Y2K Pure Soft 100% Alpaca Wrap V-neck Belted Cardigan UK 8-10 Dye Rust Beige Striped Knit](theory-y2k-pure-soft-100-alpaca-wrap-v-neck-belted-cardigan-uk-8-10-dye-rust-beige-striped-knit.md) - UK10 · £58.50
+- [Tianyuboge womens 100% Cashmere Baby Blue Button Fitted Crewneck Cardigan UK 6-8](tianyuboge-womens-100-cashmere-baby-blue-button-fitted-crewneck-cardigan-uk-6-8.md) - UK6 · £31.50
+- [Toast Suri Alpaca Merino Wool Cardigan UK 10-12 Olive Green Shawl Collar Open Fluffy Oversized Knit](toast-suri-alpaca-merino-wool-cardigan-uk-10-12-olive-green-shawl-collar-open-fluffy-oversized-knit.md) - UK10 · £55.50
+- [Vintage Womens Pure 100% Cashmere Beige Velvet Button Cardigan UK10-12 Beaded](vintage-womens-pure-100-cashmere-beige-velvet-button-cardigan-uk10-12-beaded.md) - UK10 · £58.50
+- [White Stuff Lavender Cotton Cardigan UK 14 V Neck Star Shell Buttons Pockets Y2K Purple Knit](white-stuff-lavender-cotton-cardigan-uk-14-v-neck-star-shell-buttons-pockets-y2k-purple-knit.md) - UK14 · £10.50
+- [White Stuff Organic Cotton Cardigan UK 10 Dark Navy Crew Neck Pointelle Button Up Knit](white-stuff-organic-cotton-cardigan-uk-10-dark-navy-crew-neck-pointelle-button-up-knit.md) - UK10 · £13.50
+- [Y2K Fine Knit V Neck Cardigan Sage Grey Blue Button Up Fitted Long Sleeve UK 8 10 Minimal Basic](y2k-fine-knit-v-neck-cardigan-sage-grey-blue-button-up-fitted-long-sleeve-uk-8-10-minimal-basic.md) - UK8 · £13.50
 
 ## Shorts (23)
 

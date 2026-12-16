@@ -4,13 +4,13 @@ description: "Dating vintage clothing from its labels, RN numbers and care symbo
 canonical_url: https://kitanesque.co.uk/date-vintage-clothing-by-label/
 ---
 
-> Text copy of a Kitanesque page, taken on 15 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/date-vintage-clothing-by-label/](https://kitanesque.co.uk/date-vintage-clothing-by-label/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 16 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/date-vintage-clothing-by-label/](https://kitanesque.co.uk/date-vintage-clothing-by-label/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # How to Date Vintage Clothing from Its Label
 
-To date a vintage piece from its label, read four things together: the RN or CA number, which fixes the earliest year the maker could have used that label; the country of manufacture, which rules out years for countries that have since changed name; the care wording or symbols, compulsory in the United States from 1972 and symbols only from 1997; and the fibre names, where trade names such as Crimplene belong to a decade while generic names mostly say which side of the Atlantic the label was written for. On the 921 labels we have photographed and read on our own pieces (459 in stock, the rest sold), 176 carry an RN or CA number, 369 name a country and 257 carry care wording. None of these is a proof on its own; together they narrow a piece to a decade.
+To date a vintage piece from its label, read four things together: the RN or CA number, which fixes the earliest year the maker could have used that label; the country of manufacture, which rules out years for countries that have since changed name; the care wording or symbols, compulsory in the United States from 1972 and symbols only from 1997; and the fibre names, where trade names such as Crimplene belong to a decade while generic names mostly say which side of the Atlantic the label was written for. On the 922 labels we have photographed and read on our own pieces (456 in stock, the rest sold), 176 carry an RN or CA number, 369 name a country and 257 carry care wording. None of these is a proof on its own; together they narrow a piece to a decade.
 
-Everything below is counted from those labels and rebuilds itself as pieces are listed or sold. Where a rule comes from outside our own rail, the reference is linked. Updated 15 December 2026 (newest label reading). Decades on our listings with a read label: Y2K 311 · 90s 85 · 70s 18 · 80s 17.
+Everything below is counted from those labels and rebuilds itself as pieces are listed or sold. Where a rule comes from outside our own rail, the reference is linked. Updated 16 December 2026 (newest label reading). Decades on our listings with a read label: Y2K 311 · 90s 85 · 70s 18 · 80s 17.
 
 ## RN number lookup: RN and CA numbers on the label, and the earliest year they date
 
@@ -77,7 +77,7 @@ The countries on our own labels, 369 pieces that name one:
 | --- | --- | --- | --- |
 | China | 156 | 84 | mass production from the 1980s; little by itself |
 | Italy | 46 | 18 | any decade; read the care tag and fibres |
-| Bangladesh | 23 | 10 | export garment industry from the 1980s |
+| Bangladesh | 23 | 9 | export garment industry from the 1980s |
 | UK | 21 | 8 | any decade; read the care tag and fibres |
 | USA | 14 | 10 | any decade; read the care tag and fibres |
 | Turkey | 13 | 4 | European brands' near-shore factories, 1990s onwards |
@@ -163,7 +163,7 @@ That the piece most likely pre-dates the late 1990s. Hong Kong was a major garme
 
 ### Why does my 1970s jacket have no care label?
 
-Because care labels only became compulsory in the United States with the FTC Care Labeling Rule, issued in December 1971 and in force from 1972, and in the UK and Europe they have always been voluntary: fibre content is the legal requirement there, care wording is a courtesy. Leather, fur and suede are outside the US rule as well. On our pieces, 257 of 921 labels carry care wording, and it is the European habit of writing temperatures ("wash at 30°", 29 of ours) that often gives away where a piece was labelled.
+Because care labels only became compulsory in the United States with the FTC Care Labeling Rule, issued in December 1971 and in force from 1972, and in the UK and Europe they have always been voluntary: fibre content is the legal requirement there, care wording is a courtesy. Leather, fur and suede are outside the US rule as well. On our pieces, 257 of 922 labels carry care wording, and it is the European habit of writing temperatures ("wash at 30°", 29 of ours) that often gives away where a piece was labelled.
 
 ### Can I date a piece from the fibre name on the label?
 

@@ -4,15 +4,15 @@ description: "RN and CA numbers on our labels checked against the US and Canadia
 canonical_url: https://kitanesque.co.uk/who-made-it-rn-ca-numbers/
 ---
 
-> Text copy of a Kitanesque page, taken on 15 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 16 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Who Made It? RN and CA Numbers on Our Labels, Checked Against the Registers
 
-We looked up the 244 RN and CA numbers printed on 176 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 15 December 2026). For 102 of them, on 76 pieces, the register names the brand on the label or the company that holds that brand's numbers: 58 different numbers from 42 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
+We looked up the 244 RN and CA numbers printed on 176 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 16 December 2026). For 102 of them, on 76 pieces, the register names the brand on the label or the company that holds that brand's numbers: 58 different numbers from 42 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
 
 An RN or CA number on a label tells you which company holds that registration. It can be the maker, the importer, the distributor or the seller, so the tables give the holder as the register names it and say nothing more about the companies.
 
-The numbers are read from our own photos of each label. Updated 15 December 2026.
+The numbers are read from our own photos of each label. Updated 16 December 2026.
 
 ## Brands whose number sits under another name
 
