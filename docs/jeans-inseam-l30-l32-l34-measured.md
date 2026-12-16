@@ -4,7 +4,7 @@ description: "What L30, L32 and L34 mean: the inside leg measured on our jeans."
 canonical_url: https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 14 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 15 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/](https://kitanesque.co.uk/jeans-inseam-l30-l32-l34-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Do L30, L32 and L34 Mean on Jeans? Inseam Measured
 
@@ -53,8 +53,8 @@ Our bands take [New Look](https://help-uk.newlook.com/hc/en-gb/articles/44076862
 | Length | New Look’s leg | Our tape | Pairs | Share | In stock |
 | --- | --- | --- | --- | --- | --- |
 | Petite | 28″ (L28) | under 29″ | 23 | 13 % | 12 |
-| Short | 30″ (L30) | 29–30½″ | 69 | 40 % | 45 |
-| Regular | 32″ (L32) | 31–32½″ | 55 | 32 % | 35 |
+| Short | 30″ (L30) | 29–30½″ | 69 | 40 % | 44 |
+| Regular | 32″ (L32) | 31–32½″ | 55 | 32 % | 34 |
 | Long | 34″ (L34) | 33–34½″ | 24 | 14 % | 14 |
 | Tall | 36″ (L36) | 35″ and over | 2 | 1 % | 1 |
 
@@ -165,7 +165,7 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 - [Glo Flare mid 9.5”rise charcoal jeans W34 L28.5 Petite UK 12-14…](https://kitanesque.co.uk/product/glo-flare-mid-9-5rise-charcoal-jeans-w34-l28-5-petite-uk-12-14-embroidered-firefly-rhinestone/) — inside leg 28.5″ · listed as UK 12–14 · £29.50
 - [XFN Y2K Low 8.5”Rise Flare Jeans UK 8-10 Petite W29 L28.5…](https://kitanesque.co.uk/product/xfn-y2k-low-8-5rise-flare-jeans-uk-8-10-petite-w29-l28-5-embroidered-pocket-western-stretch-2008/) — inside leg 28.5″ · listed as UK 8–10 · £21.50
 
-### Short (29–30½″): 45 in stock
+### Short (29–30½″): 44 in stock
 
 - [Wrangler Aura bootcut flared mid 10”rise blue jeans W35 L29…](https://kitanesque.co.uk/product/wrangler-aura-womens-bootcut-mid-10rise-blue-jeans-w35-l29-uk-16-embroidered/) — inside leg 29″ · listed as UK 14–16 · £21.50
 - [Brody Womens y2k Mid Rise 9.5” Bootcut Flare Blue Jeans W32 L29…](https://kitanesque.co.uk/product/brody-womens-y2k-mid-rise-9-5-bootcut-flare-blue-jeans-w32-l29-uk-12-14-stitch/) — inside leg 29″ · listed as UK 12–14 · £19.50
@@ -179,7 +179,6 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 - [Miss Sixty Y2K Extra Low Rise 7” Flare Jeans Petite W26 L29 UK…](https://kitanesque.co.uk/product/miss-sixty-y2k-extra-low-rise-7-flare-jeans-petite-w26-l29-uk-6-8-contrast-stitch-stretch-denim/) — inside leg 29″ · listed as UK 6–8 · £34
 - [7 For All Mankind Y2K Low 8.5”Rise Flare Jeans W30 L29 Petite…](https://kitanesque.co.uk/product/7-for-all-mankind-y2k-low-8-5rise-flare-jeans-w30-l29-petite-uk-10-12-embroidered-rhinestone-denim/) — inside leg 29″ · listed as UK 10–12 · £39.50
 - [True Religion Julie Womens Low rise 7.5” slim skinny W23L29.5”…](https://kitanesque.co.uk/product/true-religion-julie-womens-low-rise-7-5-slim-skinny-w23l29-5-uk-4-6-blue-jeans/) — inside leg 29.5″ · listed as UK 4–6 · £36
-- [Cowgirl Womens embroidered floral bootcut jeans W28 L29.5 low…](https://kitanesque.co.uk/product/cowgirl-womens-embroidered-floral-bootcut-jeans-w28-l29-5-low-rise-8-uk-8-y2k/) — inside leg 29.5″ · listed as UK 8 · £22.50
 - [V Cristina Womens Jeans Y2K Low 9”Rise Bootcut Jeans W32 L29.5…](https://kitanesque.co.uk/product/v-cristina-womens-jeans-y2k-low-9rise-bootcut-jeans-w32-l29-5-uk8-10-rhinestone/) — inside leg 29.5″ · listed as UK 8–10 · £20.50
 - [John Galliano Y2K Low 7”Rise Straight Jeans W27 L29.5 UK 8…](https://kitanesque.co.uk/product/john-galliano-y2k-low-7rise-straight-jeans-w27-l29-5-uk-8-chunky-studded-zip-leather-embroidered/) — inside leg 29.5″ · listed as UK 8 · £86
 - [WallFlower Y2K Flared Low rise 8.5” Bootcut Blue Jeans W27 L30…](https://kitanesque.co.uk/product/wallflower-womens-low-rise-8-5-bootcut-flared-jeans-w27-l30-uk8-stitch-pocket/) — inside leg 30″ · listed as UK 8–10 · £22.50
@@ -213,7 +212,7 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 - [M&S Slim Boot Mid 10”Rise Bootcut Jeans UK 12 W30 L30.5 Leg…](https://kitanesque.co.uk/product/ms-slim-boot-mid-10rise-bootcut-jeans-uk-12-w30-l30-5-leg-western-stitch-pockets-stretch-blue/) — inside leg 30.5″ · £11.50
 - [Wallflower Y2K Low 8”Rise Bootcut Jeans W29 L30 UK 8-10 Light…](https://kitanesque.co.uk/product/wallflower-y2k-low-8rise-bootcut-jeans-w29-l30-uk-8-10-light-wash-embroidered-pocket-stretch/) — inside leg 30.5″ · listed as UK 8–10 · £16
 
-### Regular (31–32½″): 35 in stock
+### Regular (31–32½″): 34 in stock
 
 - [Earl Jeans Womens Low 9” Rise W31 L31 UK10 Embellished Chunky…](https://kitanesque.co.uk/product/earl-jeans-womens-low-9-rise-w31-l31-uk10-embellished-chunky-rhinestone-bootcut/) — inside leg 31″ · listed as UK 10 · £24
 - [Axcess Liz Claiborne Womens Low Rise 8.5” Bootcut Flare Jeans…](https://kitanesque.co.uk/product/axcess-liz-claiborne-womens-low-rise-8-5-bootcut-flare-jeans-uk10-s-w29-stitch/) — inside leg 31″ · listed as UK 10 · £25
@@ -242,7 +241,6 @@ Labels with 3 or more measured pairs. The inside leg is our tape on each pair.
 - [NCE Nucleo Y2K Mid 10.5”Rise Bootcut Jeans W36 L32 UK 16-18…](https://kitanesque.co.uk/product/nce-nucleo-y2k-mid-10-5rise-bootcut-jeans-w36-l32-uk-16-18-embroidered-rhinestone-flare-denim/) — inside leg 32″ · listed as UK 16–18 · £18
 - [Sonoma Life+Style Y2K Mid 10”Rise Bootcut Jeans W34 L32 UK 16…](https://kitanesque.co.uk/product/sonoma-lifestyle-y2k-mid-10rise-bootcut-jeans-w34-l32-uk-16-embroidered-stitch-pocket-denim/) — inside leg 32″ · listed as UK 16 · £16
 - [Miss Sixty Y2K Ultra Low 7”Rise Flared Jeans W30 L32 UK 10 Made…](https://kitanesque.co.uk/product/miss-sixty-y2k-ultra-low-7rise-flared-jeans-w30-l32-uk-10-made-in-italy-faded-blue-stretch/) — inside leg 32″ · listed as UK 10 · £37.50
-- [Levi’s ’94 Baggy Ultra Wide Leg Jeans W29 L32 UK 6/8 Washed…](https://kitanesque.co.uk/product/levis-94-baggy-ultra-wide-leg-jeans-w29-l32-uk-6-8-washed-black-faded-skater-high-10-5rise/) — inside leg 32″ · listed as UK 6–8 · £21.50
 - [City Streets Y2K Low 7.5”Rise Flare Jeans UK 8 W31 L32…](https://kitanesque.co.uk/product/city-streets-y2k-low-7-5rise-flare-jeans-uk-8-w31-l32-rhinestone-flap-pocket-sequin-embellished/) — inside leg 32″ · listed as UK 8 · £25
 - [Miss Me Y2K Womens low rise 7”embellished embroidered bootcut…](https://kitanesque.co.uk/product/miss-me-y2k-womens-low-rise-7embellished-embroidered-bootcut-jeans-w26l32-5-uk8/) — inside leg 32.5″ · listed as UK 8 · £45
 - [Aeropostale Womens Bootcut low 7” rise blue jeans W30 L32.5 UK…](https://kitanesque.co.uk/product/aeropostale-womens-bootcut-low-7-rise-blue-jeans-w30-l32-5-uk-8-embellished-y2k/) — inside leg 32.5″ · listed as UK 8 · £27

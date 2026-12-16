@@ -4,7 +4,7 @@ description: "Flare, bootcut and straight jeans: hem and thigh measured, cut by 
 canonical_url: https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 14 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 15 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Flare vs Bootcut vs Straight Jeans: What’s the Difference? The Hem Measured
 
@@ -23,10 +23,10 @@ Medians are the middle pair of each group. “Middle half” is where half the p
 | Skinny & slim | 12 | 5.5″ (11″ round) | 5″–6″ | 4″–6.5″ | 9.5″ | 58 % | 6 |
 | Mom, boyfriend & tapered | 4 (too few to call a rule) | – | – | 5.5″–7.5″ | – | – | 1 |
 | Straight | 3 (too few to call a rule) | – | – | 6.5″–7.5″ | – | – | 3 |
-| Bootcut | 56 | 8.5″ (17″ round) | 7.5″–9″ | 6″–10.5″ | 11″ | 76 % | 38 |
+| Bootcut | 56 | 8.5″ (17″ round) | 7.5″–9″ | 6″–10.5″ | 11″ | 76 % | 37 |
 | Bootcut flare (both words) | 29 | 9″ (18″ round) | 9″–9.5″ | 4.5″–11″ | 11″ | 82 % | 18 |
 | Flare | 54 | 9.5″ (19″ round) | 9″–10″ | 7″–14″ | 10.5″ | 88 % | 34 |
-| Wide leg & baggy | 6 | 10″ (20″ round) | 7.5″–11″ | 7.5″–13.5″ | 12.5″ | 85 % | 5 |
+| Wide leg & baggy | 6 | 10″ (20″ round) | 7.5″–11″ | 7.5″–13.5″ | 12.5″ | 85 % | 4 |
 
 ## Where bootcut and flare overlap
 
@@ -106,7 +106,7 @@ More in [Women's skinny jeans](https://kitanesque.co.uk/product-category/women/w
 
 More in [Women's straight jeans](https://kitanesque.co.uk/product-category/women/womens-straight-jeans/)
 
-### Bootcut: 38 in stock
+### Bootcut: 37 in stock
 
 - [Roberto Cavalli Womens leopard print slim bootcut jeans low…](https://kitanesque.co.uk/product/roberto-cavalli-womens-leopard-print-slim-bootcut-jeans-low-rise-7-5-w29l34-uk8/) — hem 6″ · thigh 9.5″ · listed as UK 8 · £85.50
 - [Miss Me Y2K Womens low rise 7”embellished embroidered bootcut…](https://kitanesque.co.uk/product/miss-me-y2k-womens-low-rise-7embellished-embroidered-bootcut-jeans-w26l32-5-uk8/) — hem 6.5″ · thigh 10″ · listed as UK 8 · £45
@@ -124,7 +124,6 @@ More in [Women's straight jeans](https://kitanesque.co.uk/product-category/women
 - [Cato Womens Navy High Rise 10.5” Embroidered Bootcut Curvy…](https://kitanesque.co.uk/product/cato-womens-navy-high-rise-10-5-embroidered-bootcut-curvy-jeans-uk12-14-w31-l30/) — hem 8″ · thigh 11″ · listed as UK 12–14 · £16
 - [Express Womens Bootcut Jeans low 7.5”rise blue W35 L29 UK12-14…](https://kitanesque.co.uk/product/express-womens-bootcut-jeans-low-7-5rise-blue-w35-l29-uk12-14-embroidered-swirl/) — hem 8″ · thigh 11.5″ · listed as UK 12–14 · £18
 - [M&S Slim Boot Mid 10”Rise Bootcut Jeans UK 12 W30 L30.5 Leg…](https://kitanesque.co.uk/product/ms-slim-boot-mid-10rise-bootcut-jeans-uk-12-w30-l30-5-leg-western-stitch-pockets-stretch-blue/) — hem 8″ · thigh 10″ · £11.50
-- [Cowgirl Womens embroidered floral bootcut jeans W28 L29.5 low…](https://kitanesque.co.uk/product/cowgirl-womens-embroidered-floral-bootcut-jeans-w28-l29-5-low-rise-8-uk-8-y2k/) — hem 8.5″ · thigh 9.5″ · listed as UK 8 · £22.50
 - [Womens Y2K Mid 10.5”Rise Bootcut Jeans W33 L32 UK 16-18…](https://kitanesque.co.uk/product/womens-y2k-mid-10-5rise-bootcut-jeans-w33-l32-uk-16-18-rhinestone-flap-pockets/) — hem 8.5″ · thigh 13″ · listed as UK 16–18 · £18
 - [Silver Womens Bootcut Jeans mid 9”rise blue W32L33 UK 14…](https://kitanesque.co.uk/product/silver-womens-bootcut-jeans-mid-9rise-blue-w32l33-uk-14-embroidered-flap-pocket/) — hem 8.5″ · thigh 11″ · listed as UK 14 · £16
 - [Rock & Roll Denim Y2K Low 8.5”Rise Bootcut Jeans W27 L29 UK 6-8…](https://kitanesque.co.uk/product/rock-roll-denim-y2k-low-8-5rise-bootcut-jeans-w27-l29-uk-6-8-stitch-western/) — hem 8.5″ · thigh 10″ · listed as UK 6–8 · £24
@@ -211,11 +210,10 @@ More in [Women's flare jeans](https://kitanesque.co.uk/product-category/women/wo
 
 More in [Women's flare jeans](https://kitanesque.co.uk/product-category/women/womens-flare-jeans/)
 
-### Wide leg & baggy: 5 in stock
+### Wide leg & baggy: 4 in stock
 
 - [Vagabond womens wide leg jeans W30 L30 UK 8-10 blue pleated…](https://kitanesque.co.uk/product/vagabond-womens-wide-leg-jeans-w30-l30-uk-8-10-blue-pleated-high-rise-11-5/) — hem 7.5″ · thigh 12.5″ · listed as UK 8–10 · £31.50
 - [Asos High 12.5”Rise Baggy Barrel Dad Jeans W28 L30.5 UK 8…](https://kitanesque.co.uk/product/asos-high-12-5rise-baggy-barrel-dad-jeans-w28-l30-5-uk-8-washed-sand-beige-relaxed-wide-leg-y2k/) — hem 7.5″ · thigh 13″ · listed as UK 8 · £14
-- [Levi’s ’94 Baggy Ultra Wide Leg Jeans W29 L32 UK 6/8 Washed…](https://kitanesque.co.uk/product/levis-94-baggy-ultra-wide-leg-jeans-w29-l32-uk-6-8-washed-black-faded-skater-high-10-5rise/) — hem 10″ · thigh 11.5″ · listed as UK 6–8 · £21.50
 - [ASOS Womens High Rise 11.5” Wide Leg Jeans W26 30 UK 8 Tan…](https://kitanesque.co.uk/product/asos-womens-high-rise-11-5-wide-leg-jeans-w26-30-uk-8-tan-brown-baggy-denim/) — hem 11″ · thigh 12.5″ · listed as UK 8 · £19.50
 - [Diesel Custom Wide Baggy Leg Jeans W29L31 UK 10 High 11”Rise…](https://kitanesque.co.uk/product/diesel-custom-wide-baggy-leg-jeans-w29l31-uk-10-high-11rise-lace-up-leopard-zip/) — hem 13.5″ · thigh 13.5″ · listed as UK 10 · £115
 

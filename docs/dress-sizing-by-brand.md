@@ -4,13 +4,13 @@ description: "Dresses by brand: measured bust, waist and length against the labe
 canonical_url: https://kitanesque.co.uk/dress-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 14 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/dress-sizing-by-brand/](https://kitanesque.co.uk/dress-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 15 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/dress-sizing-by-brand/](https://kitanesque.co.uk/dress-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Vintage Dress Sizing by Brand: Label vs Tape
 
-On the 33 woven vintage and second-hand dresses we have measured, from 52 labels, the bust on the tape came out −0.5″ below the UK standard for the size on the listing on average: 33% ran small (more than 1″ under), 33% were true to size (within 1″) and 33% ran large (more than 1″ over). Where the waist was measured too (22 dresses), it came out +1″ against the standard. A further 31 stretch or wrap dresses (bodycon, ribbed knit, wrap fronts) are in the in-stock list and the data but not in the comparison: a stretch dress measures well under the body it is made to stretch over and a wrap has no fixed bust, so for those the size on the listing is the guide.
+On the 34 woven vintage and second-hand dresses we have measured, from 52 labels, the bust on the tape came out −0.5″ below the UK standard for the size on the listing on average: 32% ran small (more than 1″ under), 35% were true to size (within 1″) and 32% ran large (more than 1″ over). Where the waist was measured too (23 dresses), it came out +1″ against the standard. A further 31 stretch or wrap dresses (bodycon, ribbed knit, wrap fronts) are in the in-stock list and the data but not in the comparison: a stretch dress measures well under the body it is made to stretch over and a wrap has no fixed bust, so for those the size on the listing is the guide.
 
-Among the labels we have measured two or more times, Whistles came out roomiest in the bust against the UK standard for the size we listed it as (+3.5″ on average) and Dorothy Perkins tightest (−6″). Labels with two or more measured dresses get their own row. “Listed as” is the UK size on each dress’s own listing, judged from its flat measurements, never a calculation from the old label. “vs UK standard” is how much bigger or smaller the dress measured than the standard body measurement for that listed size; a dress that is meant to skim the body measures a little over it. Women’s dresses, inches throughout, measured flat and doubled. 31 of the 64 are in stock today.
+Among the labels we have measured two or more times, Whistles came out roomiest in the bust against the UK standard for the size we listed it as (+3.5″ on average) and Dorothy Perkins tightest (−6″). Labels with two or more measured dresses get their own row. “Listed as” is the UK size on each dress’s own listing, judged from its flat measurements, never a calculation from the old label. “vs UK standard” is how much bigger or smaller the dress measured than the standard body measurement for that listed size; a dress that is meant to skim the body measures a little over it. Women’s dresses, inches throughout, measured flat and doubled. 32 of the 65 are in stock today.
 
 ## Label by label
 
@@ -24,6 +24,7 @@ Among the labels we have measured two or more times, Whistles came out roomiest 
 | Guess | 2 (2 in stock) | UK 6–8 | 29–30″ | – | – | – | 28.5–33″ | 90s |
 | Karen Millen | 2 (1 in stock) | UK 4–8 | 31–33″ | 0″ | +1″ (1) | true to size | 35.5–39.5″ | – |
 | Louis Feraud | 2 (1 in stock) | UK 8–10 | 34–36″ | +0.5″ | +2.5″ (2) | true to size | 33.5″ | 90s, 80s |
+| Morilee | 2 (1 in stock) | UK 8–20 | 35–41″ | +1″ | +1.5″ (2) | true to size | 54″ | Y2K |
 
 “Runs” is read from the bust: more than 1″ under the standard for the listed size is “runs small”, more than 1″ over is “runs large”, anything between is true to size. The waist column shows the average on the dresses where a waist could be measured (count in brackets); shifts and slips have none. Stretch dresses count towards a label’s row but not towards its averages.
 
@@ -36,7 +37,7 @@ Every woven dress we have measured, whatever the label, grouped by the UK size o
 | UK 6–8 | 3 | 29–32″ | 32.3″ | −1.5″ | 26″ (2) | 25.3″ | +1″ |
 | UK 8 | 6 | 31–36″ | 33″ | 0″ | 25–28″ (4) | 26″ | +0.5″ |
 | UK 8–10 | 5 | 32–37″ | 34″ | +0.5″ | 26–29″ (2) | 27″ | +0.5″ |
-| UK 10 | 4 | 31–38″ | 35″ | 0″ | 26.4–31″ (3) | 28″ | +1″ |
+| UK 10 | 5 | 31–38″ | 35″ | 0″ | 26.4–31″ (4) | 28″ | +1″ |
 | UK 12 | 7 | 31–40″ | 37″ | 0″ | 29–36″ (5) | 30″ | +2″ |
 | UK 14 | 2 | 38–41″ | 39″ | +0.5″ | 33–36″ (2) | 32″ | +2.5″ |
 
@@ -68,6 +69,7 @@ The dresses on this page that you can buy today, smallest listed size first. Eac
 | Abercrombie & Fitch Abercrombie&Fitch Grey Cable Knit Mini Flare Knit stretch | UK 10–12 | 33″ | – | 29″ | £40.5 |
 | Diane von Furstenberg DVF Cream Bodycon Fitted Pencil Dress Scoop stretch | UK 10 | 34″ | 28″ | 38.5″ | £28 |
 | Just Cavalli 2014 Floral Orient Graphic Print Relaxed Mini | UK 10 | 38″ | – | 35.5″ | £18.5 |
+| Morilee Mori Lee Y2K Embellished Halter Mermaid Maxi | UK 10 | 35″ | 28″ | 54″ | £76.5 |
 | Starburst Vintage Y2K Black Beaded Strapless Mermaid Maxi | UK 10 | 31″ | 30″ | 51″ | £31.5 |
 | Chelsea Nites Y2K Red Beaded Chiffon Maxi Dress Empire | UK 12 | 35″ | 34″ | 55″ | £28 |
 | Coast Baby Blue silk blend ruffle textured mini | UK 12 | 39″ | – | 35″ | £15 |
@@ -89,11 +91,11 @@ The dresses on this page that you can buy today, smallest listed size first. Eac
 
 ### Do vintage dresses run small?
 
-Not as a rule. Across the 33 woven dresses we have measured, the bust came out −0.5″ against the UK standard for the size we listed on average; 11 of them (33%) measured more than an inch under the standard, 11 (33%) were within an inch and 11 (33%) more than an inch over. Stretch dresses are left out of that count: measured flat they read far under the body they are made for, so the listed size is the guide there. Among the labels we have measured two or more times, Whistles came out roomiest in the bust against the UK standard for the size we listed it as (+3.5″ on average) and Dorothy Perkins tightest (−6″).
+Not as a rule. Across the 34 woven dresses we have measured, the bust came out −0.5″ against the UK standard for the size we listed on average; 11 of them (32%) measured more than an inch under the standard, 12 (35%) were within an inch and 11 (32%) more than an inch over. Stretch dresses are left out of that count: measured flat they read far under the body they are made for, so the listed size is the guide there. Among the labels we have measured two or more times, Whistles came out roomiest in the bust against the UK standard for the size we listed it as (+3.5″ on average) and Dorothy Perkins tightest (−6″).
 
 ### What bust is a UK 10 vintage dress?
 
-On the 4 dresses we listed as UK 10, the bust measured 31–38″ round, against a UK standard of about 35″ for that size; the average came out 0″. We size each dress by its flat measurements, not by the number sewn into it, so a dress listed as UK 10 is meant to fit a UK 10 today.
+On the 5 dresses we listed as UK 10, the bust measured 31–38″ round, against a UK standard of about 35″ for that size; the average came out 0″. We size each dress by its flat measurements, not by the number sewn into it, so a dress listed as UK 10 is meant to fit a UK 10 today.
 
 ### What bust is a UK 12 vintage dress?
 
@@ -101,7 +103,7 @@ On the 7 dresses we listed as UK 12, the bust measured 31–40″ round, against
 
 ### Is a 1990s size 12 the same as a size 12 today?
 
-Not reliably, which is why we list by the tape, not by the label. Our dresses by decade, bust against the UK standard for the size we listed: Y2K −1.5″ (10 dresses); 80s +0.5″ (2 dresses); 90s −3″ (3 dresses). The number on an old label is only a starting point; the bust and waist measurements on each listing are what tell you whether it fits.
+Not reliably, which is why we list by the tape, not by the label. Our dresses by decade, bust against the UK standard for the size we listed: Y2K −1.5″ (11 dresses); 80s +0.5″ (2 dresses); 90s −3″ (3 dresses). The number on an old label is only a starting point; the bust and waist measurements on each listing are what tell you whether it fits.
 
 ### Do Coast dresses run small or true to size?
 
@@ -113,16 +115,16 @@ Laid flat and unstretched: bust straight across under the arms and doubled, wais
 
 ### Where do these numbers come from?
 
-From our own listings. Every dress we sell is measured flat before it goes online, and this page reads those measurements straight from the catalogue, sold dresses included. It rebuilds itself when a dress is added or sold; the newest dress in it was listed on 13 December 2026.
+From our own listings. Every dress we sell is measured flat before it goes online, and this page reads those measurements straight from the catalogue, sold dresses included. It rebuilds itself when a dress is added or sold; the newest dress in it was listed on 14 December 2026.
 
 ## Download the data
 
 Every dress on this page, one line each, as a plain CSV file: label, the UK size we listed, bust, waist and hips measured round, the UK standard for that size, length, decade, whether it is a stretch dress, in stock or sold, the date it was listed and a link to the listing. The file is generated from the live catalogue, so it is as current as the tables above.
 
-[kitanesque-dress-measurements.csv](https://kitanesque.co.uk/kitanesque-dress-measurements.csv) · 64 dresses · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-dress-measurements.csv](https://kitanesque.co.uk/kitanesque-dress-measurements.csv) · 65 dresses · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 Dated snapshot of 7 December 2026, citable: [Zenodo (DOI 10.5281/zenodo.24923721)](https://doi.org/10.5281/zenodo.24923721) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). New versions every few months; the file above is always current.
 
 Related: [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) · [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [Knitwear sizing by brand](https://kitanesque.co.uk/knitwear-sizing-by-brand/) · [Italian, French and German sizes to UK](https://kitanesque.co.uk/italian-french-german-sizes-to-uk/) · [All women’s dresses](https://kitanesque.co.uk/product-category/women/all-womens-dresses/)
 
-Built from the measurements on our own listings and rebuilt as dresses come and go. Jumpsuits, playsuits and co-ords are left out. Updated 13 December 2026 (the newest dress in the tables).
+Built from the measurements on our own listings and rebuilt as dresses come and go. Jumpsuits, playsuits and co-ords are left out. Updated 14 December 2026 (the newest dress in the tables).

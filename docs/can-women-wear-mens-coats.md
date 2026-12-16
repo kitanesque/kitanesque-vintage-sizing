@@ -4,7 +4,7 @@ description: "Men's coats against women's: chest, shoulders, sleeve and length m
 canonical_url: https://kitanesque.co.uk/can-women-wear-mens-coats/
 ---
 
-> Text copy of a Kitanesque page, taken on 14 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 15 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Can Women Wear Men’s Coats?
 
@@ -26,7 +26,7 @@ We noted where the shoulder seam sits, where the sleeve ends and where the hem f
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Denim trucker jacket | Men’s M | 46″ | – | 19″ | 25.5″ | covered by a bag strap | cuff at the wrist | over the hip |
 | Leather bomber jacket sold | Men’s XL | 50″ | – | 19.5″ | 28″ | dropped well down her upper arm | over her hand to the fingertips | ribbed hem at the hip |
-| Suede shearling coat | Men’s M | 45″ | – | 17″ | 33.5″ | dropped past her shoulder | covers her hands | mid-thigh |
+| Suede shearling coat sold | Men’s M | 45″ | – | 17″ | 33.5″ | dropped past her shoulder | covers her hands | mid-thigh |
 | Checked wool blazer | Men’s L | 45″ | 19.5″ | 17″ | 31.5″ | padded shoulder stands out past hers | over her hand to the fingers | upper thigh |
 | Cashmere and wool blazer | Men’s L/XL | 48″ | – | 17″ | 32″ | padded shoulder stands out past hers | over her hand to the fingertips | upper thigh |
 | Belted leather trench coat | Men’s XL | 50″ | – | 18.5″ | 33″ | dropped past her shoulder | over her hand to the fingers | upper thigh |
@@ -81,7 +81,7 @@ The same comparison for tops, knits kept apart from woven pieces: a knit measure
 | **Men’s shirts and woven tops** | 7 | 48″ | 43–53″ | 20″ (3) | 30″ (7) |
 | Women’s woven tops | 33 | 38″ | 26–58″ | 17.5″ (10) | 24″ (30) |
 | **Men’s jumpers and knits** | 14 | 43.5″ | 38–48″ | 20″ (12) | 27.75″ (14) |
-| Women’s knits and stretch tops | 218 | 38″ | 24–58″ | 18″ (168) | 24″ (218) |
+| Women’s knits and stretch tops | 220 | 38″ | 24–58″ | 18″ (170) | 24″ (220) |
 
 The chest of our men's M jumpers and knits (median 41.5″, 4 pieces) matches the women's knits we list as UK 12–14 (41.5″, 18 knits), UK 12 (41″, 17 knits) and UK 14–16 (42″, 15 knits). The chest of our men's L jumpers and knits (median 44.5″, 4 pieces) has no women's size within an inch of it; the nearest are L (46″, 5 knits) and UK 16 (43″, 4 knits). Under ten pieces: too few to call a rule.
 
@@ -120,7 +120,7 @@ Our men's coats and jackets measure a median 31.5″ from the highest point of t
 
 ### Do men's shirts and jumpers fit women the same way?
 
-They run wider too: our 7 men's shirts and other non-stretch tops measure a median 48″ round the chest, against 38″ on 33 women's; our 14 men's jumpers and knits 43.5″, against 38″ on 218 women's knits and stretch tops. Knits are measured unstretched, so they read under the body they fit. Under ten pieces: too few to call a rule.
+They run wider too: our 7 men's shirts and other non-stretch tops measure a median 48″ round the chest, against 38″ on 33 women's; our 14 men's jumpers and knits 43.5″, against 38″ on 220 women's knits and stretch tops. Knits are measured unstretched, so they read under the body they fit. Under ten pieces: too few to call a rule.
 
 ### How do I know if a men's coat will fit me?
 
@@ -133,7 +133,6 @@ Narrowest chest first. Prices are live.
 | Piece | Listed as | Chest | Shoulders | Pit to cuff | Length | Price |
 | --- | --- | --- | --- | --- | --- | --- |
 | Austin Reed Vintage Mens Pure Wool Checked Blazer 42R/L 90s… | Men's L | 45″ | 19.5″ | 17″ | 31.5″ | £40.50 |
-| Allander House of Fraser Men’s brown suede shearling… | Men's M | 45″ | – | 17″ | 33.5″ | £49.50 |
 | Atlas Mens Vintage Denim Button Trucker Outdoor Oversized… | Men's M | 46″ | – | 19″ | 25.5″ | £27 |
 | Crombie mens wool cashmere blazer 44L charcoal grey micro… | – | 46″ | – | 16.5″ | 33″ | £31.50 |
 | Principles Men Vintage Cashmere Wool Blazer Sage Green… | Men's L/XL | 48″ | – | 17″ | 32″ | £40.50 |
