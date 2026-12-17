@@ -4,11 +4,11 @@ description: "How to check cashmere, with the labels from our own stock."
 canonical_url: https://kitanesque.co.uk/is-it-real-cashmere/
 ---
 
-> Text copy of a Kitanesque page, taken on 16 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 17 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Is It Real Cashmere? What the Labels and the Fabric Tell You
 
-**Real cashmere starts with the composition tag: it should say 100% cashmere, or give the exact blend, and the knit should agree with it.** Of the 97 cashmere pieces we have handled (31 in stock today), we have read the composition tag on 65: 59 say 100% cashmere and 6 give a blend, most often with wool (3), merino wool (2), silk (1).
+**Real cashmere starts with the composition tag: it should say 100% cashmere, or give the exact blend, and the knit should agree with it.** Of the 98 cashmere pieces we have handled (31 in stock today), we have read the composition tag on 65: 59 say 100% cashmere and 6 give a blend, most often with wool (3), merino wool (2), silk (1).
 
 Updated 27 November 2026 · built from the labels on our own pieces and rebuilt as pieces come and go.
 
@@ -110,7 +110,7 @@ It gives the composition as a percentage. Of the 65 cashmere pieces whose compos
 
 ### Is a cashmere blend real cashmere?
 
-Yes, when the tag gives the percentages: 70% cashmere and 30% silk is real cashmere, but it is not 100%, and we describe it as a blend. 6 of the 97 cashmere pieces we have handled are blends, most often with wool or silk.
+Yes, when the tag gives the percentages: 70% cashmere and 30% silk is real cashmere, but it is not 100%, and we describe it as a blend. 6 of the 98 cashmere pieces we have handled are blends, most often with wool or silk.
 
 ### Where was most of the cashmere you handled made?
 
@@ -118,7 +118,7 @@ Of the 42 cashmere labels with a country on them: China (23), UK (9), Italy (3),
 
 ### Which cashmere labels have you handled most?
 
-97 pieces so far (31 in stock today), most often John Lewis (6), Marks & Spencer (5), F&F (5), Autograph (5), Brora (4), Pure Collection (4), Repeat (3), H&M (3).
+98 pieces so far (31 in stock today), most often John Lewis (6), Marks & Spencer (5), F&F (5), Autograph (5), Brora (4), Pure Collection (4), Repeat (3), H&M (3).
 
 ### What do cashmere care labels say?
 
