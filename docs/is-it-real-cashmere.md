@@ -4,13 +4,13 @@ description: "How to check cashmere, with the labels from our own stock."
 canonical_url: https://kitanesque.co.uk/is-it-real-cashmere/
 ---
 
-> Text copy of a Kitanesque page, taken on 17 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 18 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Is It Real Cashmere? What the Labels and the Fabric Tell You
 
-**Real cashmere starts with the composition tag: it should say 100% cashmere, or give the exact blend, and the knit should agree with it.** Of the 98 cashmere pieces we have handled (31 in stock today), we have read the composition tag on 65: 59 say 100% cashmere and 6 give a blend, most often with wool (3), merino wool (2), silk (1).
+**Real cashmere starts with the composition tag: it should say 100% cashmere, or give the exact blend, and the knit should agree with it.** Of the 99 cashmere pieces we have handled (32 in stock today), we have read the composition tag on 65: 59 say 100% cashmere and 6 give a blend, most often with wool (3), merino wool (2), silk (1).
 
-Updated 27 November 2026 · built from the labels on our own pieces and rebuilt as pieces come and go.
+Updated 18 December 2026 · built from the labels on our own pieces and rebuilt as pieces come and go.
 
 ## What the label should say
 
@@ -22,7 +22,7 @@ On the 65 cashmere tags we have read, the cashmere percentage was 100% (59), 70%
 
 **Labels we have handled most:** John Lewis (6), Marks & Spencer (5), F&F (5), Autograph (5), Brora (4), Pure Collection (4), Repeat (3), H&M (3).
 
-**What the care labels say** (48 labels with care instructions): dry flat (29), wash inside out (14), hand wash (12), do not bleach (11), wash at 30° (11), wash with similar colours (9). Every care label we have read, by material: [how to wash vintage clothes, what the labels say](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/).
+**What the care labels say** (49 labels with care instructions): dry flat (29), wash inside out (14), hand wash (12), wash at 30° (12), do not bleach (11), wash with similar colours (9). Every care label we have read, by material: [how to wash vintage clothes, what the labels say](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/).
 
 ## What to check on the piece
 
@@ -110,7 +110,7 @@ It gives the composition as a percentage. Of the 65 cashmere pieces whose compos
 
 ### Is a cashmere blend real cashmere?
 
-Yes, when the tag gives the percentages: 70% cashmere and 30% silk is real cashmere, but it is not 100%, and we describe it as a blend. 6 of the 98 cashmere pieces we have handled are blends, most often with wool or silk.
+Yes, when the tag gives the percentages: 70% cashmere and 30% silk is real cashmere, but it is not 100%, and we describe it as a blend. 6 of the 99 cashmere pieces we have handled are blends, most often with wool or silk.
 
 ### Where was most of the cashmere you handled made?
 
@@ -118,10 +118,10 @@ Of the 42 cashmere labels with a country on them: China (23), UK (9), Italy (3),
 
 ### Which cashmere labels have you handled most?
 
-98 pieces so far (31 in stock today), most often John Lewis (6), Marks & Spencer (5), F&F (5), Autograph (5), Brora (4), Pure Collection (4), Repeat (3), H&M (3).
+99 pieces so far (32 in stock today), most often John Lewis (6), Marks & Spencer (5), F&F (5), Autograph (5), Brora (4), Pure Collection (4), Repeat (3), H&M (3).
 
 ### What do cashmere care labels say?
 
-On the 48 cashmere labels with care instructions we have read, the commonest are dry flat (29), wash inside out (14), hand wash (12), do not bleach (11), wash at 30° (11). What every care label we have read says, by material, is on our care-label page.
+On the 49 cashmere labels with care instructions we have read, the commonest are dry flat (29), wash inside out (14), hand wash (12), wash at 30° (12), do not bleach (11). What every care label we have read says, by material, is on our care-label page.
 
 **Related:** [How we check every piece](https://kitanesque.co.uk/authentication/) · [Cashmere knitwear](https://kitanesque.co.uk/product-category/women/cashmere-knitwear/) · [What the care labels say](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/) · [Second-hand cashmere brands and prices](https://kitanesque.co.uk/second-hand-cashmere-brands-prices/) · [Knitwear sizing by brand](https://kitanesque.co.uk/knitwear-sizing-by-brand/)
