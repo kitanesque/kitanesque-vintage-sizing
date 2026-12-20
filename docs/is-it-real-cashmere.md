@@ -4,11 +4,11 @@ description: "How to check cashmere, with the labels from our own stock."
 canonical_url: https://kitanesque.co.uk/is-it-real-cashmere/
 ---
 
-> Text copy of a Kitanesque page, taken on 19 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 20 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Is It Real Cashmere? What the Labels and the Fabric Tell You
 
-**Real cashmere starts with the composition tag: it should say 100% cashmere, or give the exact blend, and the knit should agree with it.** Of the 100 cashmere pieces we have handled (32 in stock today), we have read the composition tag on 66: 59 say 100% cashmere and 7 give a blend, most often with merino wool (3), wool (3), cotton (2).
+**Real cashmere starts with the composition tag: it should say 100% cashmere, or give the exact blend, and the knit should agree with it.** Of the 100 cashmere pieces we have handled (31 in stock today), we have read the composition tag on 66: 59 say 100% cashmere and 7 give a blend, most often with merino wool (3), wool (3), cotton (2).
 
 Updated 19 December 2026 · built from the labels on our own pieces and rebuilt as pieces come and go.
 
@@ -20,7 +20,7 @@ On the 66 cashmere tags we have read, the cashmere percentage was 100% (59), 70%
 
 **Country on the label** (43 labels with one): China (24), UK (9), Italy (3), Cambodia (3), Madagascar (1), Bangladesh (1). The country is one detail among several, not proof.
 
-**Labels we have handled most:** John Lewis (6), Marks & Spencer (5), F&F (5), Autograph (5), Brora (4), Pure Collection (4), Repeat (3), H&M (3).
+**Labels we have handled most:** John Lewis (6), F&F (5), Autograph (5), Marks & Spencer (5), Brora (4), Pure Collection (4), Repeat (3), H&M (3).
 
 **What the care labels say** (50 labels with care instructions): dry flat (29), wash inside out (15), hand wash (12), do not bleach (12), wash at 30° (12), wash with similar colours (9). Every care label we have read, by material: [how to wash vintage clothes, what the labels say](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/).
 
@@ -118,7 +118,7 @@ Of the 43 cashmere labels with a country on them: China (24), UK (9), Italy (3),
 
 ### Which cashmere labels have you handled most?
 
-100 pieces so far (32 in stock today), most often John Lewis (6), Marks & Spencer (5), F&F (5), Autograph (5), Brora (4), Pure Collection (4), Repeat (3), H&M (3).
+100 pieces so far (31 in stock today), most often John Lewis (6), F&F (5), Autograph (5), Marks & Spencer (5), Brora (4), Pure Collection (4), Repeat (3), H&M (3).
 
 ### What do cashmere care labels say?
 

@@ -4,15 +4,15 @@ description: "RN and CA numbers on our labels checked against the US and Canadia
 canonical_url: https://kitanesque.co.uk/who-made-it-rn-ca-numbers/
 ---
 
-> Text copy of a Kitanesque page, taken on 19 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 20 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Who Made It? RN and CA Numbers on Our Labels, Checked Against the Registers
 
-We looked up the 257 RN and CA numbers printed on 185 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 19 December 2026). For 110 of them, on 80 pieces, the register names the brand on the label or the company that holds that brand's numbers: 58 different numbers from 42 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
+We looked up the 260 RN and CA numbers printed on 186 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 20 December 2026). For 110 of them, on 80 pieces, the register names the brand on the label or the company that holds that brand's numbers: 58 different numbers from 42 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
 
 An RN or CA number on a label tells you which company holds that registration. It can be the maker, the importer, the distributor or the seller, so the tables give the holder as the register names it and say nothing more about the companies.
 
-The numbers are read from our own photos of each label. Updated 19 December 2026.
+The numbers are read from our own photos of each label. Updated 20 December 2026.
 
 ## Brands whose number sits under another name
 
@@ -52,7 +52,7 @@ On these labels the register gives the number to a company whose name is not the
 | **Cruel Girl** | RN 17901 | Miller International Inc. | FTC, USA | Cruel Girl womens low rise 9” bootcut side slit flare jeans… |
 | **Dave & Johnny** | RN 97495 | Dave & Johnny Ltd. | FTC, USA | 1 sold |
 | **Diesel** | CA 25594 | Diesel Canada Inc. | Competition Bureau, Canada | DieselStyleLab womens Denim fitted Jacket UK8-10 light wash… Diesel womens reversible sequin logo black sweatshirt… +3 more in stock, 3 sold |
-| **Diesel** | RN 93243 | Diesel U.S.A., Inc. | FTC, USA | DieselStyleLab womens Denim fitted Jacket UK8-10 light wash… Diesel womens reversible sequin logo black sweatshirt… +4 more in stock, 3 sold |
+| **Diesel** | RN 93243 | Diesel U.S.A., Inc. | FTC, USA | DieselStyleLab womens Denim fitted Jacket UK8-10 light wash… Diesel womens reversible sequin logo black sweatshirt… +3 more in stock, 4 sold |
 | **Dolce & Gabbana** | RN 104883 | Dolce & Gabbana U.S.A., Inc. | FTC, USA | Dolce&Gabbana Leopard Bra balconette bikini top Swimwear… Dolce & Gabbana Y2K Ultra Low 7”Rise Slim Straight Jeans… |
 | **Escada** | CA 02575 | Escada Canada Inc | Competition Bureau, Canada | Laurel by Escada womens navy silk wool satin fitted button… Escada Heavy embellished Hand Beaded Button Cardigan UK… |
 | **Escada** | RN 61891 | Escada America LLC | FTC, USA | Laurel by Escada womens navy silk wool satin fitted button… Escada Heavy embellished Hand Beaded Button Cardigan UK… |
@@ -105,7 +105,7 @@ The holder of a number can be the importer or the shop that sold the garment, an
 
 ## What we left out, and why
 
-Of the 257 numbers we read, 6 returned nothing from the register, 140 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
+Of the 260 numbers we read, 6 returned nothing from the register, 143 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
 
 ## Questions about RN and CA numbers
 
@@ -155,11 +155,11 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 
 ### What if the number on a label belongs to another company?
 
-141 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
+144 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
 
 ## In stock now, with a checked number
 
-45 pieces in stock with a listed number · show ▾
+44 pieces in stock with a listed number · show ▾
 
 - [Abercrombie&Fitch Womens Grey Cable Knit Mini Flare Knit…](https://kitanesque.co.uk/product/abercrombiefitch-womens-grey-cable-knit-mini-flare-knit-dress-rabbit-uk-10-12/) · CA 50316, RN 75654 · £40.50
 - [Abercrombie & Fitch Vintage 90s Cable Knit Cricket Jumper L…](https://kitanesque.co.uk/product/abercrombie-fitch-vintage-90s-cable-knit-cricket-jumper-l-yellow-cotton-v-neck-tennis-sweater/) · RN 75654 · £48.50
@@ -177,7 +177,6 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 - [Diesel Custom Wide Baggy Leg Jeans W29L31 UK 10 High…](https://kitanesque.co.uk/product/diesel-custom-wide-baggy-leg-jeans-w29l31-uk-10-high-11rise-lace-up-leopard-zip/) · CA 25594, RN 93243 · £115
 - [Diesel Black Wool Military Coat UK 12-14 Belted Winter…](https://kitanesque.co.uk/product/diesel-black-wool-military-coat-uk-12-14-belted-winter-trench-y2k-epaulettes-button-front-minimalist/) · CA 25594, RN 93243 · £48.50
 - [Diesel Lhela Y2K Low 7.5”Rise Bootcut Jeans W31 L32 UK 10…](https://kitanesque.co.uk/product/diesel-lhela-y2k-low-7-5rise-bootcut-jeans-w31-l32-uk-10-distressed-star-embroidered-pocket-mcbling/) · CA 25594, RN 93243 · £36
-- [Diesel Cherock Y2K Low 7”Rise Skinny Jeans W29 L33 UK 8…](https://kitanesque.co.uk/product/diesel-cherock-y2k-low-7rise-skinny-jeans-w29-l33-uk-8-wrap-denim-belt-stretch-distressed/) · RN 93243 · £37.50
 - [Dolce&Gabbana Leopard Bra balconette bikini top Swimwear…](https://kitanesque.co.uk/product/dolcegabbana-leopard-bra-balconette-bikini-top-swimwear-lingerie-32b-uk8-10/) · RN 104883 · £49.50
 - [Dolce & Gabbana Y2K Ultra Low 7”Rise Slim Straight Jeans…](https://kitanesque.co.uk/product/dolce-gabbana-y2k-ultra-low-7rise-slim-straight-jeans-w26-l34-5-uk-8-dark-wash-stretch-waist/) · RN 104883 · £52
 - [Laurel by Escada womens navy silk wool satin fitted button…](https://kitanesque.co.uk/product/laurel-by-escada-womens-navy-silk-wool-satin-fitted-button-blazer-uk8-10-jacket/) · CA 02575, RN 61891 · £67.50

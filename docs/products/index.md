@@ -6,7 +6,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 # Pieces in stock at Kitanesque
 
-467 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 19 December 2026.
+470 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 20 December 2026.
 
 ## Jeans (112)
 
@@ -40,9 +40,9 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [City Streets Y2K Low 7.5”Rise Flare Jeans UK 8 W31 L32 Rhinestone Flap Pocket Sequin Embellished](city-streets-y2k-low-7-5rise-flare-jeans-uk-8-w31-l32-rhinestone-flap-pocket-sequin-embellished.md) - UK8 · £25
 - [Cos Womens Jeans Y2K Mid 9.5”Rise Flare UK14 W34 L28 Petite Embroidered Floral](cos-womens-jeans-y2k-mid-9-5rise-flare-uk14-w34-l28-petite-embroidered-floral.md) - UK14 · £16
 - [Cruel Girl womens low rise 9” bootcut side slit flare jeans Tall W35L34 UK 14-16](cruel-girl-womens-low-rise-9-bootcut-side-slit-flare-jeans-tall-w35l34-uk-14-16.md) - UK14 · £37.50
-- [Diesel Cherock Y2K Low 7”Rise Skinny Jeans W29 L33 UK 8 Wrap Denim Belt Stretch Distressed](diesel-cherock-y2k-low-7rise-skinny-jeans-w29-l33-uk-8-wrap-denim-belt-stretch-distressed.md) - UK8 · £37.50
 - [Diesel Custom Wide Baggy Leg Jeans W29L31 UK 10 High 11”Rise Lace Up Leopard Zip](diesel-custom-wide-baggy-leg-jeans-w29l31-uk-10-high-11rise-lace-up-leopard-zip.md) - UK10 · £115
 - [Diesel Lhela Y2K Low 7.5”Rise Bootcut Jeans W31 L32 UK 10 Distressed Star Embroidered Pocket Mcbling](diesel-lhela-y2k-low-7-5rise-bootcut-jeans-w31-l32-uk-10-distressed-star-embroidered-pocket-mcbling.md) - UK10 · £36
+- [Dolce & Gabbana 90s J&ANS High 10” Rise Black Sateen Skinny Jeans W26 L30 UK 8 Slim Tapered Leg](dolce-gabbana-90s-jans-high-10-rise-black-sateen-skinny-jeans-w26-l30-uk-8-slim-tapered-leg.md) - UK8 · £36
 - [Dolce & Gabbana Y2K Ultra Low 7”Rise Slim Straight Jeans W26 L34.5 UK 8 Dark Wash Stretch Waist](dolce-gabbana-y2k-ultra-low-7rise-slim-straight-jeans-w26-l34-5-uk-8-dark-wash-stretch-waist.md) - UK8 · £52
 - [Earl Jeans Womens Low 9” Rise W31 L31 UK10 Embellished Chunky Rhinestone Bootcut](earl-jeans-womens-low-9-rise-w31-l31-uk10-embellished-chunky-rhinestone-bootcut.md) - UK10 · £24
 - [Express Womens Bootcut Jeans low 7.5”rise blue W35 L29 UK12-14 embroidered swirl](express-womens-bootcut-jeans-low-7-5rise-blue-w35-l29-uk12-14-embroidered-swirl.md) - UK12 · £18
@@ -59,13 +59,13 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [L.A. Idol womens bootcut jeans Low rise 9.5” W37 L30.5 UK 18-20 embellished y2k](l-a-idol-womens-bootcut-jeans-low-rise-9-5-w37-l30-5-uk-18-20-embellished-y2k.md) - UK18 · £40.50
 - [L.E.I. Y2K Low 9”Rise Bootcut Flare Jeans W36 L33 UK 14 Light Wash Embroidered Pocket Rhinestone](l-e-i-y2k-low-9rise-bootcut-flare-jeans-w36-l33-uk-14-light-wash-embroidered-pocket-rhinestone.md) - UK14 · £25
 - [L.e.i. Y2K Low 8”Rise Flare Jeans W28 L34 UK 10 Tall Embroidered Light Acid Wash Hiphugger](l-e-i-y2k-low-8rise-flare-jeans-w28-l34-uk-10-tall-embroidered-light-acid-wash-hiphugger.md) - UK10 · £23
-- [L.e.i. Y2K Low 9”Rise Flare Jeans W33 L33 UK 12 Koi Fish Studded Embroidered Pocket Dark Wash](l-e-i-y2k-low-9rise-flare-jeans-w33-l33-uk-12-koi-fish-studded-embroidered-pocket-dark-wash.md) - UK12 · £26
 - [L.e.i. womens low rise 9” petite flare blue jeans UK 16-18 W36 L26.5 embroidered](l-e-i-womens-low-rise-9-petite-flare-blue-jeans-uk-16-18-w36-l26-5-embroidered.md) - UK16 · £21.50
 - [Luciano Dante Womens low rise 8.5” bootcut blue jeans W32 L31 UK 12-14 y2k bow](luciano-dante-womens-low-rise-8-5-bootcut-blue-jeans-w32-l31-uk-12-14-y2k-bow.md) - UK12 · £22.50
 - [Maurices Womens Bootcut mid 9.5”rise blue jeans W31 L30 UK 10-12 embroidered y2k](maurices-womens-bootcut-mid-9-5rise-blue-jeans-w31-l30-uk-10-12-embroidered-y2k.md) - UK10 · £21.50
 - [Maurices Womens Low Rise 9.5” Bootcut Flare Studded Jeans UK 14-16 W35 L30](maurices-womens-low-rise-9-5-bootcut-flare-studded-jeans-uk-14-16-w35-l30.md) - UK14 · £25
 - [Maurices Womens Y2K Mid Rise 10” Bootcut Jeans W34L32.5 UK 14 Embroidered Pocket](maurices-womens-y2k-mid-rise-10-bootcut-jeans-w34l32-5-uk-14-embroidered-pocket.md) - UK14 · £25
 - [Maurices Womens low rise 8.5” flare blue jeans W35 L30.5 embroidered UK 16-18](maurices-womens-low-rise-8-5-flare-blue-jeans-w35-l30-5-embroidered-uk-16-18.md) - UK16 · £25
+- [Maurices Y2K Low 8.5”Rise Bootcut Jeans Short UK 12 W32 L29.5 Embroidered M Pocket Faded Wash](maurices-y2k-low-8-5rise-bootcut-jeans-short-uk-12-w32-l29-5-embroidered-m-pocket-faded-wash.md) - UK12 · £16
 - [Maurices womens bootcut low 8.5”rise blue jeans UK12 W32L28.5 Petite embroidered](maurices-womens-bootcut-low-8-5rise-blue-jeans-uk12-w32l28-5-petite-embroidered.md) - UK12 · £21.50
 - [Mavi Womens Y2K Mid 9”Rise Bootcut Jeans W32L30 UK10 Stitched Embroidered Pocket](mavi-womens-y2k-mid-9rise-bootcut-jeans-w32l30-uk10-stitched-embroidered-pocket.md) - UK10 · £25
 - [Miss Me Womens Low 7”Rise Straight Jeans W27 L33.5 UK 8 Y2K Embellished Pocket](miss-me-womens-low-7rise-straight-jeans-w27-l33-5-uk-8-y2k-embellished-pocket.md) - UK8 · £39.50
@@ -123,9 +123,10 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Wrangler Y2K Low 8”Rise Flared Jeans W32 L34 UK 10 Western Embroidered Rhinestone Pocket](wrangler-y2k-low-8rise-flared-jeans-w32-l34-uk-10-western-embroidered-rhinestone-pocket.md) - UK10 · £27
 - [XFN Y2K Low 8.5”Rise Flare Jeans UK 8-10 Petite W29 L28.5 Embroidered Pocket Western Stretch 2008](xfn-y2k-low-8-5rise-flare-jeans-uk-8-10-petite-w29-l28-5-embroidered-pocket-western-stretch-2008.md) - UK10 · £21.50
 
-## Skirts (50)
+## Skirts (51)
 
 - [Acne Studios Pacific Mix dark navy mini skirt S W26 Panelled Runway Preppy Sculptural party layer](acne-studios-pacific-mix-dark-navy-mini-skirt-s-w26-panelled-runway-preppy-sculptural-party-layer.md) - S · £130.50
+- [Aspenny Y2K Denim UK 10-12 W31/32 Midi Skirt Dark Wash Flared Mermaid Fluted Ribbon Tie Fishtail](aspenny-y2k-denim-uk-10-12-w31-32-midi-skirt-dark-wash-flared-mermaid-fluted-ribbon-tie-fishtail.md) - UK10 · £19.50
 - [Blair Y2K Purple Corduroy Maxi Skirt UK 8-10 W25/W33 Panelled Flared Boho Cord Fairycore](blair-y2k-purple-corduroy-maxi-skirt-uk-8-10-w25-w33-panelled-flared-boho-cord-fairycore.md) - UK10 · £28.50
 - [Bongo Y2K Denim Maxi A-line Skirt W29 UK 8-10 Cargo Utility Pocket Back Slit Full length Vintage](bongo-y2k-denim-maxi-a-line-skirt-w29-uk-8-10-cargo-utility-pocket-back-slit-full-length-vintage.md) - UK10 · £25
 - [Braemar Womens Vintage Dog Print Wool Blend Pleated Mini Skirt Red UK10/S W29](braemar-womens-vintage-dog-print-wool-blend-pleated-mini-skirt-red-uk10-s-w29.md) - UK10 · £18
@@ -138,7 +139,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Esprit y2k Low rise Denim Mini Skirt UK 8-10 W30 Zip Pockets Cargo grunge casual festival](esprit-jeans-womens-low-rise-denim-cargo-mini-skirt-uk10-w30-zip-pockets.md) - UK10 · £20.50
 - [Eve Y2K Denim Maxi Skirt W35 UK 16-18 Mermaid Fishtail Sequin Embroidered Embellished Taffeta Flare](eve-y2k-denim-maxi-skirt-w35-uk-16-18-mermaid-fishtail-sequin-embroidered-embellished-taffeta-flare.md) - UK16 · £48.50
 - [FDJ French Dressing Y2K Denim Midi Pencil Skirt Low Rise Jean Uk12 W31 street](fdj-french-dressing-y2k-denim-midi-pencil-skirt-low-rise-jean-uk12-w31-street-2.md) - UK12 · £27
-- [Faded Glory Y2K Denim Midi Skirt W29 UK 8-10 Panelled Flared Mermaid Godet Light Wash 2000s](faded-glory-y2k-denim-midi-skirt-w29-uk-8-10-panelled-flared-mermaid-godet-light-wash-2000s.md) - UK10 · £13.50
 - [For Joseph Vintage Y2K Denim Trumpet Maxi Skirt UK 8-10 W29 Sweet Flare Godet Fishtail Light Wash](for-joseph-vintage-y2k-denim-trumpet-maxi-skirt-uk-8-10-w29-sweet-flare-godet-fishtail-light-wash.md) - UK10 · £41
 - [Hirsch Vintage White Linen Maxi Fishtail Skirt UK14-16 W32 Mermaid Flare Boho](hirsch-vintage-white-linen-maxi-fishtail-skirt-uk14-16-w32-mermaid-flare-boho.md) - UK14 · £25
 - [In'Lakech Y2K Black Maxi Skirt UK 10 W31 Lace Up Fishtail Pink Stitch Split Fairy Whimsigoth Flared](inlakech-y2k-black-maxi-skirt-uk-10-w31-lace-up-fishtail-pink-stitch-split-fairy-whimsigoth-flared.md) - UK10 · £34
@@ -160,6 +160,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Moda International Y2K Tweed Midi Skirt W33 UK 12 Grey Wool Fishtail Pleated Buckle Back Mermaid](moda-international-y2k-tweed-midi-skirt-w33-uk-12-grey-wool-fishtail-pleated-buckle-back-mermaid.md) - UK12 · £21.50
 - [Moschino Cheap&Chic Skirt Suit UK 8-10 Grey Wool Embroidered Floral Embellished Ladybird Blazer Set](moschino-cheapchic-skirt-suit-uk-8-10-grey-wool-embroidered-floral-embellished-ladybird-blazer-set.md) - UK10 · £130.50
 - [Mudd Y2K Denim Maxi Skirt UK 16-18 W36 Embroidered Pockets Raw Hem Flared Boho Long Jean Skirt](mudd-y2k-denim-maxi-skirt-uk-16-18-w36-embroidered-pockets-raw-hem-flared-boho-long-jean-skirt.md) - UK16 · £25
+- [Nine West Y2K Grey Check Midi Skirt W31 UK 10 Flared Fishtail Trumpet Godet Office Siren](nine-west-y2k-grey-check-midi-skirt-w31-uk-10-flared-fishtail-trumpet-godet-office-siren.md) - UK10 · £16
 - [No Boundaries Womens Y2K Denim Low Rise Maxi Bleach Skirt UK16-18 W37 Stitch](no-boundaries-womens-y2k-denim-low-rise-maxi-bleach-skirt-uk16-18-w37-stitch.md) - UK16 · £22.50
 - [No Fuze Y2K Denim Low rise Maxi Skirt UK 12-14 W31 Fleur De Lis Embroidered Pocket Whiskered](no-fuze-y2k-denim-low-rise-maxi-skirt-uk-12-14-w31-fleur-de-lis-embroidered-pocket-whiskered.md) - UK12 · £19.50
 - [Odille Anthropologie Plaid A-Line Midi Flare Skirt UK 10 W31 Wool Blend Floral Trim Y2K Check](odille-anthropologie-plaid-a-line-midi-flare-skirt-uk-10-w31-wool-blend-floral-trim-y2k-check.md) - UK10 · £32
@@ -176,7 +177,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Y2K Denim Maxi Skirt W32 UK 12 Low Rise Panelled Mermaid Flare Curved Zip Dark Wash Long Fishtail](y2k-denim-maxi-skirt-w32-uk-12-low-rise-panelled-mermaid-flare-curved-zip-dark-wash-long-fishtail.md) - UK12 · £25
 - [Zoe Womens Low Rise Embellished Denim Mini Skirt UK 8-10 W30 Beaded Sequin Raw](zoe-womens-low-rise-embellished-denim-mini-skirt-uk-8-10-w30-beaded-sequin-raw.md) - UK10 · £18
 
-## Jumpers (42)
+## Jumpers (44)
 
 - [4th & Reckless Camel Ribbed Knit Open Back Cropped Fitted Jumper UK 14 Split Cuff Flared Sleeve Top](4th-reckless-camel-ribbed-knit-open-back-cropped-fitted-jumper-uk-14-split-cuff-flared-sleeve-top.md) - UK14 · £14
 - [Abercrombie & Fitch Vintage 90s Cable Knit Cricket Jumper L Yellow Cotton V Neck Tennis Sweater](abercrombie-fitch-vintage-90s-cable-knit-cricket-jumper-l-yellow-cotton-v-neck-tennis-sweater.md) - L · £48.50
@@ -185,6 +186,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Banana Republic Cotton V Neck Jumper S UK 8/10 Navy Blue Fitted Fine Knit Long Sleeve Top](banana-republic-cotton-v-neck-jumper-s-uk-8-10-navy-blue-fitted-fine-knit-long-sleeve-top.md) - UK10 · £10.50
 - [Barrie Scotland Womens 100% New Wool Hot Pink V-Neck Jumper UK 8-10 Luxury Knit](barrie-scotland-womens-100-new-wool-hot-pink-v-neck-jumper-uk-8-10-luxury-knit.md) - UK10 · £67.50
 - [Billionaire mens red lion embroidered crewneck wool blend jumper oversized 3XL](billionaire-mens-red-lion-embroidered-crewneck-wool-blend-jumper-oversized-3xl.md) - XXXL · £31.50
+- [Blue Open Knit Cold Shoulder Jumper One Size Fishnet Crochet Mesh Balloon Sleeve Y2K Fairycore Top](blue-open-knit-cold-shoulder-jumper-one-size-fishnet-crochet-mesh-balloon-sleeve-y2k-fairycore-top.md) - £13.50
 - [Brora Womens Custom 100% Cashmere V Neck Jumper Tartan Flower Stitched UK16-18](brora-womens-custom-100-cashmere-v-neck-jumper-tartan-flower-stitched-uk16-18.md) - UK16 · £145
 - [Cape Daisy Red Flecked Cowl Neck Batwing Jumper XS UK 6-8 Speckled Knit Slouchy Tunic Cotton Blend](cape-daisy-red-flecked-cowl-neck-batwing-jumper-xs-uk-6-8-speckled-knit-slouchy-tunic-cotton-blend.md) - UK6 · £14
 - [Cocoa Cashmere Womens navy white star 100% cashmere crewneck jumper UK 8-10](cocoa-cashmere-womens-navy-white-star-100-cashmere-crewneck-jumper-uk-8-10.md) - UK10 · £76.50
@@ -203,10 +205,10 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Lord&Taylor Womens 100% cashmere Pink Cable Knit Fitted Crewneck Jumper UK 8-10](lordtaylor-womens-100-cashmere-pink-cable-knit-fitted-crewneck-jumper-uk-8-10.md) - UK10 · £40.50
 - [M&S Black Ribbed Chunky Knit Roll Neck Jumper UK 8-10 Cropped Turtleneck Minimalist Sweater](ms-black-ribbed-chunky-knit-roll-neck-jumper-uk-8-10-cropped-turtleneck-minimalist-sweater.md) - UK10 · £13.50
 - [M&S Chunky Rib Knit Jumper Baby Blue Crew Neck Relaxed Fit Drop Shoulder UK 10-12 Cosy Winter Knit](ms-chunky-rib-knit-jumper-baby-blue-crew-neck-relaxed-fit-drop-shoulder-uk-10-12-cosy-winter-knit.md) - UK10 · £10.50
-- [M&S Womens 100% Cashmere Fuchsia Boat neck Back Zip Jumper UK 14-16 Luxury Knit](ms-womens-100-cashmere-fuchsia-boat-neck-back-zip-jumper-uk-14-16-luxury-knit.md) - UK14 · £34
 - [Mango MNG Merino Wool Roll Neck Jumper XS UK 6/8 Brown Camel Turtleneck Minimal Knit](mango-mng-merino-wool-roll-neck-jumper-xs-uk-6-8-brown-camel-turtleneck-minimal-knit.md) - UK6 · £13.50
 - [N.Peal custom womens 100% cashmere V-neck jumper metal chain eyelet grey UK 8-12](n-peal-custom-womens-100-cashmere-v-neck-jumper-metal-chain-eyelet-grey-uk-8-12.md) - UK12 · £135
 - [Nellbang Oversized Cowl Neck Jumper One Size UK 8-16 Grey Sleeve Slouchy Batwing Cold shoulder Knit](nellbang-oversized-cowl-neck-jumper-one-size-uk-8-16-grey-sleeve-slouchy-batwing-cold-shoulder-knit.md) - UK16 · £14
+- [Next Lime Green Chunky Rib V-Neck Jumper UK 18-20 Oversized Wide Sleeve Wool Blend Knit](next-lime-green-chunky-rib-v-neck-jumper-uk-18-20-oversized-wide-sleeve-wool-blend-knit.md) - UK18 · £12.50
 - [Nomads Bamboo Cotton Ribbed Knit Fitted Jumper UK 8 10 Raspberry Pink Scoop Neck Soft Knit](nomads-bamboo-cotton-ribbed-knit-fitted-jumper-uk-8-10-raspberry-pink-scoop-neck-soft-knit.md) - UK8 · £13.50
 - [Peacocks Womens Christmas Jumper UK 8-10 Green Reindeer Rudolph Knit Xmas](peacocks-womens-christmas-jumper-uk-8-10-green-reindeer-rudolph-knit-xmas.md) - UK10 · £6.30
 - [Poetry Womens 100% cashmere grey taupe oversized jumper open back UK 14-16](poetry-womens-100-cashmere-grey-taupe-oversized-jumper-open-back-uk-14-16.md) - UK14 · £112.50
@@ -220,6 +222,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Terre de Marins Men’s Y2K Cotton V Neck Jumper XL Khaki Stripe Oversized Slouch Knit Patch 2000s](terre-de-marins-mens-y2k-cotton-v-neck-jumper-xl-khaki-stripe-oversized-slouch-knit-patch-2000s.md) - XL · £12.50
 - [Tulchan 90s Womens 100% new wool red embroidered chunky boxy knit jumper UK 8-10](tulchan-90s-womens-100-new-wool-red-embroidered-chunky-boxy-knit-jumper-uk-8-10.md) - UK10 · £58.50
 - [Tulchan Navy Polka Dot Knit Tunic Jumper UK 16 Scoop Neck Oversized 3/4 Sleeve Bobble Spot Cotton](tulchan-navy-polka-dot-knit-tunic-jumper-uk-16-scoop-neck-oversized-3-4-sleeve-bobble-spot-cotton.md) - UK16 · £13.50
+- [Vintage Hand Knit Fuchsia Pink Fluffy Mohair Crewneck Jumper Satin Ribbon Bow Neck UK 10-12](vintage-hand-knit-fuchsia-pink-fluffy-mohair-crewneck-jumper-satin-ribbon-bow-neck-uk-10-12.md) - UK10 · £18
 
 ## Dresses (38)
 
@@ -262,7 +265,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Zapa Paris teal ribbed maxi dress square neck minimalist bodycon Y2K 00s sheer summer](zapa-paris-teal-ribbed-maxi-dress-square-neck-minimalist-bodycon-y2k-00s-sheer-s.md) - S · £26.50
 - [Zara rust orange asymmetric zip one shoulder midi dress UK 8-10 grunge fitted](zara-rust-orange-asymmetric-zip-one-shoulder-midi-dress-uk-8-10-grunge-fitted.md) - UK10 · £18.50
 
-## Tops (30)
+## Tops (31)
 
 - [ASOS womens Metallic Knit Cropped Cami Top Bronze Shimmer Y2K UK10 clubwear glam](asos-womens-metallic-knit-cropped-cami-top-bronze-shimmer-y2k-uk10-clubwear-glam-2.md) - UK10 · £11.50
 - [Abercrombie & Fitch Distressed Crochet Lace Back Cropped Slouchy Oversized Knit Top UK 8-10 Boho](abercrombie-fitch-distressed-crochet-lace-back-cropped-slouchy-oversized-knit-top-uk-8-10-boho.md) - UK10 · £19.50
@@ -288,6 +291,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Vaacodor Floral Overbust Corset Top UK 12 Sweetheart Lace Up Busk Cottagecore Regency](vaacodor-floral-overbust-corset-top-uk-12-sweetheart-lace-up-busk-cottagecore-regency.md) - UK12 · £16
 - [Vintage 90s Dolce&Gabbana womens Black Knit Pearl Button fitted Top IT40 uk6-8](vintage-90s-dolcegabbana-womens-black-knit-pearl-button-fitted-top-it40-uk6-8.md) - UK6 · £130.50
 - [Vintage M&S Beige Wool Floral Embroidery Knit Short Sleeve Boat neck Tee UK12-14](vintage-ms-beige-wool-floral-embroidery-knit-short-sleeve-boat-neck-tee-uk12-14.md) - UK12 · £13.50
+- [Vintage Y2K D&G Dolce & Gabbana Hot Pink Contrast Strap Crop Top UK 8 Bandeau Leather Strap NWT](vintage-y2k-dg-dolce-gabbana-hot-pink-contrast-strap-crop-top-uk-8-bandeau-leather-strap-nwt.md) - UK8 · £115
 - [Wallis Womens Linen Cotton Green Rainbow Stripe Oversized Asymmetrical Top XL Slouchy boho](wallis-linen-cotton-green-rainbow-stripe-oversized-asymmetrical-top-xl-uk18-20-lightweight-jumper.md) - UK18 · £13.50
 - [White Stuff 100% Merino Wool Short Sleeve Fitted Knit Top UK 10-12 Green Pink Yellow Striped Sleeves](white-stuff-100-merino-wool-short-sleeve-fitted-knit-top-uk-10-12-green-pink-yellow-striped-sleeves.md) - UK10 · £16
 - [White ribbed knit V-neck sleeveless fitted strappy top Y2K minimalist UK 12-14](white-ribbed-knit-v-neck-sleeveless-fitted-strappy-top-y2k-minimalist-uk-12-14.md) - UK12 · £10.50
@@ -436,23 +440,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Vintage black genuine leather gloves UK 8-10 classic fitted wrist buckle flare slit gloves](vintage-womens-black-genuine-leather-gloves-s-fitted-wrist-buckle-flare-slit.md) - UK10 · £21.50
 - [Women's Brown Leather Gloves Shaggy Fur Trim Cuff Fleece Lined Vintage Winter Old Money Style](womens-brown-leather-gloves-shaggy-fur-trim-cuff-fleece-lined-vintage-winter-old-money-style.md) - £21.50
 
-## Shirts & blouses (14)
-
-- [Hollister Womens Boxy Crochet Button Shirt S UK 8/10 Pink White Open Knit Cami](hollister-womens-boxy-crochet-button-shirt-s-uk-8-10-pink-white-open-knit-cami.md) - UK10 · £16
-- [Indian Summer Womens 90s pink floral button shirt UK 12–14 oversized boho blouse](indian-summer-womens-90s-pink-floral-button-shirt-uk-12-14-oversized-boho-blouse.md) - UK12 · £11
-- [L’Uomo Sartoria Oro 90s Mens 100%Linen Blue Short Sleeve Button Shirt 17/43 L-XL](luomo-sartoria-oro-90s-mens-100linen-blue-short-sleeve-button-shirt-17-43-l-xl.md) - L · £18
-- [Miss Sixty Womens Embroidered Lace Navy Denim Fitted Button Shirt UK6-8 S](miss-sixty-womens-embroidered-lace-navy-denim-fitted-button-shirt-uk6-8-s.md) - UK6 · £25
-- [Oscar de la Renta Mens 90s Cotton Short Sleeve Button Shirt White Monogram L](oscar-de-la-renta-mens-90s-cotton-short-sleeve-button-shirt-white-monogram-l.md) - L · £22.50
-- [Paradise Coves 90s mens lime green silk cotton camp collar button shirt XL](paradise-coves-90s-mens-lime-green-silk-cotton-camp-collar-button-shirt-xl.md) - XL · £16
-- [Rip Surf 90s mens Hawaiian button shirt L mauve tropical cameleon print cuban](rip-surf-90s-mens-hawaiian-button-shirt-l-mauve-tropical-cameleon-print-cuban.md) - L · £13.50
-- [St Michael Womens 90s Pastel Blue Cotton Oversized Button Shirt UK 14 Soft girl](st-michael-womens-90s-pastel-blue-cotton-oversized-button-shirt-uk-14-soft-girl.md) - UK14 · £13.50
-- [TOG24 Mens Red Navy Check Flannel Button Shirt M Oversized Tartan Streetwear](tog24-mens-red-navy-check-flannel-button-shirt-m-oversized-tartan-streetwear-2.md) - M · £13.50
-- [Transformazioni Tessili floral rust print cotton shirt UK 10-12 Made in Italy retro 90s boho](transformazioni-tessili-floral-rusty-orange-100-cotton-button-shirt-blouse-uk-12-14.md) - UK10 · £11
-- [Vintage Silk mens 90s Hawaiian button shirt L navy white palm tree print linen](vintage-silk-mens-90s-hawaiian-button-shirt-l-navy-white-palm-tree-print-linen.md) - L · £13.50
-- [Walt Disney Mickey’s Splashers J.G. Hook 90s mens blue yellow oversized shirt M](walt-disney-mickeys-splashers-j-c-hook-90s-mens-blue-yellow-oversized-shirt-m.md) - M · £22.50
-- [Womens Abstract Floral Sheer Button Shirt Blouse UK12-14 Cottagecore Boho Pink](womens-abstract-floral-sheer-button-shirt-blouse-uk12-14-cottagecore-boho-pink.md) - UK12 · £15
-- [Womens Botanical Floral Fitted Button Shirt Sleeveless Top Blouse Green UK 12-14](womens-botanical-floral-fitted-button-shirt-sleeveless-top-blouse-green-uk-12-14.md) - UK12 · £18.50
-
 ## Blazers (13)
 
 - [Austin Reed Vintage Mens Pure Wool Checked Blazer 42R/L 90s Tartan Plaid Jacket](austin-reed-vintage-mens-pure-wool-checked-blazer-42r-l-90s-tartan-plaid-jacket.md) - £40.50
@@ -468,6 +455,22 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Scoop Womens Camel Wool Double Breasted Blazer UK 8 Fitted Jacket Minimalist Y2K](scoop-womens-camel-wool-double-breasted-blazer-uk-8-fitted-jacket-minimalist-y2k.md) - UK8 · £27
 - [Ventiuno Mens Italian Vintage Brown Leather Jacket 3XL Oversized Button Blazer](ventiuno-mens-italian-vintage-brown-leather-jacket-3xl-oversized-button-blazer.md) - XXXL · £40.50
 - [Votre Nom Vintage Wool Button Blazer UK 12-14 Grey Check Leather Collar Tailored Fitted Jacket](votre-nom-womens-grey-prince-of-wales-wool-fitted-button-blazer-uk-10-12.md) - UK10 · £22.50
+
+## Shirts & blouses (13)
+
+- [Hollister Womens Boxy Crochet Button Shirt S UK 8/10 Pink White Open Knit Cami](hollister-womens-boxy-crochet-button-shirt-s-uk-8-10-pink-white-open-knit-cami.md) - UK10 · £16
+- [Indian Summer Womens 90s pink floral button shirt UK 12–14 oversized boho blouse](indian-summer-womens-90s-pink-floral-button-shirt-uk-12-14-oversized-boho-blouse.md) - UK12 · £11
+- [L’Uomo Sartoria Oro 90s Mens 100%Linen Blue Short Sleeve Button Shirt 17/43 L-XL](luomo-sartoria-oro-90s-mens-100linen-blue-short-sleeve-button-shirt-17-43-l-xl.md) - L · £18
+- [Miss Sixty Womens Embroidered Lace Navy Denim Fitted Button Shirt UK6-8 S](miss-sixty-womens-embroidered-lace-navy-denim-fitted-button-shirt-uk6-8-s.md) - UK6 · £25
+- [Oscar de la Renta Mens 90s Cotton Short Sleeve Button Shirt White Monogram L](oscar-de-la-renta-mens-90s-cotton-short-sleeve-button-shirt-white-monogram-l.md) - L · £22.50
+- [Rip Surf 90s mens Hawaiian button shirt L mauve tropical cameleon print cuban](rip-surf-90s-mens-hawaiian-button-shirt-l-mauve-tropical-cameleon-print-cuban.md) - L · £13.50
+- [St Michael Womens 90s Pastel Blue Cotton Oversized Button Shirt UK 14 Soft girl](st-michael-womens-90s-pastel-blue-cotton-oversized-button-shirt-uk-14-soft-girl.md) - UK14 · £13.50
+- [TOG24 Mens Red Navy Check Flannel Button Shirt M Oversized Tartan Streetwear](tog24-mens-red-navy-check-flannel-button-shirt-m-oversized-tartan-streetwear-2.md) - M · £13.50
+- [Transformazioni Tessili floral rust print cotton shirt UK 10-12 Made in Italy retro 90s boho](transformazioni-tessili-floral-rusty-orange-100-cotton-button-shirt-blouse-uk-12-14.md) - UK10 · £11
+- [Vintage Silk mens 90s Hawaiian button shirt L navy white palm tree print linen](vintage-silk-mens-90s-hawaiian-button-shirt-l-navy-white-palm-tree-print-linen.md) - L · £13.50
+- [Walt Disney Mickey’s Splashers J.G. Hook 90s mens blue yellow oversized shirt M](walt-disney-mickeys-splashers-j-c-hook-90s-mens-blue-yellow-oversized-shirt-m.md) - M · £22.50
+- [Womens Abstract Floral Sheer Button Shirt Blouse UK12-14 Cottagecore Boho Pink](womens-abstract-floral-sheer-button-shirt-blouse-uk12-14-cottagecore-boho-pink.md) - UK12 · £15
+- [Womens Botanical Floral Fitted Button Shirt Sleeveless Top Blouse Green UK 12-14](womens-botanical-floral-fitted-button-shirt-sleeveless-top-blouse-green-uk-12-14.md) - UK12 · £18.50
 
 ## Bags (12)
 
