@@ -6,7 +6,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 # Pieces in stock at Kitanesque
 
-470 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 20 December 2026.
+471 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 21 December 2026.
 
 ## Jeans (112)
 
@@ -42,6 +42,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Cruel Girl womens low rise 9” bootcut side slit flare jeans Tall W35L34 UK 14-16](cruel-girl-womens-low-rise-9-bootcut-side-slit-flare-jeans-tall-w35l34-uk-14-16.md) - UK14 · £37.50
 - [Diesel Custom Wide Baggy Leg Jeans W29L31 UK 10 High 11”Rise Lace Up Leopard Zip](diesel-custom-wide-baggy-leg-jeans-w29l31-uk-10-high-11rise-lace-up-leopard-zip.md) - UK10 · £115
 - [Diesel Lhela Y2K Low 7.5”Rise Bootcut Jeans W31 L32 UK 10 Distressed Star Embroidered Pocket Mcbling](diesel-lhela-y2k-low-7-5rise-bootcut-jeans-w31-l32-uk-10-distressed-star-embroidered-pocket-mcbling.md) - UK10 · £36
+- [Diesel Y2K Low Rise 8” Flared Jeans W32 L29.5 UK 12 Zip Pocket Vintage Bootcut Denim Blue Wash](diesel-y2k-low-rise-8-flared-jeans-w32-l29-5-uk-12-zip-pocket-vintage-bootcut-denim-blue-wash.md) - UK12 · £36
 - [Dolce & Gabbana 90s J&ANS High 10” Rise Black Sateen Skinny Jeans W26 L30 UK 8 Slim Tapered Leg](dolce-gabbana-90s-jans-high-10-rise-black-sateen-skinny-jeans-w26-l30-uk-8-slim-tapered-leg.md) - UK8 · £36
 - [Dolce & Gabbana Y2K Ultra Low 7”Rise Slim Straight Jeans W26 L34.5 UK 8 Dark Wash Stretch Waist](dolce-gabbana-y2k-ultra-low-7rise-slim-straight-jeans-w26-l34-5-uk-8-dark-wash-stretch-waist.md) - UK8 · £52
 - [Earl Jeans Womens Low 9” Rise W31 L31 UK10 Embellished Chunky Rhinestone Bootcut](earl-jeans-womens-low-9-rise-w31-l31-uk10-embellished-chunky-rhinestone-bootcut.md) - UK10 · £24
@@ -96,7 +97,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Silver Jeans Womens Low 7.5”Rise Flared Jeans W29 L29 UK 8-10 Embroidered S Blue](silver-jeans-womens-low-7-5rise-flared-jeans-w29-l29-uk-8-10-embroidered-s-blue.md) - UK10 · £32
 - [Silver Womens Bootcut Jeans mid 9”rise blue W32L33 UK 14 embroidered flap pocket](silver-womens-bootcut-jeans-mid-9rise-blue-w32l33-uk-14-embroidered-flap-pocket.md) - UK14 · £16
 - [Silver Womens Flare low 7.5”rise blue jeans W27 L30.5 UK 8-10 embroidered stitch](silver-womens-flare-low-7-5rise-blue-jeans-w27-l30-5-uk-8-10-embroidered-stitch.md) - UK10 · £29.50
-- [Silver Womens Flare low 8.5”rise light blue jeans W26 L31 UK 8 embroidered y2k](silver-womens-flare-low-8-5rise-light-blue-jeans-w26-l31-uk-8-embroidered-y2k.md) - UK8 · £28.50
 - [Silver womens bootcut low 7”rise blue jeans W29 L30.5 UK 8-10 embroidered pocket](silver-womens-bootcut-low-7rise-blue-jeans-w29-l30-5-uk-8-10-embroidered-pocket.md) - UK10 · £28.50
 - [Sonoma Life+Style Y2K Mid 10”Rise Bootcut Jeans W34 L32 UK 16 Embroidered Stitch Pocket Denim](sonoma-lifestyle-y2k-mid-10rise-bootcut-jeans-w34-l32-uk-16-embroidered-stitch-pocket-denim.md) - UK16 · £16
 - [Style & Co Y2K Mid 10.5”Rise Bootcut Jeans UK 14 W33 L33 Dark Wash Embroidered Pocket Stretch Denim](style-co-y2k-mid-10-5rise-bootcut-jeans-uk-14-w33-l33-dark-wash-embroidered-pocket-stretch-denim.md) - UK14 · £21.50
@@ -123,16 +123,16 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Wrangler Y2K Low 8”Rise Flared Jeans W32 L34 UK 10 Western Embroidered Rhinestone Pocket](wrangler-y2k-low-8rise-flared-jeans-w32-l34-uk-10-western-embroidered-rhinestone-pocket.md) - UK10 · £27
 - [XFN Y2K Low 8.5”Rise Flare Jeans UK 8-10 Petite W29 L28.5 Embroidered Pocket Western Stretch 2008](xfn-y2k-low-8-5rise-flare-jeans-uk-8-10-petite-w29-l28-5-embroidered-pocket-western-stretch-2008.md) - UK10 · £21.50
 
-## Skirts (51)
+## Skirts (52)
 
 - [Acne Studios Pacific Mix dark navy mini skirt S W26 Panelled Runway Preppy Sculptural party layer](acne-studios-pacific-mix-dark-navy-mini-skirt-s-w26-panelled-runway-preppy-sculptural-party-layer.md) - S · £130.50
 - [Aspenny Y2K Denim UK 10-12 W31/32 Midi Skirt Dark Wash Flared Mermaid Fluted Ribbon Tie Fishtail](aspenny-y2k-denim-uk-10-12-w31-32-midi-skirt-dark-wash-flared-mermaid-fluted-ribbon-tie-fishtail.md) - UK10 · £19.50
 - [Blair Y2K Purple Corduroy Maxi Skirt UK 8-10 W25/W33 Panelled Flared Boho Cord Fairycore](blair-y2k-purple-corduroy-maxi-skirt-uk-8-10-w25-w33-panelled-flared-boho-cord-fairycore.md) - UK10 · £28.50
+- [Blues House Denim Y2K Lace Up Maxi Skirt UK 12 W32 Panelled Mermaid Flare Western Boho Indigo](blues-house-denim-y2k-lace-up-maxi-skirt-uk-12-w32-panelled-mermaid-flare-western-boho-indigo.md) - UK12 · £27
 - [Bongo Y2K Denim Maxi A-line Skirt W29 UK 8-10 Cargo Utility Pocket Back Slit Full length Vintage](bongo-y2k-denim-maxi-a-line-skirt-w29-uk-8-10-cargo-utility-pocket-back-slit-full-length-vintage.md) - UK10 · £25
 - [Braemar Womens Vintage Dog Print Wool Blend Pleated Mini Skirt Red UK10/S W29](braemar-womens-vintage-dog-print-wool-blend-pleated-mini-skirt-red-uk10-s-w29.md) - UK10 · £18
 - [Charles Gray Y2K Chunky Boucle Tweed Fluted Midi Skirt UK 12 W33 Black Pink Velvet Mermaid Trumpet](charles-gray-y2k-chunky-boucle-tweed-fluted-midi-skirt-uk-12-w33-black-pink-velvet-mermaid-trumpet.md) - UK12 · £22.50
 - [Collection B Y2K Tan Suede Leather Midi Straight Skirt UK 16-18 W36 Boho Western](collection-b-y2k-tan-suede-leather-midi-straight-skirt-uk-16-18-w36-boho-western.md) - UK16 · £28.50
-- [Covington Y2K Flocked Panelled Midi Skirt UK 10-12 W31/32 Charcoal Grey Floral Damask Flared A-Line](covington-y2k-flocked-panelled-midi-skirt-uk-10-12-w31-32-charcoal-grey-floral-damask-flared-a-line.md) - UK10 · £16
 - [Dolce&Gabbana custom floral paint embellished denim black mini skirt W26/29 UK 8](dolcegabbana-custom-floral-paint-embellished-denim-black-mini-skirt-w26-29-uk-8.md) - UK8 · £95
 - [Elie Tahari Y2K Chunky Wool Tweed Bias Cut Midi Skirt UK 8 W29 Brown Olive Flared A Line Boucle](elie-tahari-y2k-chunky-wool-tweed-bias-cut-midi-skirt-uk-8-w29-brown-olive-flared-a-line-boucle.md) - UK8 · £30.50
 - [Emotions Y2K Tweed A-Line Midi Skirt UK 8-10 W30 Brown Bird's Eye Wool Blend Dark Academia](emotions-y2k-tweed-a-line-midi-skirt-uk-8-10-w30-brown-birds-eye-wool-blend-dark-academia.md) - UK10 · £16
@@ -157,6 +157,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [M&Co Y2K Brown Maxi Skirt UK 12 W32 Panelled Mermaid Fishtail Suede Feel Low Rise Boho Fairycore](mco-y2k-brown-maxi-skirt-uk-12-w32-panelled-mermaid-fishtail-suede-feel-low-rise-boho-fairycore.md) - UK12 · £14
 - [Merona Y2K Wool Blend A-Line Midi Skirt W32 UK 10-12 Pink Panelled Flared 2000s Preppy Soft Girl](merona-y2k-wool-blend-a-line-midi-skirt-w32-uk-10-12-pink-panelled-flared-2000s-preppy-soft-girl.md) - UK10 · £13.50
 - [Miss Me Y2K Grey Embroidered Velvet Rose Midi Flare Skirt W29 UK 8 Bias Floral Whimsigoth Fairycore](miss-me-y2k-grey-embroidered-velvet-rose-midi-flare-skirt-w29-uk-8-bias-floral-whimsigoth-fairycore.md) - UK8 · £24
+- [Miss Nofuze Y2K Dark Wash Low Rise Denim Maxi Skirt UK 14-16 W34 Triple Button Embroidered Pockets](miss-nofuze-y2k-dark-wash-low-rise-denim-maxi-skirt-uk-14-16-w34-triple-button-embroidered-pockets.md) - UK14 · £13.50
 - [Moda International Y2K Tweed Midi Skirt W33 UK 12 Grey Wool Fishtail Pleated Buckle Back Mermaid](moda-international-y2k-tweed-midi-skirt-w33-uk-12-grey-wool-fishtail-pleated-buckle-back-mermaid.md) - UK12 · £21.50
 - [Moschino Cheap&Chic Skirt Suit UK 8-10 Grey Wool Embroidered Floral Embellished Ladybird Blazer Set](moschino-cheapchic-skirt-suit-uk-8-10-grey-wool-embroidered-floral-embellished-ladybird-blazer-set.md) - UK10 · £130.50
 - [Mudd Y2K Denim Maxi Skirt UK 16-18 W36 Embroidered Pockets Raw Hem Flared Boho Long Jean Skirt](mudd-y2k-denim-maxi-skirt-uk-16-18-w36-embroidered-pockets-raw-hem-flared-boho-long-jean-skirt.md) - UK16 · £25
