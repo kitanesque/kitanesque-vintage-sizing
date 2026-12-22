@@ -4,15 +4,15 @@ description: "Flare, bootcut and straight jeans: hem and thigh measured, cut by 
 canonical_url: https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 21 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 22 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/](https://kitanesque.co.uk/flare-vs-bootcut-vs-straight-jeans-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Flare vs Bootcut vs Straight Jeans: What’s the Difference? The Hem Measured
 
 The difference is the hem: laid flat, our flare jeans measure a median 9.5″ across, our bootcuts 8.5″. The only 3 pairs we call straight sit at 6.5″–7.5″, and skinny and slim pairs at 5.5″. The gap is small, and the two overlap: 53 of 58 bootcuts and 54 of 58 flares sit between 7″ and 10.5″.
 
-Denim jeans only: 179 pairs with a hem on the tape, in stock and sold. Trousers, shorts and skirts are left out. Every number is flat, in inches; double it for the round opening. The hem is measured straight across the bottom edge of one leg. The thigh is measured straight across one leg, an inch below the crotch seam, as in [how we measure jeans](https://kitanesque.co.uk/how-to-measure-jeans-waist-rise-inseam/). We do not measure the knee, so this page cannot show where a leg starts to widen.
+Denim jeans only: 180 pairs with a hem on the tape, in stock and sold. Trousers, shorts and skirts are left out. Every number is flat, in inches; double it for the round opening. The hem is measured straight across the bottom edge of one leg. The thigh is measured straight across one leg, an inch below the crotch seam, as in [how we measure jeans](https://kitanesque.co.uk/how-to-measure-jeans-waist-rise-inseam/). We do not measure the knee, so this page cannot show where a leg starts to widen.
 
-The cut comes from what we say about each pair, never from its numbers. The listing title names it first. Only when the title names no cut does the category decide (1 pair). Titles that say both bootcut and flare have their own row. 8 pairs name two shapes or none, and stay out of the comparison.
+The cut comes from what we say about each pair, never from its numbers. The listing title names it first. Only when the title names no cut does the category decide (1 pair). Titles that say both bootcut and flare have their own row. 9 pairs name two shapes or none, and stay out of the comparison.
 
 ## The hem, cut by cut
 
@@ -79,7 +79,7 @@ Read along a row and the hem grows with the size. Read down a column: flares sit
 
 ## What our flare category holds
 
-Our [Women's flare jeans](https://kitanesque.co.uk/product-category/women/womens-flare-jeans/) category takes both shapes. Of the 136 measured pairs in it, 58 are called flare in the title, 45 bootcut and 30 both. The other 3 are named another shape. The title names the cut, and the hem is on every listing.
+Our [Women's flare jeans](https://kitanesque.co.uk/product-category/women/womens-flare-jeans/) category takes both shapes. Of the 137 measured pairs in it, 58 are called flare in the title, 45 bootcut and 30 both. The other 4 are named another shape. The title names the cut, and the hem is on every listing.
 
 ## In stock now, cut by cut
 
@@ -253,7 +253,7 @@ Lay one leg flat and measure straight across the bottom edge. That is the flat h
 
 Every pair on this page, one line each, as a plain CSV file: brand, the cut and where it was named, the shape words in the title, hem flat and round, thigh, hem against thigh, inside leg, front rise, the UK size we listed it as, women’s or men’s cut, in stock or sold, the listing date and a link. Generated from the live catalogue.
 
-[kitanesque-jeans-cuts-measurements.csv](https://kitanesque.co.uk/kitanesque-jeans-cuts-measurements.csv) · 179 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-jeans-cuts-measurements.csv](https://kitanesque.co.uk/kitanesque-jeans-cuts-measurements.csv) · 180 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [What counts as low-rise](https://kitanesque.co.uk/what-counts-as-low-rise/) · [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [Low-rise flare jeans, label by label](https://kitanesque.co.uk/vintage-low-rise-flare-jeans-labels-measured/) · [How to measure jeans](https://kitanesque.co.uk/how-to-measure-jeans-waist-rise-inseam/) · [Size guide](https://kitanesque.co.uk/size-guide/)
 

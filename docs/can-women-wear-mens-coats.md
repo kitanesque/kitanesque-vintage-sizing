@@ -4,7 +4,7 @@ description: "Men's coats against women's: chest, shoulders, sleeve and length m
 canonical_url: https://kitanesque.co.uk/can-women-wear-mens-coats/
 ---
 
-> Text copy of a Kitanesque page, taken on 21 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 22 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Can Women Wear Men’s Coats?
 
@@ -14,7 +14,7 @@ Our 5′6″ model, a UK 8, wears 7 of them in our photos. On 6 the shoulder sea
 
 By the size on the listing, the chest of our men's M coats and jackets (median 45.5″, 4 pieces) matches the women's coats we list as UK 14–16 (45″, 8 coats) and UK 16–18 (46″, 4 coats). The chest of our men's XL coats and jackets (median 50″, 4 pieces) is wider than every women's size we list three or more coats in; the widest, UK 16–18, has a median of 46″ (4 coats). Under ten pieces: too few to call a rule.
 
-Every number is our own tape on our own pieces, in stock and sold, laid flat, in inches. Chest is pit to pit, doubled. Sizes are exactly as listed: we never turn a men’s size into a women’s one. Updated 20 December 2026.
+Every number is our own tape on our own pieces, in stock and sold, laid flat, in inches. Chest is pit to pit, doubled. Sizes are exactly as listed: we never turn a men’s size into a women’s one. Updated 22 December 2026.
 
 ## Men’s coats on our model
 
@@ -81,9 +81,9 @@ The same comparison for tops, knits kept apart from woven pieces: a knit measure
 | **Men’s shirts and woven tops** | 7 | 48″ | 43–53″ | 20″ (3) | 30″ (7) |
 | Women’s woven tops | 34 | 38″ | 26–58″ | 17.5″ (10) | 24″ (31) |
 | **Men’s jumpers and knits** | 14 | 43.5″ | 38–48″ | 20″ (12) | 27.75″ (14) |
-| Women’s knits and stretch tops | 229 | 38″ | 24–58″ | 18″ (177) | 24″ (229) |
+| Women’s knits and stretch tops | 231 | 38″ | 24–58″ | 18″ (179) | 24″ (231) |
 
-The chest of our men's M jumpers and knits (median 41.5″, 4 pieces) matches the women's knits we list as UK 12–14 (41.5″, 18 knits), UK 12 (41″, 17 knits) and UK 14–16 (42″, 15 knits). The chest of our men's L jumpers and knits (median 44.5″, 4 pieces) has no women's size within an inch of it; the nearest are L (46″, 5 knits) and UK 16 (43″, 4 knits). Under ten pieces: too few to call a rule.
+The chest of our men's M jumpers and knits (median 41.5″, 4 pieces) matches the women's knits we list as UK 12 (41″, 17 knits) and UK 14–16 (42″, 15 knits). The chest of our men's L jumpers and knits (median 44.5″, 4 pieces) has no women's size within an inch of it; the nearest are L (46″, 5 knits) and UK 16 (43″, 4 knits). Under ten pieces: too few to call a rule.
 
 Men’s sizes are as listed; a men’s size with fewer than 3 pieces gets no sentence of its own. 2 men’s tops carry a UK size on the listing, chosen from the tape; they count as men’s here.
 
@@ -120,7 +120,7 @@ Our men's coats and jackets measure a median 31.5″ from the highest point of t
 
 ### Do men's shirts and jumpers fit women the same way?
 
-They run wider too: our 7 men's shirts and other non-stretch tops measure a median 48″ round the chest, against 38″ on 34 women's; our 14 men's jumpers and knits 43.5″, against 38″ on 229 women's knits and stretch tops. Knits are measured unstretched, so they read under the body they fit. Under ten pieces: too few to call a rule.
+They run wider too: our 7 men's shirts and other non-stretch tops measure a median 48″ round the chest, against 38″ on 34 women's; our 14 men's jumpers and knits 43.5″, against 38″ on 231 women's knits and stretch tops. Knits are measured unstretched, so they read under the body they fit. Under ten pieces: too few to call a rule.
 
 ### How do I know if a men's coat will fit me?
 
@@ -152,4 +152,4 @@ To match our figures, leave out pieces whose give is stretch, waistcoats and gil
 
 **Related:** [Vintage coat lengths, measured](https://kitanesque.co.uk/vintage-coat-lengths-measured/) · [Which vintage coat is warmest?](https://kitanesque.co.uk/which-vintage-coat-is-warmest/) · [Do vintage clothes run small?](https://kitanesque.co.uk/do-vintage-clothes-run-small/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) · [Men’s jackets and coats](https://kitanesque.co.uk/product-category/men/mens-jackets-coats/) · [Every guide and data page](https://kitanesque.co.uk/guides/)
 
-Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 20 December 2026 (the newest piece in the figures).
+Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 22 December 2026 (the newest piece in the figures).

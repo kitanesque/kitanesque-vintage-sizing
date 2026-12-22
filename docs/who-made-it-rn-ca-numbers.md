@@ -4,15 +4,15 @@ description: "RN and CA numbers on our labels checked against the US and Canadia
 canonical_url: https://kitanesque.co.uk/who-made-it-rn-ca-numbers/
 ---
 
-> Text copy of a Kitanesque page, taken on 21 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 22 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/who-made-it-rn-ca-numbers/](https://kitanesque.co.uk/who-made-it-rn-ca-numbers/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Who Made It? RN and CA Numbers on Our Labels, Checked Against the Registers
 
-We looked up the 264 RN and CA numbers printed on 188 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 21 December 2026). For 112 of them, on 81 pieces, the register names the brand on the label or the company that holds that brand's numbers: 58 different numbers from 42 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
+We looked up the 269 RN and CA numbers printed on 191 of our labels in the US FTC and Canadian Competition Bureau registers (figures as of 22 December 2026). For 113 of them, on 82 pieces, the register names the brand on the label or the company that holds that brand's numbers: 58 different numbers from 42 brands. For 6 brands, a number sits with a company under another name: on our True Religion labels, RN 112790 is registered to Guru Denim, Inc.
 
 An RN or CA number on a label tells you which company holds that registration. It can be the maker, the importer, the distributor or the seller, so the tables give the holder as the register names it and say nothing more about the companies.
 
-The numbers are read from our own photos of each label. Updated 21 December 2026.
+The numbers are read from our own photos of each label. Updated 22 December 2026.
 
 ## Brands whose number sits under another name
 
@@ -30,7 +30,7 @@ On these labels the register gives the number to a company whose name is not the
 
 ## Every number we listed, brand by brand
 
-58 numbers (37 RN, 21 CA) from 42 brands, on 81 pieces, in stock and sold. A piece is linked while it is in stock.
+58 numbers (37 RN, 21 CA) from 42 brands, on 82 pieces, in stock and sold. A piece is linked while it is in stock.
 
 | Brand | Number | Registered to | Register | Our pieces |
 | --- | --- | --- | --- | --- |
@@ -68,7 +68,7 @@ On these labels the register gives the number to a company whose name is not the
 | **J.Crew** | RN 77388 | J. Crew Inc. | FTC, USA | 2 sold |
 | **J.Jill** | RN 97641 | Jill Acquisition LLC | FTC, USA | 1 sold |
 | **Jack Wills** | RN 130498 | Jack Wills Inc | FTC, USA | 1 sold |
-| **Joe's Jeans** | RN 106214 | Joe's Jeans, Inc. | FTC, USA | 2 sold |
+| **Joe's Jeans** | RN 106214 | Joe's Jeans, Inc. | FTC, USA | Joe's Jeans Y2K Gatsby Mid Rise 10” Wide Leg Flare Jeans… 2 sold |
 | **Jordache** | RN 98826 | Jordache Limited | FTC, USA | Jordache Womens Mid Rise 9” Bootcut Flare Jeans W32/36… |
 | **Jordan** | CA 05553 | Nike Canada Corp. | Competition Bureau, Canada | Jordan Womens Faux Leather Cargo Trousers W34 L30.5 UK… |
 | **Jordan** | RN 56323 | Nike, Inc. | FTC, USA | Jordan Womens Faux Leather Cargo Trousers W34 L30.5 UK… |
@@ -105,7 +105,7 @@ The holder of a number can be the importer or the shop that sold the garment, an
 
 ## What we left out, and why
 
-Of the 264 numbers we read, 6 returned nothing from the register, 145 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
+Of the 269 numbers we read, 6 returned nothing from the register, 149 returned a company whose name is not the brand on the listing, and 1 more matched only loosely (part of a word, or a label whose reading disagreed with the listing). A single misread digit points to a different company, so none of those appears above, and none is held against the piece. What we do look at is set out in [how we check vintage designer clothing](https://kitanesque.co.uk/authentication/).
 
 ## Questions about RN and CA numbers
 
@@ -155,11 +155,11 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 
 ### What if the number on a label belongs to another company?
 
-146 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
+150 numbers on our labels returned a company we could not tie to the brand on the listing, and 6 returned nothing. A single misread digit points to a different company, and the holder can also be an importer, distributor or seller, so we leave those numbers out of this page and do not hold them against the piece.
 
 ## In stock now, with a checked number
 
-45 pieces in stock with a listed number · show ▾
+46 pieces in stock with a listed number · show ▾
 
 - [Abercrombie&Fitch Womens Grey Cable Knit Mini Flare Knit…](https://kitanesque.co.uk/product/abercrombiefitch-womens-grey-cable-knit-mini-flare-knit-dress-rabbit-uk-10-12/) · CA 50316, RN 75654 · £40.50
 - [Abercrombie & Fitch Vintage 90s Cable Knit Cricket Jumper L…](https://kitanesque.co.uk/product/abercrombie-fitch-vintage-90s-cable-knit-cricket-jumper-l-yellow-cotton-v-neck-tennis-sweater/) · RN 75654 · £48.50
@@ -187,6 +187,7 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 - [Gap Womens Flare low 9”rise blue bootcut jeans W30/33 L30.5…](https://kitanesque.co.uk/product/gap-womens-flare-low-9rise-blue-bootcut-jeans-w30-33-l30-5-uk-10-12-embroidered/) · CA 17897, RN 54023 · £29.50
 - [Gap Navy 100% Merino Wool Roll Neck Fitted Jumper XS Fine…](https://kitanesque.co.uk/product/gap-navy-100-merino-wool-roll-neck-fitted-jumper-xs-fine-knit-turtleneck-long-sleeve-minimalist/) · CA 17897, RN 54023 · £18
 - [Guess vintage y2k Black Bodycon Mini Slip Strappy Fitted…](https://kitanesque.co.uk/product/guess-vintage-90s-black-bodycon-mini-slip-strappy-dress-uk8-s-y2k-fitted-evening-club-wedding-glam/) · RN 62136 · £12.50
+- [Joe's Jeans Y2K Gatsby Mid Rise 10” Wide Leg Flare Jeans…](https://kitanesque.co.uk/product/joes-jeans-y2k-gatsby-mid-rise-10-wide-leg-flare-jeans-w31-l30-uk-12-dark-wash-denim/) · RN 106214 · £39.50
 - [Jordache Womens Mid Rise 9” Bootcut Flare Jeans W32/36…](https://kitanesque.co.uk/product/jordache-womens-mid-rise-9-bootcut-flare-jeans-w32-36-l31-5-uk14-16-flap-pocket/) · RN 98826 · £27
 - [Jordan Womens Faux Leather Cargo Trousers W34 L30.5 UK…](https://kitanesque.co.uk/product/jordan-womens-faux-leather-cargo-trousers-w34-l30-5-uk-14-16-black-purple-wide/) · CA 05553, RN 56323 · £42
 - [Karen Millen Womens black lamb leather studded fitted biker…](https://kitanesque.co.uk/product/karen-millen-womens-black-lamb-leather-studded-fitted-biker-buckle-jacket-uk-8/) · CA 58901 · £85.50
@@ -211,6 +212,6 @@ On the 7 Wallflower pieces we checked, RN 120246 is registered with the FTC to T
 
 Every listed number, one line per piece, as a plain CSV file: brand, RN or CA, the number, the holder as the register prints it, whether the holder’s name carries the brand, the register link, in stock or sold, the date listed and a link. No prices.
 
-[kitanesque-rn-makers.csv](https://kitanesque.co.uk/kitanesque-rn-makers.csv) · 112 lines · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-rn-makers.csv](https://kitanesque.co.uk/kitanesque-rn-makers.csv) · 113 lines · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [Date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [How to tell if vintage designer clothing is real](https://kitanesque.co.uk/authentication/) · [Care labels, read](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/) · [Every guide and data page](https://kitanesque.co.uk/guides/)

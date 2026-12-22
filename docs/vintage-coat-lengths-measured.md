@@ -4,11 +4,11 @@ description: "Coat and jacket lengths measured: cropped, hip, thigh, knee, calf 
 canonical_url: https://kitanesque.co.uk/vintage-coat-lengths-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 21 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/vintage-coat-lengths-measured/](https://kitanesque.co.uk/vintage-coat-lengths-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 22 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/vintage-coat-lengths-measured/](https://kitanesque.co.uk/vintage-coat-lengths-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # How Long Is a Maxi Coat? Vintage Coat Lengths Measured
 
-On our tape a maxi coat measures 48″ or more from the highest point of the shoulder to the hem, laid flat, and on our 5′6″ model that length reaches the ankle; the 5 coats we have titled maxi measure 48.5–52″. Across the 142 coats and jackets we have measured, length runs from 15″ to 52″, with a median of 27″.
+On our tape a maxi coat measures 48″ or more from the highest point of the shoulder to the hem, laid flat, and on our 5′6″ model that length reaches the ankle; the 5 coats we have titled maxi measure 48.5–52″. Across the 143 coats and jackets we have measured, length runs from 15″ to 52″, with a median of 27″.
 
 Every length is our own tape on the piece, laid flat, from the highest point of the shoulder to the hem.
 
@@ -18,12 +18,12 @@ Sizes are the UK sizes on each listing, judged from the flat measurements. Waist
 
 ## Coat lengths, band by band
 
-142 coats and jackets, in stock and sold. Lengths are read to the half inch.
+143 coats and jackets, in stock and sold. Lengths are read to the half inch.
 
 | Band | Shoulder to hem | On our 5′6″ model | Measured | In stock |
 | --- | --- | --- | --- | --- |
 | **Cropped** | 21″ or under | at the waist | 24 | 10 |
-| **Hip length** | 21.5–26.5″ | over the hip | 45 | 17 |
+| **Hip length** | 21.5–26.5″ | over the hip | 46 | 17 |
 | **Thigh length** | 27–34.5″ | from the top of the thigh to mid-thigh | 38 | 16 |
 | **Knee length** | 35–40.5″ | around the knee, from just above it to just below | 16 | 5 |
 | **Calf length** | 41–47.5″ | on the calf | 12 | 1 |
@@ -53,11 +53,11 @@ The type comes from the words in each listing title. Types with fewer than 3 pie
 
 | Type | Pieces | Shortest | Median | Longest | Most often | In stock |
 | --- | --- | --- | --- | --- | --- | --- |
-| Penny Lane and Afghan | 37 | 21″ | 37.5″ | 52″ | Calf length (10) | 9 |
+| Penny Lane and Afghan | 37 | 21″ | 37.5″ | 52″ | Calf length (10) | 8 |
 | Leather and suede, real and faux | 28 | 16.5″ | 24″ | 33″ | Hip length (16) | 11 |
 | Blazers | 19 | 22.5″ | 27.5″ | 33″ | Thigh length (11) | 11 |
 | Denim jackets | 18 | 15″ | 20.25″ | 28″ | Cropped (14) | 9 |
-| Wool, cashmere and bouclé | 15 | 22″ | 30″ | 40.5″ | Thigh length (6) | 4 |
+| Wool, cashmere and bouclé | 16 | 22″ | 29.75″ | 40.5″ | Hip length (6) | 5 |
 | Trench coats and macs | 9 | 30″ | 36″ | 40″ | Knee length (7) | 5 |
 | Real shearling and sheepskin | 6 | 18″ | 28.5″ | 44″ | Hip length (2) | 0 |
 | Everything else | 10 | 21″ | 27″ | 37.5″ | Thigh length (5) | 1 |
@@ -70,7 +70,7 @@ The garment word is the first one in each listing title. A title can carry more 
 
 | Word in the title | Pieces | Shortest | Median | Longest |
 | --- | --- | --- | --- | --- |
-| “coat” | 47 | 28.5″ | 38″ | 52″ |
+| “coat” | 48 | 25″ | 37.75″ | 52″ |
 | “jacket” | 75 | 15″ | 23.5″ | 33″ |
 | “blazer” | 20 | 17.5″ | 27.5″ | 33″ |
 | “cropped” | 20 | 15″ | 19.25″ | 24.5″ |
@@ -87,7 +87,7 @@ Grouped by the size exactly as listed. A median shows once there are 3 readings;
 | --- | --- | --- | --- | --- | --- |
 | Women's UK 8 | 6 | 35.5″ (6) | 15″ (3) | 16″ (3) | 19.5–42″ |
 | Women's UK 8–10 | 29 | 38″ (29) | 16.5″ (17) | 18.25″ (14) | 17–45.5″ |
-| Women's UK 10 | 8 | 38″ (8) | 16.5″ (5) | 16″ (3) | 18.5–48.5″ |
+| Women's UK 10 | 9 | 38″ (8) | 16.5″ (6) | 16″ (3) | 18.5–48.5″ |
 | Women's UK 10–12 | 18 | 39″ (18) | 17.25″ (6) | 17.5″ (10) | 20–52″ |
 | Women's UK 12 | 13 | 40″ (13) | 17″ (8) | 17.5″ (3) | 18.5–51.5″ |
 | Women's UK 12–14 | 17 | 42″ (17) | 17″ (8) | 18″ (7) | 17.5–50″ |
@@ -108,7 +108,7 @@ Grouped by the size exactly as listed. A median shows once there are 3 readings;
 
 ### How long is a maxi coat?
 
-On our tape, 48″ or more from the highest point of the shoulder to the hem, laid flat. On our 5′6″ model that length reaches the ankle. The 5 coats we have titled maxi measure 48.5–52″. 7 of the 142 coats and jackets we have measured are that long, and every one of them is a Penny Lane or Afghan coat.
+On our tape, 48″ or more from the highest point of the shoulder to the hem, laid flat. On our 5′6″ model that length reaches the ankle. The 5 coats we have titled maxi measure 48.5–52″. 7 of the 143 coats and jackets we have measured are that long, and every one of them is a Penny Lane or Afghan coat.
 
 ### How long is a midi coat?
 
@@ -165,8 +165,8 @@ Not on the coats we have measured. Pit to cuff has a median of 18.25″ on the w
 - [Votre Nom Vintage Wool Button Blazer UK 12-14 Grey Check…](https://kitanesque.co.uk/product/votre-nom-womens-grey-prince-of-wales-wool-fitted-button-blazer-uk-10-12/) — length 25″ · listed as UK 12–14 · £22.50
 - [Endless Y2K Chunky Faux Fur Shearling Toscana Jacket UK 12…](https://kitanesque.co.uk/product/endless-y2k-chunky-faux-fur-shearling-toscana-jacket-uk-12-penny-lane-afghan-faux-suede-coat/) — length 25″ · listed as UK 12 · £40.50
 - [JL Kando Y2K Black Faux Suede Fur Shearling Fitted Jacket UK…](https://kitanesque.co.uk/product/jl-kando-y2k-black-faux-suede-fur-shearling-fitted-jacket-uk-14-16-penny-lane-shaggy-afghan/) — length 25″ · listed as UK 14–16 · £25
+- [Lvero Mody Red Pure Wool Cape Coat UK 10 Fur Hood Jacket Winter…](https://kitanesque.co.uk/product/lvero-mody-red-pure-wool-cape-coat-uk-10-fur-hood-jacket-winter-red-riding-hood-gold-button-poncho/) — length 25″ · listed as UK 10 · £40.50
 - [Atlas Mens Vintage Denim Button Trucker Outdoor Oversized…](https://kitanesque.co.uk/product/atlas-mens-vintage-denim-button-trucker-outdoor-oversized-embroidered-jacket-m/) — length 25.5″ · listed as M · £27
-- [Y2K Cream Blue Fox & Rabbit Fur Lambskin Leather Patchwork…](https://kitanesque.co.uk/product/y2k-cream-blue-fox-rabbit-fur-lambskin-leather-patchwork-button-jacket-uk-8-10-penny-lane-boho-coat/) — length 25.5″ · listed as UK 8–10 · £99
 - [Brooke Saddler Womens leather grey jacket UK 10–12 90s…](https://kitanesque.co.uk/product/brooke-saddler-womens-leather-grey-jacket-uk-10-12-90s-oversized-pleated-biker/) — length 26″ · listed as UK 10–12 · £36
 
 ### Thigh length (27–34.5″): 16 in stock
@@ -210,8 +210,8 @@ Not on the coats we have measured. Pit to cuff has a median of 18.25″ on the w
 
 Every piece on this page, one line each, as a plain CSV file: brand, type, the garment word and length words in the title, length and band, shoulders, pit to cuff, the sleeve figure where a listing gives one, chest, the size as listed, cut, in stock or sold, the date listed and a link. No prices. It is generated from the live catalogue.
 
-[kitanesque-coat-lengths.csv](https://kitanesque.co.uk/kitanesque-coat-lengths.csv) · 142 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-coat-lengths.csv](https://kitanesque.co.uk/kitanesque-coat-lengths.csv) · 143 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [Which vintage coat is warmest?](https://kitanesque.co.uk/which-vintage-coat-is-warmest/) · [Penny Lane and Afghan coats: the guide](https://kitanesque.co.uk/penny-lane-afghan-coat-guide/) · [Real vs faux shearling and leather](https://kitanesque.co.uk/real-vs-faux-shearling-and-leather/) · [Afghan and shearling coats](https://kitanesque.co.uk/product-category/women/afghan-shearling-coats/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) · [Every guide and data page](https://kitanesque.co.uk/guides/)
 
-Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 21 December 2026.
+Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 22 December 2026.

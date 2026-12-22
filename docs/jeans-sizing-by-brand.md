@@ -4,11 +4,11 @@ description: "Vintage jeans by brand: label waist against the tape."
 canonical_url: https://kitanesque.co.uk/jeans-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 21 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-sizing-by-brand/](https://kitanesque.co.uk/jeans-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 22 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/jeans-sizing-by-brand/](https://kitanesque.co.uk/jeans-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Jeans Sizing by Brand
 
-179 pairs of jeans from 108 labels, measured flat with the label in hand, in stock and sold. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16.
+180 pairs of jeans from 108 labels, measured flat with the label in hand, in stock and sold. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16.
 
 Labels with three or more measured pairs get their own row. “Listed as” is the UK size on each pair’s own listing, judged from its flat measurements, never a calculation. Inches throughout; the waistband is measured flat across the top and doubled.
 
@@ -28,6 +28,7 @@ Labels with three or more measured pairs get their own row. “Listed as” is t
 | ASOS | 3 (2 in stock) | W26–W28 | +1.5″ | 11.5–12.5″ | 28.5–30.5″ | W26 → UK 8 · W28 → UK 8 |
 | Cato | 3 (3 in stock) | US/EU sizes | no W on the label | 9–10.5″ | 30–32.5″ | – |
 | Dolce & Gabbana | 3 (2 in stock) | W26–W32 | +1.5″ | 7–10″ | 30–34.5″ | W26 → UK 8 · W32 → UK 12 |
+| Joe's Jeans | 3 (1 in stock) | W26–W31 | +3.5″ | 7–10″ | 30–30.5″ | W26 → UK 8 · W27 → UK 10 · W31 → UK 12 |
 | John Galliano | 3 (2 in stock) | W27–W28 | +3.5″ | 7–7.5″ | 29.5–33.5″ | W27 → UK 8 · W28 → UK 10 |
 
 “Waistband vs label” is how much bigger the waistband measured than the number printed on the label, averaged over the brand’s pairs that carry a W on the label. Labels sized in US, junior or European numbers have no W to compare with: their row keeps the tape measurements only. Low-rise jeans sit on the hips, so the waistband usually measures over the label; the column shows by how much, brand by brand.
@@ -40,11 +41,12 @@ Every pair we have measured with a W on the label, whatever the brand, grouped b
 | --- | --- | --- | --- | --- | --- |
 | W23 | 2 | 24–26″ | 7–7.5″ | UK 4–6 | True Religion UK 4–6 |
 | W25 | 3 | 26–28″ | 6–11″ | UK 6–8 | Miss Me UK 8 |
-| W26 | 19 | 26–30″ | 6–11.5″ | UK 4–10 | Silver UK 8 · Miss Me UK 6–8 · Miss Sixty UK 6–8 · True Religion UK 8 · ASOS UK 8 · Dolce & Gabbana UK 8 |
-| W27 | 11 | 26–33″ | 6.5–10″ | UK 8–10 | Silver UK 8–10 · Miss Me UK 8 · True Religion UK 8 · Wrangler UK 8 · John Galliano UK 8 |
+| W26 | 19 | 26–30″ | 6–11.5″ | UK 4–10 | Silver UK 8 · Miss Me UK 6–8 · Miss Sixty UK 6–8 · True Religion UK 8 · ASOS UK 8 · Dolce & Gabbana UK 8 · Joe's Jeans UK 8 |
+| W27 | 11 | 26–33″ | 6.5–10″ | UK 8–10 | Silver UK 8–10 · Miss Me UK 8 · True Religion UK 8 · Wrangler UK 8 · Joe's Jeans UK 10 · John Galliano UK 8 |
 | W28 | 9 | 28–33″ | 6–12.5″ | UK 8–10 | Miss Me UK 8–10 · Miss Sixty UK 8–10 · Diesel UK 8 · ASOS UK 8 · John Galliano UK 10 |
 | W29 | 9 | 27–32″ | 7–11″ | UK 8–10 | Silver UK 8–10 · True Religion UK 10 · Diesel UK 8–10 |
 | W30 | 7 | 32–34″ | 7–9″ | UK 8–12 | Miss Me UK 12 · Miss Sixty UK 10 |
+| W31 | 2 | 33–34″ | 7.5–10″ | UK 10–12 | Diesel UK 10 · Joe's Jeans UK 12 |
 | W32 | 8 | 32–37″ | 7.5–10″ | UK 12–16 | Silver UK 14 · Diesel UK 12 · Dolce & Gabbana UK 12 |
 | W33 | 4 | 33–36″ | 8–10″ | UK 12–16 | Silver UK 12–14 · True Religion UK 16 |
 
@@ -60,13 +62,13 @@ Shop jeans by cut: [Low-rise jeans](https://kitanesque.co.uk/product-category/wo
 
 ## Questions people ask
 
-**Do all jeans labels size the same?** No. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16. This page compares 179 pairs from 108 labels, each one measured flat on the table with the label in hand. 74 of them carry a W on the label and 60 a US, junior or European size; for the other 45 the label size is not on record, so they count for their tape measurements only.
+**Do all jeans labels size the same?** No. The same number on the label does not mean the same fit: at W33 we listed Silver as UK 12–14 and True Religion as UK 16. This page compares 180 pairs from 108 labels, each one measured flat on the table with the label in hand. 75 of them carry a W on the label and 60 a US, junior or European size; for the other 45 the label size is not on record, so they count for their tape measurements only.
 
 **What UK size is a Miss Sixty W28?** On the 3 Miss Sixty W28 pairs we measured, the waistband was 30–32″ round, with a rise of 6–8.5″. We listed them as a UK 8–10. Jeans sit on the hips, so the waistband measures more than the natural waist it is made for.
 
 **What UK size is a Silver W26?** On the 2 Silver W26 pairs we measured, the waistband was 27″ round, with a rise of 8–8.5″. We listed them as a UK 8. Jeans sit on the hips, so the waistband measures more than the natural waist it is made for.
 
-**How low did Y2K jeans sit?** On the 116 Y2K pairs we have measured, the median front rise is 8.5″; 43 of them sit under 8″, the lowest at 6″. Our tape, laid flat, not the brand's chart.
+**How low did Y2K jeans sit?** On the 117 Y2K pairs we have measured, the median front rise is 8.5″; 43 of them sit under 8″, the lowest at 6″. Our tape, laid flat, not the brand's chart.
 
 **Where do these numbers come from?** From our own listings. Every pair of jeans we sell is measured flat before it goes online, and this page reads those measurements straight from the catalogue, sold pairs included. It rebuilds itself when a pair is added or sold; the newest pair in it was listed on 21 December 2026.
 
@@ -74,7 +76,7 @@ Shop jeans by cut: [Low-rise jeans](https://kitanesque.co.uk/product-category/wo
 
 Every pair in these tables, one line each, as a plain CSV file: brand, label waist, waistband measured round, rise, inside leg, the UK size we listed it as, in stock or sold, the date it was listed and a link to the listing. The file is generated from the live catalogue, so it is as current as the tables above.
 
-[kitanesque-jeans-measurements.csv](https://kitanesque.co.uk/kitanesque-jeans-measurements.csv) · 179 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-jeans-measurements.csv](https://kitanesque.co.uk/kitanesque-jeans-measurements.csv) · 180 pairs · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 Dated snapshot of 7 December 2026, citable: [Zenodo (DOI 10.5281/zenodo.24923721)](https://doi.org/10.5281/zenodo.24923721) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). All versions: [DOI 10.5281/zenodo.23452245](https://doi.org/10.5281/zenodo.23452245). New versions every few months; the file above is always current.
 
@@ -86,4 +88,4 @@ What waist is a… (by UK size): [UK 8](https://kitanesque.co.uk/what-waist-is-a
 
 Also measured: [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [Italian, French and German sizes to UK](https://kitanesque.co.uk/italian-french-german-sizes-to-uk/)
 
-Label by label, in depth: [Silver](https://kitanesque.co.uk/silver-jeans-sizing/)
+Label by label, in depth: [Silver](https://kitanesque.co.uk/silver-jeans-sizing/) · [Diesel](https://kitanesque.co.uk/diesel-jeans-sizing/)
