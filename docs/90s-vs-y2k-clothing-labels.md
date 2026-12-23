@@ -4,13 +4,13 @@ description: "What 90s and Y2K clothes were made of and where, from the fibre an
 canonical_url: https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/
 ---
 
-> Text copy of a Kitanesque page, taken on 22 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/90s-vs-y2k-clothing-labels/](https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 23 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/90s-vs-y2k-clothing-labels/](https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # What Were 90s Clothes Made Of? 90s and Y2K Labels Compared
 
-On the pieces we list as 90s, 11 of the 22 fibre labels we counted name natural fibres only (50%). On the pieces we list as Y2K it is 29 of 134 (22%). Polyester, nylon, acrylic or another synthetic is on 7 of the 90s labels and 72 of the Y2K ones, and 31 more Y2K labels are natural fibre with a little elastane. Leaving jeans and other denim out, 7 of 18 90s labels and 15 of 56 Y2K labels are natural fibres only.
+On the pieces we list as 90s, 11 of the 22 fibre labels we counted name natural fibres only (50%). On the pieces we list as Y2K it is 29 of 136 (21%). Polyester, nylon, acrylic or another synthetic is on 7 of the 90s labels and 72 of the Y2K ones, and 33 more Y2K labels are natural fibre with a little elastane. Leaving jeans and other denim out, 7 of 18 90s labels and 15 of 56 Y2K labels are natural fibres only.
 
-Italy is the country we found most often on our 90s labels (8 of the 19 that name one). On our Y2K labels it is China (66 of 136).
+Italy is the country we found most often on our 90s labels (8 of the 19 that name one). On our Y2K labels it is China (67 of 137).
 
 Every figure comes from the care and fibre labels we photographed and read on our own pieces, sold ones included. The decade is our own call, made from the label, the cut and the style. This is a small sample from one shop’s rails, so it describes these labels and nothing wider.
 
@@ -20,22 +20,22 @@ One row per piece. A single synthetic on the label puts it in the last row, what
 
 | What the label lists | Listed as 90s | Listed as Y2K | Listed as both |
 | --- | --- | --- | --- |
-| Natural fibres only | 11 of 22 (50%) | 29 of 134 (22%) | 1 of 3 |
-| Natural fibres with elastane, nothing else | 0 of 22 (0%) | 31 of 134 (23%) | 0 of 3 |
-| Viscose or another cellulose fibre, no synthetic | 4 of 22 (18%) | 2 of 134 (1%) | 0 of 3 |
-| Polyester, nylon, acrylic or another synthetic | 7 of 22 (32%) | 72 of 134 (54%) | 2 of 3 |
-| Average share of natural fibre on a label | 66% | 71% | 65% |
-| Labels counted | 22 | 134 | 3 |
+| Natural fibres only | 11 of 22 (50%) | 29 of 136 (21%) | 1 of 3 |
+| Natural fibres with elastane, nothing else | 0 of 22 (0%) | 33 of 136 (24%) | 0 of 3 |
+| Viscose or another cellulose fibre, no synthetic | 4 of 22 (18%) | 2 of 136 (1%) | 0 of 3 |
+| Polyester, nylon, acrylic or another synthetic | 7 of 22 (32%) | 72 of 136 (53%) | 2 of 3 |
+| Average share of natural fibre on a label | 66% | 72% | 65% |
+| Labels counted | 22 | 136 | 3 |
 
 ## Jeans and denim against everything else
 
-The two rails hold different clothes. 78 of our 134 Y2K labels come from jeans and other denim, against 4 of the 22 90s ones. Averaged over every label, natural fibre makes up 66% of a 90s label and 71% of a Y2K one. Here is the same count with denim split out.
+The two rails hold different clothes. 80 of our 136 Y2K labels come from jeans and other denim, against 4 of the 22 90s ones. Averaged over every label, natural fibre makes up 66% of a 90s label and 72% of a Y2K one. Here is the same count with denim split out.
 
 | Listed as | Labels | Natural only | Natural + elastane | Cellulose, no synthetic | With a synthetic |
 | --- | --- | --- | --- | --- | --- |
 | 90s, jeans and denim | 4 | 4 of 4 | 0 of 4 | 0 of 4 | 0 of 4 |
 | 90s, everything else | 18 | 7 of 18 (39%) | 0 of 18 (0%) | 4 of 18 (22%) | 7 of 18 (39%) |
-| Y2K, jeans and denim | 78 | 14 of 78 (18%) | 24 of 78 (31%) | 1 of 78 (1%) | 39 of 78 (50%) |
+| Y2K, jeans and denim | 80 | 14 of 80 (18%) | 26 of 80 (33%) | 1 of 80 (1%) | 39 of 80 (49%) |
 | Y2K, everything else | 56 | 15 of 56 (27%) | 7 of 56 (13%) | 1 of 56 (2%) | 33 of 56 (59%) |
 
 ## Which fibres turn up
@@ -44,18 +44,18 @@ How many labels name each fibre at all, in any share. A blend counts once under 
 
 | Fibre | Listed as 90s | Listed as Y2K | Listed as both |
 | --- | --- | --- | --- |
-| Cotton | 14 of 22 (64%) | 99 of 134 (74%) | 2 of 3 |
-| Wool (lambswool and merino included) | 1 of 22 (5%) | 10 of 134 (7%) | 0 of 3 |
-| Cashmere | 0 of 22 (0%) | 1 of 134 (1%) | 0 of 3 |
-| Silk | 1 of 22 (5%) | 4 of 134 (3%) | 0 of 3 |
-| Linen | 2 of 22 (9%) | 0 of 134 (0%) | 0 of 3 |
-| Other natural fibres (alpaca, mohair, ramie, hemp) | 0 of 22 (0%) | 6 of 134 (4%) | 0 of 3 |
-| Viscose, rayon, modal or lyocell | 5 of 22 (23%) | 17 of 134 (13%) | 0 of 3 |
-| Elastane (spandex, Lycra) | 0 of 22 (0%) | 67 of 134 (50%) | 0 of 3 |
-| Polyester | 6 of 22 (27%) | 63 of 134 (47%) | 2 of 3 |
-| Nylon (polyamide) | 1 of 22 (5%) | 7 of 134 (5%) | 0 of 3 |
-| Acrylic | 1 of 22 (5%) | 10 of 134 (7%) | 0 of 3 |
-| Other synthetics (polyurethane, metallic yarn) | 0 of 22 (0%) | 0 of 134 (0%) | 1 of 3 |
+| Cotton | 14 of 22 (64%) | 101 of 136 (74%) | 2 of 3 |
+| Wool (lambswool and merino included) | 1 of 22 (5%) | 10 of 136 (7%) | 0 of 3 |
+| Cashmere | 0 of 22 (0%) | 1 of 136 (1%) | 0 of 3 |
+| Silk | 1 of 22 (5%) | 4 of 136 (3%) | 0 of 3 |
+| Linen | 2 of 22 (9%) | 0 of 136 (0%) | 0 of 3 |
+| Other natural fibres (alpaca, mohair, ramie, hemp) | 0 of 22 (0%) | 6 of 136 (4%) | 0 of 3 |
+| Viscose, rayon, modal or lyocell | 5 of 22 (23%) | 17 of 136 (13%) | 0 of 3 |
+| Elastane (spandex, Lycra) | 0 of 22 (0%) | 69 of 136 (51%) | 0 of 3 |
+| Polyester | 6 of 22 (27%) | 63 of 136 (46%) | 2 of 3 |
+| Nylon (polyamide) | 1 of 22 (5%) | 7 of 136 (5%) | 0 of 3 |
+| Acrylic | 1 of 22 (5%) | 10 of 136 (7%) | 0 of 3 |
+| Other synthetics (polyurethane, metallic yarn) | 0 of 22 (0%) | 0 of 136 (0%) | 1 of 3 |
 
 ## Where the labels say they were made
 
@@ -63,7 +63,7 @@ Every label that names a country, coats and jackets included. “The EU” is a 
 
 | Country on the label | Listed as 90s | Listed as Y2K | Listed as both |
 | --- | --- | --- | --- |
-| China | 2 | 66 | 2 |
+| China | 2 | 67 | 2 |
 | Italy | 8 | 13 | 6 |
 | Bangladesh | 1 | 10 | 0 |
 | Vietnam | 0 | 8 | 0 |
@@ -83,7 +83,7 @@ Every label that names a country, coats and jackets included. “The EU” is a 
 | Mauritius | 0 | 1 | 0 |
 | Malaysia | 0 | 1 | 0 |
 | Portugal | 0 | 1 | 0 |
-| Labels that name a country | 19 of 31 | 136 of 203 | 8 of 9 |
+| Labels that name a country | 19 of 31 | 137 of 205 | 8 of 9 |
 
 [Pieces with a Made in Italy label →](https://kitanesque.co.uk/product-category/vintage/made-in-italy/)
 
@@ -110,11 +110,11 @@ On the 22 labels from pieces we list as 90s, the fibres that turn up most are co
 
 ### Were 90s clothes better quality than Y2K clothes?
 
-A label can't answer that. It lists the fibre and says nothing about the weight of the cloth, the seams or how well the piece was made. On fibre alone, in the pieces we checked, 50% of our 90s labels and 22% of our Y2K labels name natural fibres only, and 32% against 54% include a synthetic. Italy is on 8 of the 19 90s labels that name a country, which says as much about what we buy as about the decade.
+A label can't answer that. It lists the fibre and says nothing about the weight of the cloth, the seams or how well the piece was made. On fibre alone, in the pieces we checked, 50% of our 90s labels and 21% of our Y2K labels name natural fibres only, and 32% against 53% include a synthetic. Italy is on 8 of the 19 90s labels that name a country, which says as much about what we buy as about the decade.
 
 ### Do Y2K jeans have stretch in them?
 
-Most of ours do. 58 of the 78 Y2K jeans and denim labels we counted list elastane, at 1% to 5%. 39 list polyester, at 5% to 38%. 14 are natural fibres only. A label that says spandex or Lycra counts as elastane here.
+Most of ours do. 60 of the 80 Y2K jeans and denim labels we counted list elastane, at 1% to 5%. 39 list polyester, at 5% to 38%. 14 are natural fibres only. A label that says spandex or Lycra counts as elastane here.
 
 ### Where were 90s clothes made?
 
@@ -122,7 +122,7 @@ On the 19 labels from our 90s pieces that name a country: Italy 8, USA 3, UK 2, 
 
 ### Where were Y2K clothes made?
 
-On the 136 labels from our Y2K pieces that name a country: China 66, Italy 13, Bangladesh 10, Vietnam 8, Turkey 5, Canada 4.
+On the 137 labels from our Y2K pieces that name a country: China 67, Italy 13, Bangladesh 10, Vietnam 8, Turkey 5, Canada 4.
 
 ### Is viscose a natural fibre?
 
@@ -132,8 +132,14 @@ We don't count it as one. The UK list of textile fibre names describes viscose, 
 
 Every piece on this page, one line each: the decade we list it under, brand, jeans or not, the country and composition on the label, the group, the natural share, whether it is in the fibre count (and why not), in stock or sold, the date listed and a link. No prices.
 
-[kitanesque-90s-y2k-labels.csv](https://kitanesque.co.uk/kitanesque-90s-y2k-labels.csv) · 243 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-90s-y2k-labels.csv](https://kitanesque.co.uk/kitanesque-90s-y2k-labels.csv) · 245 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 **Related:** [How to date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [Is it real cashmere?](https://kitanesque.co.uk/is-it-real-cashmere/) · [Is it real silk?](https://kitanesque.co.uk/is-it-real-silk/) · [What vintage care labels say](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/) · [90s clothing in stock](https://kitanesque.co.uk/product-category/vintage/90s/) · [Y2K clothing in stock](https://kitanesque.co.uk/product-category/vintage/y2k/) · [Every guide and data page](https://kitanesque.co.uk/guides/)
 
-Rebuilt from our own label readings as pieces come and go. Updated 22 December 2026.
+Rebuilt from our own label readings as pieces come and go. Updated 23 December 2026.
+
+Pieces checked by [Andra Dălcăran](https://kitanesque.co.uk/about/andra/), Kitanesque · Updated 23 December 2026
+
+How to cite this page
+
+Kitanesque (2026) What Were 90s Clothes Made Of? 90s and Y2K Labels Compared. Updated 23 December 2026. Available at: https://kitanesque.co.uk/90s-vs-y2k-clothing-labels/ (Accessed: day month year).

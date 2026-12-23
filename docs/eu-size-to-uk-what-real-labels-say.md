@@ -4,7 +4,7 @@ description: "EU, US and other sizes printed next to the UK size on real labels.
 canonical_url: https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/
 ---
 
-> Text copy of a Kitanesque page, taken on 22 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 23 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/](https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # EU 38 in UK Size? What Real Clothing Labels Say
 
@@ -227,3 +227,9 @@ Every label on this page, one line each: brand, the line as read, each system's 
 **Related:** [Italian, French and German sizes to UK](https://kitanesque.co.uk/italian-french-german-sizes-to-uk/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Date vintage clothing by its label](https://kitanesque.co.uk/date-vintage-clothing-by-label/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/)
 
 Read from photos of the labels on our own listings and rebuilt as pieces come and go. A label tells you what the brand printed. The tape tells you what fits.
+
+Pieces checked by [Andra Dălcăran](https://kitanesque.co.uk/about/andra/), Kitanesque · Updated 20 December 2026
+
+How to cite this page
+
+Kitanesque (2026) EU 38 in UK Size? What Real Clothing Labels Say. Updated 20 December 2026. Available at: https://kitanesque.co.uk/eu-size-to-uk-what-real-labels-say/ (Accessed: day month year).

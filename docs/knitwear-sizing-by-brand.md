@@ -4,11 +4,11 @@ description: "Second-hand knitwear by brand: bust measured against the label siz
 canonical_url: https://kitanesque.co.uk/knitwear-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 22 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/knitwear-sizing-by-brand/](https://kitanesque.co.uk/knitwear-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 23 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/knitwear-sizing-by-brand/](https://kitanesque.co.uk/knitwear-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Knitwear Sizing by Brand
 
-174 knitted pieces from 109 labels, measured flat with the label in hand, in stock and sold. Among the labels we have measured three or more times, Tulchan came out roomiest against the UK standard for the size we listed it as (+4.5″ on average) and Mango closest to it (−4″).
+175 knitted pieces from 110 labels, measured flat with the label in hand, in stock and sold. Among the labels we have measured three or more times, Tulchan came out roomiest against the UK standard for the size we listed it as (+4.5″ on average) and Mango closest to it (−4″).
 
 Labels with three or more measured pieces get their own row. “Listed as” is the UK size on each piece’s own listing, judged from its flat measurements, never a calculation. “Bust vs UK standard” is how much bigger or smaller the bust measured than the standard for that listed size; knitwear is cut with ease, so a jumper that is meant to skim the body measures a little over. Women’s pieces, inches throughout; the bust is measured flat under the arms and doubled.
 
@@ -49,7 +49,7 @@ Every knitted piece we have measured, whatever the brand, grouped by the UK size
 | UK 14 | 4 | 34–38″ | 39″ | −3″ | White Stuff 37″ |
 | UK 14–16 | 12 | 36–52″ | 40″ | +4″ | Marks & Spencer 36–48″ · Phase Eight 39–42″ |
 | UK 16 | 5 | 28–44″ | 41″ | −2″ | John Lewis 42″ · Tulchan 42″ |
-| UK 16–18 | 3 | 26–52″ | 42.3″ | −1.5″ | Brora 45″ |
+| UK 16–18 | 4 | 26–52″ | 42.3″ | 0″ | Brora 45″ |
 
 ## How to use this
 
@@ -60,20 +60,28 @@ Every knitted piece we have measured, whatever the brand, grouped by the UK size
 
 ## Questions people ask
 
-**Does vintage knitwear run true to size?** We list every knit by its own measurements, not by the label, so the question becomes how roomy the cut is for its size. Across the 174 knitted pieces we have measured, the bust came out +2″ against the UK standard for the size we listed on average, and 47 of them were within 1.5 inches of it. Among the labels we have measured three or more times, Tulchan came out roomiest against the UK standard for the size we listed it as (+4.5″ on average) and Mango closest to it (−4″).
+**Does vintage knitwear run true to size?** We list every knit by its own measurements, not by the label, so the question becomes how roomy the cut is for its size. Across the 175 knitted pieces we have measured, the bust came out +2″ against the UK standard for the size we listed on average, and 47 of them were within 1.5 inches of it. Among the labels we have measured three or more times, Tulchan came out roomiest against the UK standard for the size we listed it as (+4.5″ on average) and Mango closest to it (−4″).
 
 **Does Marks & Spencer knitwear run small or true to size?** We size by the tape, not the label, so this is how the cut sits for its size. On the 13 Marks & Spencer pieces we measured, the bust came out +3″ against the UK standard for the size we listed on average: a relaxed cut. The 3 pieces we listed as UK 8–10 measured 36–40″ round, against a standard of about 34″ for that size. Measured flat on each piece, not the brand's chart.
 
 **Does John Lewis knitwear run small or true to size?** We size by the tape, not the label, so this is how the cut sits for its size. On the 6 John Lewis pieces we measured, the bust came out +0.5″ against the UK standard for the size we listed on average: a standard cut. The 2 pieces we listed as UK 8–10 measured 33–38″ round, against a standard of about 34″ for that size. Measured flat on each piece, not the brand's chart.
 
-**Where do these numbers come from?** From our own listings. Every knitted piece we sell is measured flat before it goes online, and this page reads those measurements straight from the catalogue, sold pieces included. It rebuilds itself when a piece is added or sold; the newest piece in it was listed on 22 December 2026.
+**Where do these numbers come from?** From our own listings. Every knitted piece we sell is measured flat before it goes online, and this page reads those measurements straight from the catalogue, sold pieces included. It rebuilds itself when a piece is added or sold; the newest piece in it was listed on 23 December 2026.
 
 ## Download the data
 
 Every piece in these tables, one line each, as a plain CSV file: brand, the UK size we listed, bust measured round, the UK standard bust for that size, length, sleeve, main fibre, in stock or sold, the date it was listed and a link to the listing. The file is generated from the live catalogue, so it is as current as the tables above.
 
-[kitanesque-knitwear-measurements.csv](https://kitanesque.co.uk/kitanesque-knitwear-measurements.csv) · 174 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-knitwear-measurements.csv](https://kitanesque.co.uk/kitanesque-knitwear-measurements.csv) · 175 pieces · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 Dated snapshot of 7 December 2026, citable: [Zenodo (DOI 10.5281/zenodo.24923721)](https://doi.org/10.5281/zenodo.24923721) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). All versions: [DOI 10.5281/zenodo.23452245](https://doi.org/10.5281/zenodo.23452245). New versions every few months; the file above is always current.
 
-Built from the measurements on our own listings and rebuilt as pieces come and go. Jumpers, cardigans and knitted dresses; sweatshirts and fleeces are left out. Newest piece listed 22 December 2026.
+Built from the measurements on our own listings and rebuilt as pieces come and go. Jumpers, cardigans and knitted dresses; sweatshirts and fleeces are left out. Newest piece listed 23 December 2026.
+
+Measured by [Andra Dălcăran](https://kitanesque.co.uk/about/andra/), Kitanesque · Updated 23 December 2026
+
+How to cite this page
+
+Kitanesque (2026) Knitwear Sizing by Brand. Updated 23 December 2026. Available at: https://kitanesque.co.uk/knitwear-sizing-by-brand/ (Accessed: day month year).
+
+To cite the data itself, use the dataset: [https://doi.org/10.5281/zenodo.23452245](https://doi.org/10.5281/zenodo.23452245).

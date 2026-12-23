@@ -4,7 +4,7 @@ description: "How to check cashmere, with the labels from our own stock."
 canonical_url: https://kitanesque.co.uk/is-it-real-cashmere/
 ---
 
-> Text copy of a Kitanesque page, taken on 22 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 23 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/is-it-real-cashmere/](https://kitanesque.co.uk/is-it-real-cashmere/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Is It Real Cashmere? What the Labels and the Fabric Tell You
 
@@ -125,3 +125,9 @@ Of the 43 cashmere labels with a country on them: China (24), UK (9), Italy (3),
 On the 50 cashmere labels with care instructions we have read, the commonest are dry flat (29), wash inside out (15), hand wash (12), do not bleach (12), wash at 30° (12). What every care label we have read says, by material, is on our care-label page.
 
 **Related:** [How we check every piece](https://kitanesque.co.uk/authentication/) · [Cashmere knitwear](https://kitanesque.co.uk/product-category/women/cashmere-knitwear/) · [What the care labels say](https://kitanesque.co.uk/how-to-wash-vintage-clothes-care-labels/) · [Second-hand cashmere brands and prices](https://kitanesque.co.uk/second-hand-cashmere-brands-prices/) · [Knitwear sizing by brand](https://kitanesque.co.uk/knitwear-sizing-by-brand/)
+
+Pieces checked by [Andra Dălcăran](https://kitanesque.co.uk/about/andra/), Kitanesque · Updated 19 December 2026
+
+How to cite this page
+
+Kitanesque (2026) Is It Real Cashmere? What the Labels and the Fabric Tell You. Updated 19 December 2026. Available at: https://kitanesque.co.uk/is-it-real-cashmere/ (Accessed: day month year).
