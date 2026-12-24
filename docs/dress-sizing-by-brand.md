@@ -4,13 +4,13 @@ description: "Dresses by brand: measured bust, waist and length against the labe
 canonical_url: https://kitanesque.co.uk/dress-sizing-by-brand/
 ---
 
-> Text copy of a Kitanesque page, taken on 23 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/dress-sizing-by-brand/](https://kitanesque.co.uk/dress-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 24 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/dress-sizing-by-brand/](https://kitanesque.co.uk/dress-sizing-by-brand/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Vintage Dress Sizing by Brand: Label vs Tape
 
-On the 35 woven vintage and second-hand dresses we have measured, from 54 labels, the bust on the tape came out right on the UK standard for the size on the listing on average: 31% ran small (more than 1″ under), 34% were true to size (within 1″) and 34% ran large (more than 1″ over). Where the waist was measured too (24 dresses), it came out +1″ against the standard. A further 32 stretch or wrap dresses (bodycon, ribbed knit, wrap fronts) are in the in-stock list and the data but not in the comparison: a stretch dress measures well under the body it is made to stretch over and a wrap has no fixed bust, so for those the size on the listing is the guide.
+On the 35 woven vintage and second-hand dresses we have measured, from 54 labels, the bust on the tape came out right on the UK standard for the size on the listing on average: 31% ran small (more than 1″ under), 34% were true to size (within 1″) and 34% ran large (more than 1″ over). Where the waist was measured too (24 dresses), it came out +1″ against the standard. A further 33 stretch or wrap dresses (bodycon, ribbed knit, wrap fronts) are in the in-stock list and the data but not in the comparison: a stretch dress measures well under the body it is made to stretch over and a wrap has no fixed bust, so for those the size on the listing is the guide.
 
-Among the labels we have measured two or more times, Whistles came out roomiest in the bust against the UK standard for the size we listed it as (+3.5″ on average) and Dorothy Perkins tightest (−6″). Labels with two or more measured dresses get their own row. “Listed as” is the UK size on each dress’s own listing, judged from its flat measurements, never a calculation from the old label. “vs UK standard” is how much bigger or smaller the dress measured than the standard body measurement for that listed size; a dress that is meant to skim the body measures a little over it. Women’s dresses, inches throughout, measured flat and doubled. 34 of the 67 are in stock today.
+Among the labels we have measured two or more times, Whistles came out roomiest in the bust against the UK standard for the size we listed it as (+3.5″ on average) and Dorothy Perkins tightest (−6″). Labels with two or more measured dresses get their own row. “Listed as” is the UK size on each dress’s own listing, judged from its flat measurements, never a calculation from the old label. “vs UK standard” is how much bigger or smaller the dress measured than the standard body measurement for that listed size; a dress that is meant to skim the body measures a little over it. Women’s dresses, inches throughout, measured flat and doubled. 35 of the 68 are in stock today.
 
 ## Label by label
 
@@ -25,6 +25,7 @@ Among the labels we have measured two or more times, Whistles came out roomiest 
 | Karen Millen | 2 (1 in stock) | UK 4–8 | 31–33″ | 0″ | +1″ (1) | true to size | 35.5–39.5″ | – |
 | Louis Feraud | 2 (1 in stock) | UK 8–10 | 34–36″ | +0.5″ | +2.5″ (2) | true to size | 33.5″ | 90s, 80s |
 | Morilee | 2 (1 in stock) | UK 8–20 | 35–41″ | +1″ | +1.5″ (2) | true to size | 54″ | Y2K |
+| Oh Polly | 2 (2 in stock) | UK 4–8 | 24–25″ | – | – | – | 50.5–53″ | – |
 
 “Runs” is read from the bust: more than 1″ under the standard for the listed size is “runs small”, more than 1″ over is “runs large”, anything between is true to size. The waist column shows the average on the dresses where a waist could be measured (count in brackets); shifts and slips have none. Stretch dresses count towards a label’s row but not towards its averages.
 
@@ -52,6 +53,7 @@ The dresses on this page that you can buy today, smallest listed size first. Eac
 | Guess Blue Denim Off Shoulder Button Mini Bodycon stretch | UK 6–8 | 30″ | 26″ | 28.5″ | £15 |
 | Guess Vintage y2k Black Bodycon Mini Slip Strappy stretch | UK 6–8 | 29″ | 26″ | 33″ | £12.5 |
 | Not Shy 100% Cashmere Knit Mini Fitted Dress Taupe stretch | UK 6–8 | 30″ | – | 32.5″ | £55.5 |
+| Oh Polly Palermo Embellished Bandeau Cowl Neck Maxi Dress stretch | UK 6–8 | 25″ | 19″ | 50.5″ | £67.5 |
 | Balenciaga Archive’09 asymmetric print mini fit dress one-shoulder | UK 8–10 | 33″ | – | 40″ | £152 |
 | Clements Ribeiro Custom 100% Merino Knit Maxi Fitted Dress stretch | UK 8 | 35″ | 28″ | 55″ | £95 |
 | Coast 100% Silk Purple Strapless Prom Cocktail Mini | UK 8 | 31″ | 26.4″ | 29″ | £26.5 |
@@ -117,24 +119,24 @@ Laid flat and unstretched: bust straight across under the arms and doubled, wais
 
 ### Where do these numbers come from?
 
-From our own listings. Every dress we sell is measured flat before it goes online, and this page reads those measurements straight from the catalogue, sold dresses included. It rebuilds itself when a dress is added or sold; the newest dress in it was listed on 19 December 2026.
+From our own listings. Every dress we sell is measured flat before it goes online, and this page reads those measurements straight from the catalogue, sold dresses included. It rebuilds itself when a dress is added or sold; the newest dress in it was listed on 23 December 2026.
 
 ## Download the data
 
 Every dress on this page, one line each, as a plain CSV file: label, the UK size we listed, bust, waist and hips measured round, the UK standard for that size, length, decade, whether it is a stretch dress, in stock or sold, the date it was listed and a link to the listing. The file is generated from the live catalogue, so it is as current as the tables above.
 
-[kitanesque-dress-measurements.csv](https://kitanesque.co.uk/kitanesque-dress-measurements.csv) · 67 dresses · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
+[kitanesque-dress-measurements.csv](https://kitanesque.co.uk/kitanesque-dress-measurements.csv) · 68 dresses · Free to use and quote with a link back to Kitanesque (CC BY 4.0).
 
 Dated snapshot of 7 December 2026, citable: [Zenodo (DOI 10.5281/zenodo.24923721)](https://doi.org/10.5281/zenodo.24923721) · [Hugging Face](https://huggingface.co/datasets/kitanesque/kitanesque-vintage-sizing) · [Kaggle](https://www.kaggle.com/datasets/andradalcaran/vintage-clothing-sizing-label-vs-tape) · [GitHub](https://github.com/kitanesque/kitanesque-vintage-sizing). New versions every few months; the file above is always current.
 
 Related: [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) · [Jeans sizing by brand](https://kitanesque.co.uk/jeans-sizing-by-brand/) · [Knitwear sizing by brand](https://kitanesque.co.uk/knitwear-sizing-by-brand/) · [Italian, French and German sizes to UK](https://kitanesque.co.uk/italian-french-german-sizes-to-uk/) · [All women’s dresses](https://kitanesque.co.uk/product-category/women/all-womens-dresses/)
 
-Built from the measurements on our own listings and rebuilt as dresses come and go. Jumpsuits, playsuits and co-ords are left out. Updated 19 December 2026 (the newest dress in the tables).
+Built from the measurements on our own listings and rebuilt as dresses come and go. Jumpsuits, playsuits and co-ords are left out. Updated 23 December 2026 (the newest dress in the tables).
 
-Measured by [Andra Dălcăran](https://kitanesque.co.uk/about/andra/), Kitanesque · Updated 19 December 2026
+Measured by [Andra Dălcăran](https://kitanesque.co.uk/about/andra/), Kitanesque · Updated 23 December 2026
 
 How to cite this page
 
-Kitanesque (2026) Vintage Dress Sizing by Brand: Label vs Tape. Updated 19 December 2026. Available at: https://kitanesque.co.uk/dress-sizing-by-brand/ (Accessed: day month year).
+Kitanesque (2026) Vintage Dress Sizing by Brand: Label vs Tape. Updated 23 December 2026. Available at: https://kitanesque.co.uk/dress-sizing-by-brand/ (Accessed: day month year).
 
 To cite the data itself, use the dataset: [https://doi.org/10.5281/zenodo.23452245](https://doi.org/10.5281/zenodo.23452245).
