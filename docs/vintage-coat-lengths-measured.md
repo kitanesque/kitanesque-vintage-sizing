@@ -4,7 +4,7 @@ description: "Coat and jacket lengths measured: cropped, hip, thigh, knee, calf 
 canonical_url: https://kitanesque.co.uk/vintage-coat-lengths-measured/
 ---
 
-> Text copy of a Kitanesque page, taken on 24 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/vintage-coat-lengths-measured/](https://kitanesque.co.uk/vintage-coat-lengths-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 25 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/vintage-coat-lengths-measured/](https://kitanesque.co.uk/vintage-coat-lengths-measured/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # How Long Is a Maxi Coat? Vintage Coat Lengths Measured
 
@@ -22,7 +22,7 @@ Sizes are the UK sizes on each listing, judged from the flat measurements. Waist
 
 | Band | Shoulder to hem | On our 5′6″ model | Measured | In stock |
 | --- | --- | --- | --- | --- |
-| **Cropped** | 21″ or under | at the waist | 26 | 11 |
+| **Cropped** | 21″ or under | at the waist | 26 | 10 |
 | **Hip length** | 21.5–26.5″ | over the hip | 46 | 16 |
 | **Thigh length** | 27–34.5″ | from the top of the thigh to mid-thigh | 38 | 16 |
 | **Knee length** | 35–40.5″ | around the knee, from just above it to just below | 17 | 6 |
@@ -54,7 +54,7 @@ The type comes from the words in each listing title. Types with fewer than 3 pie
 | Type | Pieces | Shortest | Median | Longest | Most often | In stock |
 | --- | --- | --- | --- | --- | --- | --- |
 | Penny Lane and Afghan | 37 | 21″ | 37.5″ | 52″ | Calf length (10) | 7 |
-| Leather and suede, real and faux | 30 | 16.5″ | 24″ | 33″ | Hip length (16) | 12 |
+| Leather and suede, real and faux | 30 | 16.5″ | 24″ | 33″ | Hip length (16) | 11 |
 | Blazers | 19 | 22.5″ | 27.5″ | 33″ | Thigh length (11) | 11 |
 | Denim jackets | 18 | 15″ | 20.25″ | 28″ | Cropped (14) | 9 |
 | Wool, cashmere and bouclé | 16 | 22″ | 29.75″ | 40.5″ | Hip length (6) | 5 |
@@ -137,7 +137,7 @@ Not on the coats we have measured. Pit to cuff has a median of 18.25″ on the w
 
 ## In stock now, by length
 
-### Cropped (21″ or under): 11 in stock
+### Cropped (21″ or under): 10 in stock
 
 - [Miss Sixty womens custom Y2K cropped denim jacket embroidered…](https://kitanesque.co.uk/product/miss-sixty-womens-custom-y2k-cropped-denim-jacket-embroidered-rhinestone-uk8-16/) — length 15″ · listed as UK 8/16 · £90
 - [DAY Birger et Mikkelsen Black Studded Lambskin Nappa Leather…](https://kitanesque.co.uk/product/day-birger-et-mikkelsen-black-studded-lambskin-nappa-leather-biker-jacket-uk-6-8-cropped-fitted/) — length 17″ · listed as UK 6–8 · £117
@@ -148,7 +148,6 @@ Not on the coats we have measured. Pit to cuff has a median of 18.25″ on the w
 - [Firetrap Womens Y2K Denim Biker Jacket UK 10-12 Cropped…](https://kitanesque.co.uk/product/firetrap-womens-y2k-denim-biker-jacket-uk-10-12-cropped-asymmetric-zip-moto-blue/) — length 20″ · listed as UK 10–12 · £16
 - [Black Label Womens Lace Up Corset Fitted Denim Button Jacket UK…](https://kitanesque.co.uk/product/black-label-womens-lace-up-corset-fitted-denim-button-jacket-uk-10-12-jean-shirt/) — length 20.5″ · listed as UK 10–12 · £18
 - [Mumko Jeans Womens light wash boxy denim button trucker jacket…](https://kitanesque.co.uk/product/mumko-jeans-womens-light-wash-boxy-denim-button-trucker-jacket-uk-8-10-western/) — length 20.5″ · listed as UK 8–10 · £19.50
-- [Vintage Y2K Grey Leather Fitted Jacket Real Arctic Fox Fur…](https://kitanesque.co.uk/product/vintage-y2k-grey-leather-fitted-jacket-real-arctic-fox-fur-shawl-collar-uk-10-12-belted-cropped/) — length 20.5″ · listed as UK 10–12 · £108
 - [DDP Y2K Blue Genuine Leather Zip Jacket UK 8-10 Crinkle…](https://kitanesque.co.uk/product/ddp-y2k-blue-genuine-leather-zip-jacket-uk-8-10-crinkle-distressed-racer-military-belted-moto/) — length 21″ · listed as UK 8–10 · £31.50
 
 ### Hip length (21.5–26.5″): 16 in stock
@@ -216,10 +215,10 @@ Every piece on this page, one line each, as a plain CSV file: brand, type, the g
 
 **Related:** [Which vintage coat is warmest?](https://kitanesque.co.uk/which-vintage-coat-is-warmest/) · [Penny Lane and Afghan coats: the guide](https://kitanesque.co.uk/penny-lane-afghan-coat-guide/) · [Real vs faux shearling and leather](https://kitanesque.co.uk/real-vs-faux-shearling-and-leather/) · [Afghan and shearling coats](https://kitanesque.co.uk/product-category/women/afghan-shearling-coats/) · [Size guide](https://kitanesque.co.uk/size-guide/) · [Will it fit?](https://kitanesque.co.uk/will-it-fit/) · [Every guide and data page](https://kitanesque.co.uk/guides/)
 
-Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 24 December 2026.
+Built from the measurements on our own listings and rebuilt as pieces come and go. Updated 25 December 2026.
 
-Measured by [Andra Dălcăran](https://kitanesque.co.uk/about/andra/), Kitanesque · Updated 24 December 2026
+Measured by [Andra Dălcăran](https://kitanesque.co.uk/about/andra/), Kitanesque · Updated 25 December 2026
 
 How to cite this page
 
-Kitanesque (2026) How Long Is a Maxi Coat? Vintage Coat Lengths Measured. Updated 24 December 2026. Available at: https://kitanesque.co.uk/vintage-coat-lengths-measured/ (Accessed: day month year).
+Kitanesque (2026) How Long Is a Maxi Coat? Vintage Coat Lengths Measured. Updated 25 December 2026. Available at: https://kitanesque.co.uk/vintage-coat-lengths-measured/ (Accessed: day month year).

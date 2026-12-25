@@ -6,9 +6,9 @@ canonical_url: https://kitanesque.co.uk/shop/
 
 # Pieces in stock at Kitanesque
 
-490 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 24 December 2026.
+492 one-off pieces in stock. Clothing is measured flat, by hand. Prices in GBP, UK delivery. The shop itself, with photos and checkout, is at [kitanesque.co.uk/shop/](https://kitanesque.co.uk/shop/). Copies taken on 25 December 2026.
 
-## Jeans (117)
+## Jeans (119)
 
 - [7 For All Mankind Y2K Low 8.5”Rise Flare Jeans W30 L29 Petite UK 10-12 Embroidered Rhinestone Denim](7-for-all-mankind-y2k-low-8-5rise-flare-jeans-w30-l29-petite-uk-10-12-embroidered-rhinestone-denim.md) - UK10 · £39.50
 - [9th&Main womens low-mid rise 9” flare jeans petite W27 L28 UK 8-10 dark stitch](9thmain-womens-low-mid-rise-9-flare-jeans-petite-w27-l28-uk-8-10-dark-stitch.md) - UK10 · £19.50
@@ -31,7 +31,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Bongo Y2K Low Rise 7.5" Flared Jeans W35 L32 UK 14-16 Contrast Stitch Flap Pocket Acid Wash](bongo-y2k-low-rise-7-5-flared-jeans-w35-l32-uk-14-16-contrast-stitch-flap-pocket-acid-wash.md) - UK14 · £23
 - [Boogie Jeans Vintage 80s High 12”Rise Tapered Mom W24 L25.5 UK 4-6 Black Stonewash Ankle Zip](boogie-jeans-vintage-80s-high-12rise-tapered-mom-w24-l25-5-uk-4-6-black-stonewash-ankle-zip.md) - UK4 · £18.50
 - [Brody Womens y2k Mid Rise 9.5” Bootcut Flare Blue Jeans W32 L29 UK 12-14 Stitch](brody-womens-y2k-mid-rise-9-5-bootcut-flare-blue-jeans-w32-l29-uk-12-14-stitch.md) - UK12 · £19.50
-- [Bubblegum USA Y2K Low 8.5”Rise Bootcut Jeans W32.5 L30 UK 12 Embroidered Wings Pocket Green Tint](bubblegum-usa-y2k-low-8-5rise-bootcut-jeans-w32-5-l30-uk-12-embroidered-wings-pocket-green-tint.md) - UK12 · £27
 - [C&A Womens Bootcut Flare Mid-High 10”rise blue jeans W33L31 UK 12-14 embroidered](ca-womens-bootcut-flare-mid-high-10rise-blue-jeans-w33l31-uk-12-14-embroidered.md) - UK12 · £21.50
 - [Calvin Klein womens mid rise 9.5” W32 L30 flare dark jeans UK 12 embellished y2k](calvin-klein-womens-mid-rise-9-5-w32-l30-flare-dark-jeans-uk-12-embellished-y2k.md) - UK12 · £37.50
 - [Cato Womens Navy High Rise 10.5” Embroidered Bootcut Curvy Jeans UK12-14 W31 L30](cato-womens-navy-high-rise-10-5-embroidered-bootcut-curvy-jeans-uk12-14-w31-l30.md) - UK12 · £16
@@ -43,12 +42,15 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Cruel Girl womens low rise 9” bootcut side slit flare jeans Tall W35L34 UK 14-16](cruel-girl-womens-low-rise-9-bootcut-side-slit-flare-jeans-tall-w35l34-uk-14-16.md) - UK14 · £37.50
 - [Diesel Custom Wide Baggy Leg Jeans W29L31 UK 10 High 11”Rise Lace Up Leopard Zip](diesel-custom-wide-baggy-leg-jeans-w29l31-uk-10-high-11rise-lace-up-leopard-zip.md) - UK10 · £115
 - [Diesel Lhela Y2K Low 7.5”Rise Bootcut Jeans W31 L32 UK 10 Distressed Star Embroidered Pocket Mcbling](diesel-lhela-y2k-low-7-5rise-bootcut-jeans-w31-l32-uk-10-distressed-star-embroidered-pocket-mcbling.md) - UK10 · £36
+- [Diesel Lowky Y2K Ultra Low 6.5”Rise Straight Slim Jeans W26 L32 UK 6 Embellished Butterfly Pocket](diesel-lowky-y2k-ultra-low-6-5rise-straight-slim-jeans-w26-l32-uk-6-embellished-butterfly-pocket.md) - UK6 · £39.50
 - [Diesel Y2K Low Rise 8” Flared Jeans W32 L29.5 UK 12 Zip Pocket Vintage Bootcut Denim Blue Wash](diesel-y2k-low-rise-8-flared-jeans-w32-l29-5-uk-12-zip-pocket-vintage-bootcut-denim-blue-wash.md) - UK12 · £36
 - [Dolce & Gabbana 90s J&ANS High 10” Rise Black Sateen Skinny Jeans W26 L30 UK 8 Slim Tapered Leg](dolce-gabbana-90s-jans-high-10-rise-black-sateen-skinny-jeans-w26-l30-uk-8-slim-tapered-leg.md) - UK8 · £36
 - [Dolce & Gabbana Y2K Ultra Low 7”Rise Slim Straight Jeans W26 L34.5 UK 8 Dark Wash Stretch Waist](dolce-gabbana-y2k-ultra-low-7rise-slim-straight-jeans-w26-l34-5-uk-8-dark-wash-stretch-waist.md) - UK8 · £52
+- [Duanfan Y2K Low 9”Rise Flared Jeans W30.5 L32 UK 8-10 Embellished Rhinestone Eyelet Flap Pocket](duanfan-y2k-low-9rise-flared-jeans-w30-5-l32-uk-8-10-embellished-rhinestone-eyelet-flap-pocket.md) - UK10 · £28.50
 - [Earl Jeans Womens Low 9” Rise W31 L31 UK10 Embellished Chunky Rhinestone Bootcut](earl-jeans-womens-low-9-rise-w31-l31-uk10-embellished-chunky-rhinestone-bootcut.md) - UK10 · £24
 - [Express Womens Bootcut Jeans low 7.5”rise blue W35 L29 UK12-14 embroidered swirl](express-womens-bootcut-jeans-low-7-5rise-blue-w35-l29-uk12-14-embroidered-swirl.md) - UK12 · £18
 - [Gap Womens Flare low 9”rise blue bootcut jeans W30/33 L30.5 UK 10-12 embroidered](gap-womens-flare-low-9rise-blue-bootcut-jeans-w30-33-l30-5-uk-10-12-embroidered.md) - UK10 · £29.50
+- [Gap Y2K Curvy Low 8"Rise Flared Bootcut Jeans W32 L33.5 UK 10-12 Tall Blue Distressed 2000s Denim](gap-y2k-curvy-low-8rise-flared-bootcut-jeans-w32-l33-5-uk-10-12-tall-blue-distressed-2000s-denim.md) - UK10 · £27
 - [Garage Womens Y2K Ultra Low 6.5”Rise Flare Petite Jeans UK 8 W31 L30 Embroidered](garage-womens-y2k-ultra-low-6-5rise-flare-petite-jeans-uk-8-w31-l30-embroidered.md) - UK8 · £34
 - [Glo Flare mid 9.5”rise charcoal jeans W34 L28.5 Petite UK 12-14 embroidered firefly rhinestone](glo-flare-mid-9-5rise-charcoal-jeans-w34-l28-5-petite-uk-12-14-embroidered-firefly-rhinestone.md) - UK12 · £29.50
 - [Hydraulic womens low rise 9” flare jeans UK 14-16 petite W37 L30 Y2K acid blue](hydraulic-womens-low-rise-9-flare-jeans-uk-14-16-petite-w37-l30-y2k-acid-blue.md) - UK14 · £25
@@ -58,7 +60,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [John Galliano Y2K Low 7”Rise Straight Jeans W27 L29.5 UK 8 Chunky Studded Zip Leather Embroidered](john-galliano-y2k-low-7rise-straight-jeans-w27-l29-5-uk-8-chunky-studded-zip-leather-embroidered.md) - UK8 · £86
 - [Jordache Womens Mid Rise 9” Bootcut Flare Jeans W32/36 L31.5 UK14-16 Flap Pocket](jordache-womens-mid-rise-9-bootcut-flare-jeans-w32-36-l31-5-uk14-16-flap-pocket.md) - UK14 · £27
 - [Kookai Womens embellished low rise 7.5” flare jeans blue 36/UK 8 W29 L33 Y2K](kookai-womens-embellished-low-rise-7-5-flare-jeans-blue-36-uk-8-w29-l33-y2k.md) - UK8 · £38.50
-- [Kyoto Lily Y2K Low 8”Rise Bootcut Flare Short Jeans W29 L27 UK 10 Embroidered Stitch Pocket Blue](kyoto-lily-y2k-low-8rise-bootcut-flare-short-jeans-w29-l27-uk-10-embroidered-stitch-pocket-blue.md) - UK10 · £16
 - [L.A. Idol womens bootcut jeans Low rise 9.5” W37 L30.5 UK 18-20 embellished y2k](l-a-idol-womens-bootcut-jeans-low-rise-9-5-w37-l30-5-uk-18-20-embellished-y2k.md) - UK18 · £40.50
 - [L.E.I. Y2K Low 9”Rise Bootcut Flare Jeans W36 L33 UK 14 Light Wash Embroidered Pocket Rhinestone](l-e-i-y2k-low-9rise-bootcut-flare-jeans-w36-l33-uk-14-light-wash-embroidered-pocket-rhinestone.md) - UK14 · £25
 - [L.e.i. Y2K Low 8”Rise Flare Jeans W28 L34 UK 10 Tall Embroidered Light Acid Wash Hiphugger](l-e-i-y2k-low-8rise-flare-jeans-w28-l34-uk-10-tall-embroidered-light-acid-wash-hiphugger.md) - UK10 · £23
@@ -72,9 +73,9 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Maurices womens bootcut low 8.5”rise blue jeans UK12 W32L28.5 Petite embroidered](maurices-womens-bootcut-low-8-5rise-blue-jeans-uk12-w32l28-5-petite-embroidered.md) - UK12 · £21.50
 - [Mavi Womens Y2K Mid 9”Rise Bootcut Jeans W32L30 UK10 Stitched Embroidered Pocket](mavi-womens-y2k-mid-9rise-bootcut-jeans-w32l30-uk10-stitched-embroidered-pocket.md) - UK10 · £25
 - [McQ Alexander McQueen Y2K Low 7”Rise Straight Jeans W29 L29.5 UK 10 Matte Wax Grey Skull Plaque](mcq-alexander-mcqueen-y2k-low-7rise-straight-jeans-w29-l29-5-uk-10-matte-wax-grey-skull-plaque.md) - UK10 · £49.50
-- [Miss Me Womens Low 7”Rise Straight Jeans W27 L33.5 UK 8 Y2K Embellished Pocket](miss-me-womens-low-7rise-straight-jeans-w27-l33-5-uk-8-y2k-embellished-pocket.md) - UK8 · £39.50
 - [Miss Me Y2K Low Rise 7” Skinny Jeans W26 L30 UK 6/8 Embroidered Sequin Rhinestone Flap Pocket](miss-me-y2k-low-rise-7-skinny-jeans-w26-l30-uk-6-8-embroidered-sequin-rhinestone-flap-pocket.md) - UK6 · £34
 - [Miss Me Y2K Womens low rise 7”embellished embroidered bootcut jeans W26L32.5 UK8](miss-me-y2k-womens-low-rise-7embellished-embroidered-bootcut-jeans-w26l32-5-uk8.md) - UK8 · £45
+- [Miss Sixty Flip Tommy Y2K Low 8”Rise Flared Navy Jeans W30 L38.5 Tall UK 12 Stitch Extra Long](miss-sixty-flip-tommy-y2k-low-8rise-flared-navy-jeans-w30-l38-5-tall-uk-12-stitch-extra-long.md) - UK12 · £36
 - [Miss Sixty Womens Petite Low Rise 8.5” Off-White Bootcut Jeans W28 L27.5 UK 8](miss-sixty-womens-petite-low-rise-8-5-off-white-bootcut-jeans-w28-l27-5-uk-8.md) - UK8 · £36
 - [Miss Sixty Y2K Extra Low Rise 7” Flare Jeans Petite W26 L29 UK 6/8 Contrast Stitch Stretch Denim](miss-sixty-y2k-extra-low-rise-7-flare-jeans-petite-w26-l29-uk-6-8-contrast-stitch-stretch-denim.md) - UK6 · £34
 - [Miss Sixty Y2K Low 7”Rise Flare Jeans W28 L30 UK 8 Button Fly Light Wash Patch Pocket 2000s Denim](miss-sixty-y2k-low-7rise-flare-jeans-w28-l30-uk-8-button-fly-light-wash-patch-pocket-2000s-denim.md) - UK8 · £37.50
@@ -84,6 +85,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [NCE Nucleo Y2K Mid 10.5”Rise Bootcut Jeans W36 L32 UK 16-18 Embroidered Rhinestone Flare Denim](nce-nucleo-y2k-mid-10-5rise-bootcut-jeans-w36-l32-uk-16-18-embroidered-rhinestone-flare-denim.md) - UK16 · £18
 - [Paige Womens Y2K Low 8”Rise Flared Jeans W29 L31 UK 10 Embroidered Rhinestone](paige-womens-y2k-low-8rise-flared-jeans-w29-l31-uk-10-embroidered-rhinestone.md) - UK10 · £32
 - [Polo Ralph Lauren Callen High 10”Rise Slim Jeans W27 L28 UK 8 Black Chunky Pearl Studded Embellished](polo-ralph-lauren-callen-high-10rise-slim-jeans-w27-l28-uk-8-black-chunky-pearl-studded-embellished.md) - UK8 · £64.50
+- [Premiere Y2K Low Rise 7" Bootcut Jeans W31 L29 UK 8-10 Embellished Rhinestone Studded Flap Pockets](premiere-y2k-low-rise-7-bootcut-jeans-w31-l29-uk-8-10-embellished-rhinestone-studded-flap-pockets.md) - UK10 · £36
 - [Privacy Wear Womens Y2K Low 8”Rise Bootcut Jeans W37L29 UK 16-18 Contrast Stitch](privacy-wear-womens-y2k-low-8rise-bootcut-jeans-w37l29-uk-16-18-contrast-stitch.md) - UK16 · £24
 - [Pussy Y2K Low 9.5”Rise Flare Jeans W28 L29 UK 8 Paint Splatter Button Fly Italian Stretch Denim](pussy-y2k-low-9-5rise-flare-jeans-w28-l29-uk-8-paint-splatter-button-fly-italian-stretch-denim.md) - UK8 · £28.50
 - [Rainbow Y2K Low 7”Rise Flared Jeans UK 10 W32 L30 Wide Waistband Stitch Embellished Pockets](rainbow-y2k-low-7rise-flared-jeans-uk-10-w32-l30-wide-waistband-stitch-embellished-pockets.md) - UK10 · £27
@@ -128,7 +130,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Wrangler Y2K Low 8”Rise Flared Jeans W32 L34 UK 10 Western Embroidered Rhinestone Pocket](wrangler-y2k-low-8rise-flared-jeans-w32-l34-uk-10-western-embroidered-rhinestone-pocket.md) - UK10 · £27
 - [XFN Y2K Low 8.5”Rise Flare Jeans UK 8-10 Petite W29 L28.5 Embroidered Pocket Western Stretch 2008](xfn-y2k-low-8-5rise-flare-jeans-uk-8-10-petite-w29-l28-5-embroidered-pocket-western-stretch-2008.md) - UK10 · £21.50
 
-## Skirts (57)
+## Skirts (56)
 
 - [Acne Studios Pacific Mix dark navy mini skirt S W26 Panelled Runway Preppy Sculptural party layer](acne-studios-pacific-mix-dark-navy-mini-skirt-s-w26-panelled-runway-preppy-sculptural-party-layer.md) - S · £130.50
 - [Aspenny Y2K Denim UK 10-12 W31/32 Midi Skirt Dark Wash Flared Mermaid Fluted Ribbon Tie Fishtail](aspenny-y2k-denim-uk-10-12-w31-32-midi-skirt-dark-wash-flared-mermaid-fluted-ribbon-tie-fishtail.md) - UK10 · £19.50
@@ -153,7 +155,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Jacqui E Brown Boucle Wool Blend Midi Skirt UK 12 W32 Fishtail Flared Velvet Trim Y2K 2000s](jacqui-e-brown-boucle-wool-blend-midi-skirt-uk-12-w32-fishtail-flared-velvet-trim-y2k-2000s.md) - UK12 · £16
 - [Jalate Y2K Denim Maxi Skirt W33 UK 14 Frayed Raw Hem Front Split Whiskered Long Jean Skirt](jalate-y2k-denim-maxi-skirt-w33-uk-14-frayed-raw-hem-front-split-whiskered-long-jean-skirt.md) - UK14 · £19.50
 - [Jean Bourget Y2K Pink Tweed Velvet Patchwork Mini Skirt UK 6-8 W24-W28 Fairy Ruffle Stretch Waist](jean-bourget-y2k-pink-tweed-velvet-patchwork-mini-skirt-uk-6-8-w24-w28-fairy-ruffle-stretch-waist.md) - UK6 · £16
-- [Jeanology Y2K Denim Maxi Skirt UK 10-12 W31 Mermaid Fishtail Panelled Godet Blue](jeanology-y2k-denim-maxi-skirt-uk-10-12-w31-mermaid-fishtail-panelled-godet-blue.md) - UK10 · £39.50
 - [Jex Collection Y2K Corduroy Asymmetric Wrap Effect Maxi Skirt UK 14 W34 Brown Contrast Stitch](jex-collection-y2k-corduroy-asymmetric-wrap-effect-maxi-skirt-uk-14-w34-brown-contrast-stitch.md) - UK14 · £23
 - [Jigsaw Y2K Embroidered Corduroy Midi Skirt UK 8-10 W30 Lace Up A-Line Floral Boho Fairycore Grey](jigsaw-y2k-embroidered-corduroy-midi-skirt-uk-8-10-w30-lace-up-a-line-floral-boho-fairycore-grey.md) - UK10 · £32
 - [Jones New York Y2K Wool Boucle Tweed Fluted Midi Trumpet Skirt UK 14 W34 Gold Metallic Brown](jones-new-york-y2k-wool-boucle-tweed-fluted-midi-trumpet-skirt-uk-14-w34-gold-metallic-brown.md) - UK14 · £21.50
@@ -181,8 +182,8 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Summit Sportwear Vintage 70s Plaid A-Line Midi Tartan Skirt W31 UK 10-12 Rope Bead Belt Boho](summit-sportwear-vintage-70s-plaid-a-line-midi-tartan-skirt-w31-uk-10-12-rope-bead-belt-boho.md) - UK10 · £30.50
 - [Suzy Shier Y2K Tweed Maxi Skirt UK 8-10 W30 Brown Herringbone Asymmetric Raw Boho Wooden Bead](suzy-shier-y2k-tweed-maxi-skirt-uk-8-10-w30-brown-herringbone-asymmetric-raw-boho-wooden-bead.md) - UK10 · £28.50
 - [Urbane Y2K Midi A-line Skirt UK 16 W37 Dark Denim Lace Fringe Embellished Ruffle Whimsigoth Fairy](urbane-y2k-midi-a-line-skirt-uk-16-w37-dark-denim-lace-fringe-embellished-ruffle-whimsigoth-fairy.md) - UK16 · £27
-- [VG Jeans Y2K Denim Maxi Skirt W31 UK 10-12 Low Rise Fishtail Flared Panelled Stretch Faded Blue Boho](vg-jeans-y2k-denim-maxi-skirt-w31-uk-10-12-low-rise-fishtail-flared-panelled-stretch-faded-blue-boho.md) - UK10 · £16
 - [Villa Mode Y2K Embroidered Floral Corduroy Maxi Skirt UK 18 W37 Brown Olive Floral Fishtail Boho](villa-mode-y2k-embroidered-floral-corduroy-maxi-skirt-uk-18-w37-brown-olive-floral-fishtail-boho.md) - UK18 · £22.50
+- [Vintage Houndstooth Check Woolen A-Line Midi Skirt W31 UK 10-12 Burgundy Navy 90s Countrycore](vintage-houndstooth-check-woolen-a-line-midi-skirt-w31-uk-10-12-burgundy-navy-90s-countrycore.md) - UK10 · £16
 - [Vintage Wallis Womens Floral Full Midi Pleated Skirt UK8/S W26 100% Viscose](vintage-wallis-womens-floral-full-midi-pleated-skirt-uk8-s-w26-100-viscose.md) - UK8 · £22.50
 - [Wendts Y2K Low Rise Lace Up Denim Midi Skirt W29 UK 10 Western Boho Faded Blue Pencil Skirt](wendts-y2k-low-rise-lace-up-denim-midi-skirt-w29-uk-10-western-boho-faded-blue-pencil-skirt.md) - UK10 · £19.50
 - [Y2K Denim Maxi Skirt W32 UK 12 Low Rise Panelled Mermaid Flare Curved Zip Dark Wash Long Fishtail](y2k-denim-maxi-skirt-w32-uk-12-low-rise-panelled-mermaid-flare-curved-zip-dark-wash-long-fishtail.md) - UK12 · £25
@@ -314,13 +315,14 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Zara womens Asymmetric Drape Cowl Neck Sleeveless Top Nude UK 8-10 Y2K indie](zara-womens-asymmetric-drape-cowl-neck-sleeveless-top-nude-uk-8-10-y2k-indie-2.md) - UK10 · £15
 - [Zuiki womens Y2K Metallic Glitter Fitted Crop tank Top Silver Sparkle UK 6-8](zuiki-womens-y2k-metallic-glitter-fitted-crop-tank-top-silver-sparkle-uk-6-8.md) - UK6 · £13.50
 
-## Cardigans (24)
+## Cardigans (25)
 
 - [Anna Pure 100% New Wool Floral Embroidered Fair Isle Button Cardigan UK10-12 Crewneck Knit](anna-pure-100-new-wool-floral-embroidered-fair-isle-button-cardigan-uk10-12-crewneck-knit.md) - UK10 · £40.50
 - [Autograph 100% Cashmere Crew Neck Cardigan UK 6-8 Camel Beige Fitted Button Up Minimalist](autograph-100-cashmere-crew-neck-cardigan-uk-6-8-camel-beige-fitted-button-up-minimalist.md) - UK6 · £21.50
 - [Benetton Womens Alpaca Wool Oversized Slouchy Button Cardigan Brown UK8–10/S](benetton-womens-alpaca-wool-oversized-slouchy-button-cardigan-brown-uk8-10-s.md) - UK8 · £25
 - [Carlo Colucci Womens Merino Wool Wrap Chunky Fitted Cardigan Grey UK 8–10 Knit](carlo-colucci-womens-merino-wool-wrap-chunky-fitted-cardigan-grey-uk-8-10-knit.md) - UK8 · £63
 - [Cotton Traders Ribbed Knit Cardigan UK 12 Blue V Neck Button Up 100% Cotton Chunky Slouchy Rib](cotton-traders-ribbed-knit-cardigan-uk-12-blue-v-neck-button-up-100-cotton-chunky-slouchy-rib.md) - UK12 · £10.50
+- [Deane & White 100% Merino Wool Longline Cardigan UK 10 Camel Brown V Neck Button Up Old Money Style](deane-white-100-merino-wool-longline-cardigan-uk-10-camel-brown-v-neck-button-up-old-money-style.md) - UK10 · £25
 - [Equipment Femme womens 100% Cashmere Grey Oversized Button V-Neck Cardigan UK12](equipment-femme-womens-100-cashmere-grey-oversized-button-v-neck-cardigan-uk12.md) - UK12 · £121.50
 - [Escada Heavy embellished Hand Beaded Button Cardigan UK 10-12 Turquoise Wool Floral Vintage knit](escada-heavy-embellished-hand-beaded-button-cardigan-uk-10-12-turquoise-wool-floral-vintage-knit.md) - UK10 · £76.50
 - [Jaeger Pure 100% Cashmere Grey Draped Open Front Relaxed Shawl Collar Cardigan UK 10–12](jaeger-womens-100-cashmere-grey-ribbed-tie-front-open-front-cardigan-uk12-14-m.md) - UK10 · £45
@@ -357,6 +359,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Honor Millburn Blue Boucle Crewneck Button Cardigan Jacket UK 10-12 Cobalt Vintage](honor-millburn-blue-boucle-crewneck-button-cardigan-jacket-uk-10-12-cobalt-vintage.md) - UK10 · £13.50
 - [Karen Millen Womens black lamb leather studded fitted biker buckle jacket UK 8](karen-millen-womens-black-lamb-leather-studded-fitted-biker-buckle-jacket-uk-8.md) - UK8 · £85.50
 - [Lady Hathaway Y2K Brown Chunky Cable Knit Faux Suede Fitted Jacket UK 6-8 Fleece Oversized Collar](lady-hathaway-y2k-brown-chunky-cable-knit-faux-suede-fitted-jacket-uk-6-8-fleece-oversized-collar.md) - UK6 · £22.50
+- [Laura Ashley Knitted Biker Fitted Jacket UK 8 Black Asymmetric Zip Cardigan Grunge Coatigan](laura-ashley-knitted-biker-fitted-jacket-uk-8-black-asymmetric-zip-cardigan-grunge-coatigan.md) - UK8 · £18
 - [M&S Collection Black Textured Chunky Knit Cardigan UK 14-16 Gold Crest Buttons Cropped Boxy Jacket](ms-collection-black-textured-chunky-knit-cardigan-uk-14-16-gold-crest-buttons-cropped-boxy-jacket.md) - UK14 · £16
 - [M.O.D Miracle of Denim Leather Biker Fitted Zip Jacket UK 8-10 Dark Grey Distressed Lambskin Moto](m-o-d-miracle-of-denim-leather-biker-fitted-zip-jacket-uk-8-10-dark-grey-distressed-lambskin-moto.md) - UK10 · £58.50
 - [Mango MNG Brown Leather Biker Jacket Size S UK 8-10 Genuine Leather Moto Asymmetric Zip Y2K](mango-mng-brown-leather-biker-jacket-size-s-uk-8-10-genuine-leather-moto-asymmetric-zip-y2k.md) - UK10 · £39.50
@@ -365,7 +368,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Oakwood Y2K Brown Leather Jacket Fur Collar Sherpa Penny Lane Afghan Embroidered Patch UK 8-10](oakwood-y2k-brown-leather-jacket-fur-collar-sherpa-penny-lane-afghan-embroidered-patch-uk-8-10.md) - UK10 · £99
 - [SET womens Denim Moto Zip Fitted Jacket UK12/M Blue Bleached Chunky Quilted](set-womens-denim-moto-zip-fitted-jacket-uk12-m-blue-bleached-chunky-quilted.md) - UK12 · £31.50
 - [SMJE Womens Distressed Cropped Denim Blue Button Fitted Jacket UK12–14 Trucker](smje-womens-distressed-cropped-denim-blue-button-fitted-jacket-uk12-14-trucker.md) - UK12 · £18
-- [Vintage Y2K Grey Leather Fitted Jacket Real Arctic Fox Fur Shawl Collar UK 10-12 Belted Cropped](vintage-y2k-grey-leather-fitted-jacket-real-arctic-fox-fur-shawl-collar-uk-10-12-belted-cropped.md) - UK10 · £108
 
 ## Shorts (23)
 
@@ -457,23 +459,6 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Vintage black genuine leather gloves UK 8-10 classic fitted wrist buckle flare slit gloves](vintage-womens-black-genuine-leather-gloves-s-fitted-wrist-buckle-flare-slit.md) - UK10 · £21.50
 - [Women's Brown Leather Gloves Shaggy Fur Trim Cuff Fleece Lined Vintage Winter Old Money Style](womens-brown-leather-gloves-shaggy-fur-trim-cuff-fleece-lined-vintage-winter-old-money-style.md) - £21.50
 
-## Trousers (14)
-
-- [Agenda Taupe Leather Trousers High 13”rise W41 L30.5 UK 20-22 Straight Bootcut Plus Size Vintage](agenda-taupe-leather-trousers-high-13rise-w41-l30-5-uk-20-22-straight-bootcut-plus-size-vintage.md) - UK20 · £21.50
-- [Alexander McQueen Y2K Low 7.5”Rise Straight Leg Trousers W27 L32 UK 8/10 Navy Work Chinos](alexander-mcqueen-y2k-low-7-5rise-straight-leg-trousers-w27-l32-uk-8-10-navy-work-chinos.md) - UK10 · £61
-- [Danier Womens 90s High Rise W26L28 Black Genuine Leather Trousers UK 8 Tapered](danier-womens-90s-high-rise-w26l28-black-genuine-leather-trousers-uk-8-tapered.md) - UK8 · £44
-- [Diesel Y2K Ultra Low 6”Rise Moto Jodhpur Skinny Slim Trousers W25 L28.5 UK 6-8 Khaki Slim Biker](diesel-y2k-ultra-low-6rise-moto-jodhpur-skinny-slim-trousers-w25-l28-5-uk-6-8-khaki-slim-biker.md) - UK6 · £34
-- [Frontier Womens High 11.5”Rise Black Leather Trousers UK 6/8 W25 L32.5 Straight](frontier-womens-high-11-5rise-black-leather-trousers-uk-6-8-w25-l32-5-straight.md) - UK6 · £41
-- [Gardeur Pure 100% New Wool Check High Rise 11.5” W29L26 UK8-10 Plaid Tapered Straigh Leg](gardeur-pure-100-new-wool-check-high-rise-11-5-w29l26-uk8-10-plaid-tapered-straigh-leg.md) - UK10 · £31.50
-- [Jordan Womens Faux Leather Cargo Trousers W34 L30.5 UK 14-16 Black Purple Wide](jordan-womens-faux-leather-cargo-trousers-w34-l30-5-uk-14-16-black-purple-wide.md) - UK14 · £42
-- [Miss Sixty Womens Low 9”Rise Cargo Military Trousers W26L31.5 UK 8-10 Khaki Knit](miss-sixty-womens-low-9rise-cargo-military-trousers-w26l31-5-uk-8-10-khaki-knit.md) - UK10 · £67.50
-- [Newport News Womens High Rise Leather Trousers W28L26 Petite UK 10 Green Flare](newport-news-womens-high-rise-leather-trousers-w28l26-petite-uk-10-green-flare.md) - UK10 · £41
-- [Pinko Womens Cargo Low 9”Rise Trousers UK8-10 W29 L34 Tall Beige Wide Leg Barrel](pinko-womens-cargo-low-9rise-trousers-uk8-10-w29-l34-tall-beige-wide-leg-barrel.md) - UK10 · £58.50
-- [Sahara Vintage Real Leather Trousers Mid 10.5”Rise W31 L28.5 UK 12 Black Straight Leg Y2K Biker](sahara-vintage-real-leather-trousers-mid-10-5rise-w31-l28-5-uk-12-black-straight-leg-y2k-biker.md) - UK12 · £34
-- [Savida Blush Pink High Rise 12” Wide Leg Tailored Trousers UK 10 W30 L29 Soft girl Y2K](savida-blush-pink-high-rise-12-wide-leg-tailored-trousers-uk-10-w30-l29-soft-girl-y2k.md) - UK10 · £16
-- [Sutton Studio Womens Gold Leather Trousers W31 L31 UK 14 High 11.5”Rise Straight](sutton-studio-womens-gold-leather-trousers-w31-l31-uk-14-high-11-5rise-straight.md) - UK14 · £41
-- [Y2K Low 9” Rise Faux Leather Flared Trousers W29 L28 UK 10 Black Biker Bootcut Side Zip Panelled](y2k-low-9-rise-faux-leather-flared-trousers-w29-l28-uk-10-black-biker-bootcut-side-zip-panelled.md) - UK10 · £18
-
 ## Bags (13)
 
 - [Alexander McQueen Cream Leather Fold Over Clutch Bag Gold Hardware Ivory Envelope with Dust Bag](alexander-mcqueen-cream-leather-fold-over-clutch-bag-gold-hardware-ivory-envelope-with-dust-bag.md) - £112.50
@@ -522,6 +507,22 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Womens Abstract Floral Sheer Button Shirt Blouse UK12-14 Cottagecore Boho Pink](womens-abstract-floral-sheer-button-shirt-blouse-uk12-14-cottagecore-boho-pink.md) - UK12 · £15
 - [Womens Botanical Floral Fitted Button Shirt Sleeveless Top Blouse Green UK 12-14](womens-botanical-floral-fitted-button-shirt-sleeveless-top-blouse-green-uk-12-14.md) - UK12 · £18.50
 
+## Trousers (13)
+
+- [Agenda Taupe Leather Trousers High 13”rise W41 L30.5 UK 20-22 Straight Bootcut Plus Size Vintage](agenda-taupe-leather-trousers-high-13rise-w41-l30-5-uk-20-22-straight-bootcut-plus-size-vintage.md) - UK20 · £21.50
+- [Alexander McQueen Y2K Low 7.5”Rise Straight Leg Trousers W27 L32 UK 8/10 Navy Work Chinos](alexander-mcqueen-y2k-low-7-5rise-straight-leg-trousers-w27-l32-uk-8-10-navy-work-chinos.md) - UK10 · £61
+- [Danier Womens 90s High Rise W26L28 Black Genuine Leather Trousers UK 8 Tapered](danier-womens-90s-high-rise-w26l28-black-genuine-leather-trousers-uk-8-tapered.md) - UK8 · £44
+- [Diesel Y2K Ultra Low 6”Rise Moto Jodhpur Skinny Slim Trousers W25 L28.5 UK 6-8 Khaki Slim Biker](diesel-y2k-ultra-low-6rise-moto-jodhpur-skinny-slim-trousers-w25-l28-5-uk-6-8-khaki-slim-biker.md) - UK6 · £34
+- [Frontier Womens High 11.5”Rise Black Leather Trousers UK 6/8 W25 L32.5 Straight](frontier-womens-high-11-5rise-black-leather-trousers-uk-6-8-w25-l32-5-straight.md) - UK6 · £41
+- [Gardeur Pure 100% New Wool Check High Rise 11.5” W29L26 UK8-10 Plaid Tapered Straigh Leg](gardeur-pure-100-new-wool-check-high-rise-11-5-w29l26-uk8-10-plaid-tapered-straigh-leg.md) - UK10 · £31.50
+- [Jordan Womens Faux Leather Cargo Trousers W34 L30.5 UK 14-16 Black Purple Wide](jordan-womens-faux-leather-cargo-trousers-w34-l30-5-uk-14-16-black-purple-wide.md) - UK14 · £42
+- [Miss Sixty Womens Low 9”Rise Cargo Military Trousers W26L31.5 UK 8-10 Khaki Knit](miss-sixty-womens-low-9rise-cargo-military-trousers-w26l31-5-uk-8-10-khaki-knit.md) - UK10 · £67.50
+- [Newport News Womens High Rise Leather Trousers W28L26 Petite UK 10 Green Flare](newport-news-womens-high-rise-leather-trousers-w28l26-petite-uk-10-green-flare.md) - UK10 · £41
+- [Pinko Womens Cargo Low 9”Rise Trousers UK8-10 W29 L34 Tall Beige Wide Leg Barrel](pinko-womens-cargo-low-9rise-trousers-uk8-10-w29-l34-tall-beige-wide-leg-barrel.md) - UK10 · £58.50
+- [Sahara Vintage Real Leather Trousers Mid 10.5”Rise W31 L28.5 UK 12 Black Straight Leg Y2K Biker](sahara-vintage-real-leather-trousers-mid-10-5rise-w31-l28-5-uk-12-black-straight-leg-y2k-biker.md) - UK12 · £34
+- [Savida Blush Pink High Rise 12” Wide Leg Tailored Trousers UK 10 W30 L29 Soft girl Y2K](savida-blush-pink-high-rise-12-wide-leg-tailored-trousers-uk-10-w30-l29-soft-girl-y2k.md) - UK10 · £16
+- [Sutton Studio Womens Gold Leather Trousers W31 L31 UK 14 High 11.5”Rise Straight](sutton-studio-womens-gold-leather-trousers-w31-l31-uk-14-high-11-5rise-straight.md) - UK14 · £41
+
 ## Waistcoats (12)
 
 - [Casucci Womens Ferrari Marlboro Custom Black Denim Biker Button Vest UK 8-10](casucci-womens-ferrari-marlboro-custom-black-denim-biker-button-vest-uk-8-10.md) - UK10 · £21
@@ -548,3 +549,7 @@ canonical_url: https://kitanesque.co.uk/shop/
 - [Hush Puppies Black Leather Knee High Riding Boots UK 4 EU 37 Buckle Strap Biker Block Heel Zip](hush-puppies-black-leather-knee-high-riding-boots-uk-4-eu-37-buckle-strap-biker-block-heel-zip.md) - UK4 · £39.50
 - [Kammi Black Leather Knee High Biker Slouch Boots EU 40 UK 7 Buckle Engine Riding Boots Y2K Grunge](kammi-black-leather-knee-high-biker-slouch-boots-eu-40-uk-7-buckle-engine-riding-boots-y2k-grunge.md) - UK7 · £40.50
 - [Strategia Leather Over Knee High Biker Pull On Slouch Boots UK 6 Gold Military Patch Embroidered](strategia-leather-over-knee-high-biker-pull-on-slouch-boots-uk-6-gold-military-patch-embroidered.md) - UK6 · £135
+
+## Other pieces (1)
+
+- [Karl Lagerfeld Women’s K/Ikonik Card Holder Black Real Cow Leather Karl Pin Logo Slim Wallet](karl-lagerfeld-womens-k-ikonik-card-holder-black-real-cow-leather-karl-pin-logo-slim-wallet.md) - £25

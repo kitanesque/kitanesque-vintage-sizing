@@ -4,7 +4,7 @@ description: "Men's coats against women's: chest, shoulders, sleeve and length m
 canonical_url: https://kitanesque.co.uk/can-women-wear-mens-coats/
 ---
 
-> Text copy of a Kitanesque page, taken on 24 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
+> Text copy of a Kitanesque page, taken on 25 December 2026. The live page, with photos and the current figures, is at **[kitanesque.co.uk/can-women-wear-mens-coats/](https://kitanesque.co.uk/can-women-wear-mens-coats/)**. Kitanesque is a UK vintage clothing shop; every piece is measured flat by hand.
 
 # Can Women Wear Men’s Coats?
 
@@ -81,7 +81,7 @@ The same comparison for tops, knits kept apart from woven pieces: a knit measure
 | **Men’s shirts and woven tops** | 7 | 48″ | 43–53″ | 20″ (3) | 30″ (7) |
 | Women’s woven tops | 34 | 38″ | 26–58″ | 17.5″ (10) | 24″ (31) |
 | **Men’s jumpers and knits** | 14 | 43.5″ | 38–48″ | 20″ (12) | 27.75″ (14) |
-| Women’s knits and stretch tops | 233 | 38″ | 24–58″ | 18″ (180) | 24″ (233) |
+| Women’s knits and stretch tops | 236 | 38″ | 24–58″ | 18″ (183) | 24″ (236) |
 
 The chest of our men's M jumpers and knits (median 41.5″, 4 pieces) matches the women's knits we list as UK 12 (41″, 18 knits) and UK 14–16 (42″, 15 knits). The chest of our men's L jumpers and knits (median 44.5″, 4 pieces) has no women's size within an inch of it; the nearest are L (46″, 5 knits) and UK 16 (43″, 4 knits). Under ten pieces: too few to call a rule.
 
@@ -120,7 +120,7 @@ Our men's coats and jackets measure a median 31.5″ from the highest point of t
 
 ### Do men's shirts and jumpers fit women the same way?
 
-They run wider too: our 7 men's shirts and other non-stretch tops measure a median 48″ round the chest, against 38″ on 34 women's; our 14 men's jumpers and knits 43.5″, against 38″ on 233 women's knits and stretch tops. Knits are measured unstretched, so they read under the body they fit. Under ten pieces: too few to call a rule.
+They run wider too: our 7 men's shirts and other non-stretch tops measure a median 48″ round the chest, against 38″ on 34 women's; our 14 men's jumpers and knits 43.5″, against 38″ on 236 women's knits and stretch tops. Knits are measured unstretched, so they read under the body they fit. Under ten pieces: too few to call a rule.
 
 ### How do I know if a men's coat will fit me?
 
